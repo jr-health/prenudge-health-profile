@@ -1,6 +1,6 @@
 # PreNUDGE Health Profile — Catalogue
 
-_Version: 0.1.25-test | Generated: 2026-11-27_
+_Version: 0.1.25-test | Generated: 2026-11-30_
 
 ---
 
@@ -820,12 +820,19 @@ max: 24 Stunden
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
-- **Range of Values:** offen
+- **Range of Values:** Einzel-Werte: 0-4
+
+Gesamtscore:
+Minimalwert: 0 Punkte
+Maximalwert: 40 Punkte
 - **Acquisition Frequency:** 1x pro Jahr
 - **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-pss10-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
+
+**Sources:**
+- https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool
 
 **Terminology Codes:**
 
@@ -1837,6 +1844,7 @@ _Changes since version v0.1.25-test:_
 
 | Date | Author |
 |---|---|
+| 2026-11-30 | shaide79 |
 | 2026-11-27 | shaide79 |
 | 2026-11-26 | shaide79 |
 | 2026-11-24 | Theresa Weitlaner |

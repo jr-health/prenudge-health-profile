@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Katalog
 
-_Version: 0.1.25-test | Generiert: 2026-11-27_
+_Version: 0.1.25-test | Generiert: 2026-11-30_
 
 ---
 
@@ -1635,9 +1635,13 @@ Dieser Gesundheitsindikator erfasst die (chronische) Stressbelastung der Persone
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
-- **Einheit:** Score
-- **Datenformat:** offen
-- **Wertebereich:** offen
+- **Einheit:** Jede Antwort ist kategoriell (0-4)
+- **Datenformat:** Einzelwerte: kategoriell
+- **Wertebereich:** Einzel-Werte: 0-4
+
+Gesamtscore:
+Minimalwert: 0 Punkte
+Maximalwert: 40 Punkte
 - **Erfassungsfrequenz:** 1x pro Jahr
 - **Empfohlene Monitoringfrequenz:** Optimum: alle 3 Monate
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-pss10-score-observation.html
@@ -1645,9 +1649,12 @@ Dieser Gesundheitsindikator erfasst die (chronische) Stressbelastung der Persone
 - **Sunburst-Chart Status:** draft
 
 **Spezifische Normen:**
-- offen
+- es gibt keine Cut-offs
 
-**Scoring-Algorithmus:** offen
+**Scoring-Algorithmus:** Einzel-Values zusammenzählen
+
+**Quellen:**
+- [Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health.](https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool)
 
 **Terminologiecodes:**
 
@@ -3258,6 +3265,7 @@ _Änderungen seit Version v0.1.25-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-11-30 | shaide79 |
 | 2026-11-27 | shaide79 |
 | 2026-11-26 | shaide79 |
 | 2026-11-24 | Theresa Weitlaner |
