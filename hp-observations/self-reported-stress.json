@@ -14,21 +14,29 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
-        "device": "offen",
-        "specific-questions": "offen",
-        "unit": "Score",
-        "data-format": "offen",
+        "device": "Brief Daily Stressors Screening Tool",
+        "licence-required": false,
+        "licence-link": "",
+        "specific-questions": "Alltägliche Belastungen: Es gibt im Alltag gelegentlich kleinere und größere Herausforderungen, die ständig wiederkehren können, an die man sich manchmal nicht gewöhnen kann und die mehr oder weniger belastend sein können. Bitte kreuzen Sie an, ob und wie stark Sie durch die folgenden Ärgernisse oder Unannehmlichkeiten in den vergangenen 12 Monaten belastet waren.\n\nMeine Belastung durch:\n\n1\\) Schwierigkeiten mit sozialen Verpflichtungen (z.B. Vereine, Organisationen) \n\n_Antwortmöglichkeiten:_ (Gar nicht=0; Sehr stark=4)\n\n2\\) Schwierigkeiten mit familiären Verpflichtungen (z.B. Haushalt, Pflegeleistungen, Kindererziehung, Schule)\n\n3\\) Gesundheitliche Probleme (z.B. Krankheiten, chronische Leiden)\n\n4\\) Finanzielle Einschränkungen (z.B. niedriges Einkommen, Ratenzahlungen)\n\n5\\) Unzufriedenheit mit dem Studium/der Arbeit (z.B. Prüfungen, Unterforderung, Überforderung)\n\n6\\) Schwierigkeiten mit (Neben-) Tätigkeiten (z.B. Vereinbarkeit mit dem Studium, hohe Verantwortung, Lärmbelästigung)\n\n7\\) Unzufriedenheit mit Wohnsituation (z.B. Lärm, zu kleine Wohnung)\n\nHäufige Unstimmigkeiten, Auseinandersetzungen, Spannungen mit:\n\n8\\) Nahestehenden Personen (z.B. Familie, im Haushalt, Freunde, Partner/Partnerin)\n\n9\\) Anderen Personen (z.B. Kollegen, Kommilitonen/innen, Nachbarn, Mietern, Vermietern)\n\n10\\) Sonstige Belastungen, die bisher noch nicht erwähnt wurden",
+        "unit": "Jede Antwort ist kategoriell (0-4)",
+        "data-format": "Einzelwerte: kategoriell",
         "data-type": "",
-        "range-of-vales": "offen",
+        "range-of-vales": "Einzel-Werte: 0-4\n\nGesamtscore:\nMinimalwert: 0 Punkte\nMaximalwert: 40 Punkte",
         "acquisition-frequency": "1x pro Jahr",
         "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
         "norms": [
           {
-            "specific-norm": "offen"
+            "specific-norm": "es gibt keine Cut-offs"
           }
         ],
-        "scoring-algorithm": "offen",
-        "sources": [],
+        "scoring-algorithm": "Einzel-Values zusammenzählen",
+        "sources": [
+          {
+            "source-description": "Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health.",
+            "system": "https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool",
+            "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+          }
+        ],
         "terminology-codes": [
           {
             "system": "http://loinc.org",
@@ -58,7 +66,7 @@
         "app-providers": []
       }
     ],
-    "discussion": "Fragebögen offen"
+    "discussion": "kann sein, dass wir noch was unterschreiben müssen. \n\nSandra kümmert sich darum"
   },
   "en": {
     "template": "observation",
@@ -75,15 +83,23 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
         "data-type": "",
-        "range-of-vales": "offen",
+        "range-of-vales": "Einzel-Werte: 0-4\n\nGesamtscore:\nMinimalwert: 0 Punkte\nMaximalwert: 40 Punkte",
         "acquisition-frequency": "1x pro Jahr",
         "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
         "norms": [],
-        "sources": [],
+        "sources": [
+          {
+            "source-description": "",
+            "system": "https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool",
+            "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+          }
+        ],
         "terminology-codes": [
           {
             "system": "http://loinc.org",
@@ -113,6 +129,6 @@
         "app-providers": []
       }
     ],
-    "discussion": "Fragebögen offen"
+    "discussion": "kann sein, dass wir noch was unterschreiben müssen. \n\nSandra kümmert sich darum"
   }
 }
