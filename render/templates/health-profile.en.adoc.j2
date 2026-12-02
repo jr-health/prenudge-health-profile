@@ -29,7 +29,7 @@ _No observations recorded._
 {% for obs in dim.observations %}
 {% set o = obs.en %}
 
-[[{{ o.title | default(obs.de.title) | anchor }}]]
+[[obs-{{ o.title | default(obs.de.title) | anchor }}]]
 === {{ o.title | default(obs.de.title) }}
 {% if o.description %}
 
@@ -197,7 +197,7 @@ _Open points and comments from the medical review, collected from all categories
 
 {% for row in ns_disc.rows %}
 | <<{{ row[0] | anchor }},{{ row[0] }}>>
-| {{ ('<<' ~ (row[1] | anchor) ~ ',' ~ row[1] ~ '>>') if row[1] else '_(category)_' }}
+| {{ ('<<obs-' ~ (row[1] | anchor) ~ ',' ~ row[1] ~ '>>') if row[1] else '_(category)_' }}
 a| {{ row[2] | trim | md_adoc(true) }}
 
 {% endfor %}

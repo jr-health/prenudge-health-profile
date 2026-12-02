@@ -29,7 +29,7 @@ _Keine Beobachtungen erfasst._
 {% for obs in dim.observations %}
 {% set o = obs.de %}
 
-[[{{ o.title | default(obs.en.title) | anchor }}]]
+[[obs-{{ o.title | default(obs.en.title) | anchor }}]]
 === {{ o.title | default(obs.en.title) }}
 {% if o.description %}
 
@@ -197,7 +197,7 @@ _Offene Punkte und Kommentare aus der medizinischen Abstimmung, gesammelt aus al
 
 {% for row in ns_disc.rows %}
 | <<{{ row[0] | anchor }},{{ row[0] }}>>
-| {{ ('<<' ~ (row[1] | anchor) ~ ',' ~ row[1] ~ '>>') if row[1] else '_(Kategorie)_' }}
+| {{ ('<<obs-' ~ (row[1] | anchor) ~ ',' ~ row[1] ~ '>>') if row[1] else '_(Kategorie)_' }}
 a| {{ row[2] | trim | md_adoc(true) }}
 
 {% endfor %}
