@@ -1,6 +1,6 @@
 # PreNUDGE Health Profile — Catalogue
 
-_Version: 0.1.25-test | Generated: 2026-12-02_
+_Version: 0.1.26-test | Generated: 2026-12-02_
 
 ---
 
@@ -1838,12 +1838,8 @@ WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.i
 
 ## Edit History
 
-_Changes since version v0.1.25-test:_
+_Changes since version v0.1.26-test:_
 
 | Date | Author |
 |---|---|
-| 2026-12-02 | Philip Stampfer |
-| 2026-11-30 | shaide79 |
-| 2026-11-27 | shaide79 |
-| 2026-11-26 | shaide79 |
-| 2026-11-24 | Theresa Weitlaner |
+| 2026-12-02 | Theresa.Weitlaner |

@@ -1,11 +1,16 @@
 {
-  "version": "0.1.27-test",
-  "generated": "2026-12-02T09:29:39.025950+00:00",
+  "version": "0.1.26-test",
+  "generated": "2026-12-02T09:37:17.211893+00:00",
   "scope": "combined",
-  "commit": "1ad0109a09100acc681b5645070bcddeb6320184",
+  "commit": "da777c569d99861b6e62b7cedc38e39defa1d700",
   "activity": {
     "since": "v0.1.26-test",
-    "entries": []
+    "entries": [
+      {
+        "date": "2026-12-02",
+        "author": "Theresa.Weitlaner"
+      }
+    ]
   },
   "categories": [
     {
