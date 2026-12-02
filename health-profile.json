@@ -1,11 +1,15 @@
 {
   "version": "0.1.25-test",
-  "generated": "2026-11-30T14:02:00.583448+00:00",
+  "generated": "2026-12-02T08:35:00.416242+00:00",
   "scope": "combined",
-  "commit": "37963b3f8b3d2d32dfa062d982e2c105e3be3c99",
+  "commit": "87ffb01c39edde5ee11911de9929fd4572299369",
   "activity": {
     "since": "v0.1.25-test",
     "entries": [
+      {
+        "date": "2026-12-02",
+        "author": "Philip Stampfer"
+      },
       {
         "date": "2026-11-30",
         "author": "shaide79"
@@ -5005,16 +5009,6 @@
                     ],
                     "terminology-codes": [
                       {
-                        "system": "http://loinc.org",
-                        "code": "106860-0",
-                        "display": "Perceived stress scale-10 total score [PSS-10]"
-                      },
-                      {
-                        "system": "http://snomed.info/sct",
-                        "code": "304753007",
-                        "display": "Perceived stress scale"
-                      },
-                      {
                         "system": "http://snomed.info/sct",
                         "code": "1193534004",
                         "display": "High perceived stress"
@@ -5025,7 +5019,7 @@
                         "display": "Increased stress"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-pss10-score-observation.html",
+                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5068,16 +5062,6 @@
                     ],
                     "terminology-codes": [
                       {
-                        "system": "http://loinc.org",
-                        "code": "106860-0",
-                        "display": ""
-                      },
-                      {
-                        "system": "http://snomed.info/sct",
-                        "code": "304753007",
-                        "display": ""
-                      },
-                      {
                         "system": "http://snomed.info/sct",
                         "code": "1193534004",
                         "display": ""
@@ -5088,7 +5072,7 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-pss10-score-observation.html",
+                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",

@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Katalog
 
-_Version: 0.1.25-test | Generiert: 2026-11-30_
+_Version: 0.1.25-test | Generiert: 2026-12-02_
 
 ---
 
@@ -1644,7 +1644,7 @@ Minimalwert: 0 Punkte
 Maximalwert: 40 Punkte
 - **Erfassungsfrequenz:** 1x pro Jahr
 - **Empfohlene Monitoringfrequenz:** Optimum: alle 3 Monate
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-pss10-score-observation.html
+- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst-Chart Status:** draft
 
@@ -1660,8 +1660,6 @@ Maximalwert: 40 Punkte
 
 | System | Code | Bezeichnung |
 |---|---|---|
-| http://loinc.org | 106860-0 | Perceived stress scale-10 total score [PSS-10] |
-| http://snomed.info/sct | 304753007 | Perceived stress scale |
 | http://snomed.info/sct | 1193534004 | High perceived stress |
 | http://snomed.info/sct | 23085004 | Increased stress |
 
@@ -3265,6 +3263,7 @@ _Änderungen seit Version v0.1.25-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-12-02 | Philip Stampfer |
 | 2026-11-30 | shaide79 |
 | 2026-11-27 | shaide79 |
 | 2026-11-26 | shaide79 |

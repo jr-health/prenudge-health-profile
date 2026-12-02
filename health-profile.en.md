@@ -1,6 +1,6 @@
 # PreNUDGE Health Profile — Catalogue
 
-_Version: 0.1.25-test | Generated: 2026-11-30_
+_Version: 0.1.25-test | Generated: 2026-12-02_
 
 ---
 
@@ -827,7 +827,7 @@ Minimalwert: 0 Punkte
 Maximalwert: 40 Punkte
 - **Acquisition Frequency:** 1x pro Jahr
 - **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-pss10-score-observation.html
+- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -838,8 +838,6 @@ Maximalwert: 40 Punkte
 
 | System | Code | Display |
 |---|---|---|
-| http://loinc.org | 106860-0 |  |
-| http://snomed.info/sct | 304753007 |  |
 | http://snomed.info/sct | 1193534004 |  |
 | http://snomed.info/sct | 23085004 |  |
 
@@ -1844,6 +1842,7 @@ _Changes since version v0.1.25-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-02 | Philip Stampfer |
 | 2026-11-30 | shaide79 |
 | 2026-11-27 | shaide79 |
 | 2026-11-26 | shaide79 |
