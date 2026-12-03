@@ -68,7 +68,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       },
       {
         "source-type": "Wearable device / sensor · automated",
@@ -98,7 +102,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "Fragebogen und/oder Wearable\n\nAnmerkung: Fragen des z.B. EHIS-PAQ können nicht mit gemessenen Daten verglichen werden!"
@@ -166,7 +174,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       },
       {
         "source-type": "Wearable device / sensor · automated",
@@ -190,7 +202,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "Fragebogen und/oder Wearable\n\nAnmerkung: Fragen des z.B. EHIS-PAQ können nicht mit gemessenen Daten verglichen werden!"

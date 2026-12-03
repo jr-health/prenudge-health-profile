@@ -48,7 +48,9 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "medicus-ai"
+        ]
       }
     ],
     "discussion": "Die Terminologie für WAI ist noch zu klären. Der FHIR IG verwendet die lokalen CodeSystems prenudge-workability und prenudge-wai-answer."
@@ -96,7 +98,9 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "medicus-ai"
+        ]
       }
     ],
     "discussion": "WAI terminology still needs to be clarified. The FHIR IG uses the local code systems prenudge-workability and prenudge-wai-answer."

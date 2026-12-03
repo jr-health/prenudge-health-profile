@@ -221,7 +221,12 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "Literatur dazu von wo die zweite Frage kommt ()"
@@ -442,7 +447,12 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "Literatur dazu von wo die zweite Frage kommt ()"

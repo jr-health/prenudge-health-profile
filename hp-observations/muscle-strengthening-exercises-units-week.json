@@ -73,7 +73,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       },
       {
         "source-type": "Wearable device / sensor · automated",
@@ -103,7 +107,10 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "medicus-ai",
+          "pandocs"
+        ]
       }
     ],
     "discussion": "Fragebogen und/oder Wearable"
@@ -176,7 +183,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       },
       {
         "source-type": "Wearable device / sensor · automated",
@@ -200,7 +211,10 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "medicus-ai",
+          "pandocs"
+        ]
       }
     ],
     "discussion": "Fragebogen und/oder Wearable"

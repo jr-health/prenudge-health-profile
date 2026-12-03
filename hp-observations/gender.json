@@ -46,7 +46,12 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "Wenn andere Antworten als Weiblich und Männlich gewählt werden, können bei einigen Parametern keine Referenzwerte angegeben werden."
@@ -92,7 +97,12 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "Wenn andere Antworten als Weiblich und Männlich gewählt werden, können bei einigen Parametern keine Referenzwerte angegeben werden."

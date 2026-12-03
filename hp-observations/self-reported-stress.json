@@ -53,7 +53,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "kann sein, dass wir noch was unterschreiben müssen. \n\nSandra kümmert sich darum"
@@ -106,7 +110,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "kann sein, dass wir noch was unterschreiben müssen. \n\nSandra kümmert sich darum"

@@ -133,7 +133,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": ""
@@ -266,7 +270,11 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": ""

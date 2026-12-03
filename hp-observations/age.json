@@ -40,7 +40,12 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "ID-Austria (automatische Übernahme)"
@@ -80,7 +85,12 @@
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
-        "app-providers": []
+        "app-providers": [
+          "kurvenkratzer",
+          "medicus-ai",
+          "pandocs",
+          "telbiomed"
+        ]
       }
     ],
     "discussion": "ID-Austria (automatische Übernahme)"
