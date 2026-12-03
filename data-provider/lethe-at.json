@@ -1,0 +1,20 @@
+{
+  "de": {
+    "template": "category",
+    "key": "lethe-at",
+    "name": "FH JOANNEUM",
+    "app-name": "LETHE-AT",
+    "description": "",
+    "logo": "",
+    "app-logo": ""
+  },
+  "en": {
+    "template": "category",
+    "key": "lethe-at",
+    "name": "FH JOANNEUM",
+    "app-name": "LETHE-AT",
+    "description": "",
+    "logo": "",
+    "app-logo": ""
+  }
+}
