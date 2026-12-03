@@ -15,7 +15,9 @@
       {
         "source-type": "Questionnaire · manual (self-reported)",
         "device": "ISCED-Level (UNESCO Institute for Statistics, 2012)",
-        "specific-questions": "**Was ist Ihre höchste erfolgreich abgeschlossene Ausbildung / Ihr höchster Schul- bzw. Berufsbildungsabschluss?**\n_Antwortmöglichkeit:_ ISCED 1: Volksschule; ISCED 2: Hauptschule, Mittelschule, AHS-Unterstufe, Polytechnische Schule; ISCED 3: Lehre, BMS (z. B. HASCH, Fachschulen), AHS-Oberstufe; ISCED 4: Berufsreifeprüfung, Gesundheits- und Krankenpflegeschule; ISCED 5: BHS-Abschluss (HAK, HLW, HTL), Kolleg, Meisterprüfung; ISCED 6–8: Hochschulabschlüsse (Bachelor, Master, Diplomstudium, Doktorat)",
+        "licence-required": false,
+        "licence-link": "",
+        "specific-questions": "**Was ist Ihre höchste erfolgreich abgeschlossene Ausbildung / Ihr höchster Schul- bzw. Berufsbildungsabschluss?**\n_Antwortmöglichkeit:_ ISCED 1: Volksschule, Sonderschule; ISCED 2: Hauptschule, Neue Mittelschule, AHS-Unterstufe, sonstige allgemein bildenden Schulen; ISCED 3: AHS-Oberstufe, Polytechnische Schulen, berufsbildende Pflichtschulen, berufs- und lehrerbildende mittlere Schulen, sonstige berufsbildende Schulen, Schulen für den medizinisch-technischen Fachdienst; ISCED 4: Berufsreifeprüfung, Gesundheits- und Krankenpflegeschule, mittlere und höhere Speziallehrgänge; ISCED 5: Kollegs, Meister-, Werkmeister und Bauhandwerkerschule, Aufbaulehrgänge, berufsbildende Akademie, Universitäter Lehrgang; ISCED 6–8: Bachelor-, Master-, Diplom- und Doktoratstudium",
         "unit": "Höchste abgeschlossene Schulbildung",
         "data-format": "ISCED-Level (ordinal)",
         "data-type": "",
@@ -76,6 +78,8 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
