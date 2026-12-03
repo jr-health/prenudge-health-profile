@@ -17,7 +17,7 @@
         "device": "Österreichische Ernährungsempfehlungen",
         "licence-required": false,
         "licence-link": "",
-        "specific-questions": "**Wie viele Gläser (250ml) alkoholfreie, ungesüßte Getränkte trinken Sie pro Tag?**\n\n_Antwortmöglichkeit:_ \\_Gläser/Tag",
+        "specific-questions": "**Wie viele Gläser (250ml) alkoholfreie, ungesüßte Getränke trinken Sie pro Tag?**\n\n_Antwortmöglichkeit:_ \\_Gläser/Tag",
         "unit": "Gläser/Tag\n1 Glas = 1/4 Liter oder 250ml",
         "data-format": "auf eine Kommastelle genau (ganze und halbe)",
         "data-type": "",
