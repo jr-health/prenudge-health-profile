@@ -3263,6 +3263,6 @@ _Änderungen seit Version v0.1.27-test:_
 
 | Datum | Bearbeiter |
 |---|---|
-| 2026-12-03 | Theresa.Weitlaner |
 | 2026-12-03 | Theresa Weitlaner |
+| 2026-12-03 | Theresa.Weitlaner |
 | 2026-12-03 | shaide79 |

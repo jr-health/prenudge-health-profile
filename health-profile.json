@@ -1,18 +1,18 @@
 {
   "version": "0.1.27-test",
-  "generated": "2026-12-03T13:42:28.029643+00:00",
+  "generated": "2026-12-03T14:16:00.552012+00:00",
   "scope": "combined",
-  "commit": "b75bc78bed0ff5324af1e69fe2ac56a98901856c",
+  "commit": "cf6d7f3493b0c05cb7e258c6c0f7a00e3bb1a5d4",
   "activity": {
     "since": "v0.1.27-test",
     "entries": [
       {
         "date": "2026-12-03",
-        "author": "Theresa.Weitlaner"
+        "author": "Theresa Weitlaner"
       },
       {
         "date": "2026-12-03",
-        "author": "Theresa Weitlaner"
+        "author": "Theresa.Weitlaner"
       },
       {
         "date": "2026-12-03",
@@ -12063,6 +12063,26 @@
         "key": "kurvenkratzer",
         "name": "Kurvenkratzer GmbH",
         "app-name": "OnkoBuddy"
+      }
+    },
+    {
+      "de": {
+        "template": "category",
+        "key": "lethe-at",
+        "name": "FH JOANNEUM",
+        "app-name": "LETHE-AT",
+        "description": "",
+        "logo": "",
+        "app-logo": ""
+      },
+      "en": {
+        "template": "category",
+        "key": "lethe-at",
+        "name": "FH JOANNEUM",
+        "app-name": "LETHE-AT",
+        "description": "",
+        "logo": "",
+        "app-logo": ""
       }
     },
     {
