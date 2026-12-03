@@ -1,11 +1,15 @@
 {
   "version": "0.1.27-test",
-  "generated": "2026-12-03T09:16:06.696178+00:00",
+  "generated": "2026-12-03T13:33:38.890714+00:00",
   "scope": "combined",
-  "commit": "e312468280d7ad9673c05e238ff7fcb7c68dd6dc",
+  "commit": "ea23590884b41bbed06e7b495bfe2bc7e6a07fbb",
   "activity": {
     "since": "v0.1.27-test",
     "entries": [
+      {
+        "date": "2026-12-03",
+        "author": "Theresa Weitlaner"
+      },
       {
         "date": "2026-12-03",
         "author": "shaide79"
@@ -2521,7 +2525,7 @@
                     "device": "Österreichische Ernährungsempfehlungen",
                     "licence-required": false,
                     "licence-link": "",
-                    "specific-questions": "**Wie viele Gläser (250ml) alkoholfreie, ungesüßte Getränkte trinken Sie pro Tag?**\n\n_Antwortmöglichkeit:_ \\_Gläser/Tag",
+                    "specific-questions": "**Wie viele Gläser (250ml) alkoholfreie, ungesüßte Getränke trinken Sie pro Tag?**\n\n_Antwortmöglichkeit:_ \\_Gläser/Tag",
                     "unit": "Gläser/Tag\n1 Glas = 1/4 Liter oder 250ml",
                     "data-format": "auf eine Kommastelle genau (ganze und halbe)",
                     "data-type": "",
