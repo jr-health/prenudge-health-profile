@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Katalog
 
-_Version: 0.1.27-test | Generiert: 2026-12-03_
+_Version: 0.1.27-test | Generiert: 2026-12-07_
 
 ---
 
@@ -3263,6 +3263,7 @@ _Änderungen seit Version v0.1.27-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-12-07 | Philip Stampfer |
 | 2026-12-03 | Theresa Weitlaner |
 | 2026-12-03 | Theresa.Weitlaner |
 | 2026-12-03 | shaide79 |

@@ -1,11 +1,15 @@
 {
   "version": "0.1.27-test",
-  "generated": "2026-12-03T14:16:00.552012+00:00",
+  "generated": "2026-12-07T07:36:45.566486+00:00",
   "scope": "combined",
-  "commit": "cf6d7f3493b0c05cb7e258c6c0f7a00e3bb1a5d4",
+  "commit": "6a7054ccf8d27adb886f834158f7b755d969c1cd",
   "activity": {
     "since": "v0.1.27-test",
     "entries": [
+      {
+        "date": "2026-12-07",
+        "author": "Philip Stampfer"
+      },
       {
         "date": "2026-12-03",
         "author": "Theresa Weitlaner"
