@@ -1,0 +1,94 @@
+{% extends "_base.de.html.j2" %}
+{% set name = 'Fragebögen' %}
+{% set profile_name = 'PräNUDGE Gesundheitsprofil' %}
+{% set unspecified = 'keine Angabe' %}
+{% block title %}{{ name }} — {{ profile_name }}{% endblock %}
+{% block page_title %}<h1 class="page-title">{{ name }} — {{ profile_name }}</h1>{% endblock %}
+{% block toolbar %}
+<div class="scope-bar">
+  <span id="scope-label">Datensatz</span>
+  <div class="scope-switch" id="scope-switch" role="group" aria-labelledby="scope-label">
+    <button type="button" data-scope="combined" aria-pressed="false">Gesamt</button>
+    <button type="button" data-scope="minimalset" aria-pressed="true">Minimalset</button>
+    <button type="button" data-scope="extended" aria-pressed="false">Erweitert</button>
+  </div>
+</div>
+{% endblock %}
+{% block content %}
+{% autoescape true %}
+<div class="panel table-panel">
+  <table id="questionnaires-table" aria-label="{{ name }}">
+    <thead>
+      <tr>
+        <th scope="col">Fragebogen</th>
+        <th scope="col">Indikatoren</th>
+        <th scope="col">Quellen und FHIR IG</th>
+        <th scope="col">Lizenz / Genehmigung</th>
+      </tr>
+    </thead>
+{% for scope, questionnaires in questionnaires_by_scope.items() %}
+    <tbody data-scope="{{ scope }}"{% if scope != 'minimalset' %} hidden{% endif %}>
+{% for questionnaire in questionnaires %}
+      <tr>
+        <td>{{ questionnaire.name or unspecified }}</td>
+        <td>
+{% for category, indicator in questionnaire.indicators %}
+          <div>{{ category or unspecified }} / {{ indicator or unspecified }}</div>
+{% else %}
+          {{ unspecified }}
+{% endfor %}
+        </td>
+        <td style="overflow-wrap: anywhere">
+{% for url, description in questionnaire.sources.values() %}
+{% if url %}
+          <div><a href="{{ url }}">{{ description or url }}</a></div>
+{% else %}
+          <div>{{ description }}</div>
+{% endif %}
+{% endfor %}
+{% for url in questionnaire.fhir_links | sort %}
+{% set resource_name = url.split('/')[-1] | replace('.html', '') %}
+{% if resource_name.startswith('Questionnaire-') %}{% set resource_name = resource_name[14:] %}{% endif %}
+          <div><a href="{{ url }}" target="_blank" rel="noopener">{{ resource_name }}</a></div>
+{% endfor %}
+{% if not questionnaire.sources and not questionnaire.fhir_links %}
+          {{ unspecified }}
+{% endif %}
+        </td>
+        <td>
+{% if questionnaire.licence_statuses | length > 1 %}
+          <div title="Unterschiedliche Lizenzauskünfte">{{ unspecified }}</div>
+{% elif true in questionnaire.licence_statuses %}
+{% for url in questionnaire.licence_links | sort %}
+          <div><a href="{{ url }}">Erforderlich</a></div>
+{% else %}
+          <div>Erforderlich</div>
+{% endfor %}
+{% elif false in questionnaire.licence_statuses %}
+          <div>Nicht erforderlich</div>
+{% else %}
+          <div>{{ unspecified }}</div>
+{% endif %}
+        </td>
+      </tr>
+{% else %}
+      <tr><td colspan="4">Keine Fragebögen in diesem Datensatz.</td></tr>
+{% endfor %}
+    </tbody>
+{% endfor %}
+  </table>
+</div>
+{% endautoescape %}
+<script src="render/scope.js?v={{ version | urlencode }}"></script>
+<script>
+  const questionnaireGroups = document.querySelectorAll("#questionnaires-table tbody[data-scope]");
+  function showQuestionnaireScope() {
+    const scope = HPScope.current();
+    questionnaireGroups.forEach(group => {
+      group.hidden = group.dataset.scope !== scope;
+    });
+  }
+  document.addEventListener("hp:scope", showQuestionnaireScope);
+  showQuestionnaireScope();
+</script>
+{% endblock %}

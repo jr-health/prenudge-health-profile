@@ -1,5 +1,5 @@
 """
-Renders the GitHub Pages landing page (Explore) and the Downloads page via Jinja2
+Renders the GitHub Pages Explore, Downloads and Questionnaires pages via Jinja2
 templates.
 
 Unlike render_html.py/render_doc.py, version/generated/release-base are not read from
@@ -10,18 +10,21 @@ the sunburst/browse partial on the Explore page (Phase C, interactive-catalogue-
 pages.yml points --profile at the freshly downloaded release asset in _site/, not the
 possibly-stale repo checkout.
 
-Both pages share one sidebar layout via Jinja2 template inheritance
+The pages share one sidebar layout via Jinja2 template inheritance
 (render/templates/_base.{de,en}.html.j2).
 
 Templates:  render/templates/_base.{de,en}.html.j2        (shared sidebar/shell)
             render/templates/index.{de,en}.html.j2          (Explore)
             render/templates/downloads.{de,en}.html.j2       (Downloads)
+            render/templates/questionnaires.{de,en}.html.j2 (Questionnaires)
             render/templates/_browse_table.{de,en}.html.j2 (embedded on Explore, shared
                                                              with browse.{de,en}.html.j2)
 Output:     index.html          (English Explore page, served at the Pages root)
             index.de.html
             downloads.en.html
             downloads.de.html
+            questionnaires.en.html
+            questionnaires.de.html
 
 Usage:
     python scripts/render_index.py --version 0.1.2 --generated 2026-08-13 \
@@ -35,12 +38,15 @@ Requires:
 import argparse
 import json
 from pathlib import Path
+from shutil import copyfile
 from jinja2 import Environment, FileSystemLoader
 
+from consolidate import SCOPES, filter_tree
 # The Explore page embeds the browse table partial, which uses md_html - share
 # render_html.py's filter instead of keeping a second copy (scripts/ is on
 # sys.path when run as `python scripts/render_index.py`).
 from render_html import md_html
+from questionnaires import questionnaire_rows
 
 ROOT = Path(__file__).parent.parent
 TEMPLATES_DIR = ROOT / "render" / "templates"
@@ -53,6 +59,8 @@ PAGES = [
     {"name": "index", "locale": "de", "active": "explore", "out": "index.de.html"},
     {"name": "downloads", "locale": "en", "active": "downloads", "out": "downloads.en.html"},
     {"name": "downloads", "locale": "de", "active": "downloads", "out": "downloads.de.html"},
+    {"name": "questionnaires", "locale": "en", "active": "questionnaires", "out": "questionnaires.en.html"},
+    {"name": "questionnaires", "locale": "de", "active": "questionnaires", "out": "questionnaires.de.html"},
 ]
 
 
@@ -61,7 +69,7 @@ def nav_href(name, locale):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Render the GitHub Pages landing/downloads pages")
+    parser = argparse.ArgumentParser(description="Render the GitHub Pages Explore, Downloads and Questionnaires pages")
     parser.add_argument("--version", required=True, help="Release version, e.g. 0.1.2")
     parser.add_argument("--generated", required=True, help="Generated date, e.g. 2026-08-13")
     parser.add_argument("--release-base", required=True, help="Base URL for release download assets")
@@ -74,6 +82,16 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
 
     profile = json.loads(Path(args.profile).read_text(encoding="utf-8"))
+    scoped_profiles = {
+        scope: {"categories": filter_tree(profile["categories"], scope)}
+        for scope in SCOPES
+    }
+
+    # Older release checkouts may not provide the script that the switch uses.
+    scope_script = out_dir / "render" / "scope.js"
+    if not scope_script.is_file():
+        scope_script.parent.mkdir(parents=True, exist_ok=True)
+        copyfile(ROOT / "render" / "scope.js", scope_script)
 
     env = Environment(
         loader=FileSystemLoader(str(TEMPLATES_DIR)),
@@ -84,7 +102,17 @@ def main():
     env.filters["md_html"] = md_html
 
     for page in PAGES:
-        template = env.get_template(f"{page['name']}.{page['locale']}.html.j2")
+        locale = page["locale"]
+        template_name = f"{page['name']}.{locale}.html.j2"
+        context = {}
+        if page["name"] == "questionnaires":
+            context = {
+                "questionnaires_by_scope": {
+                    scope: questionnaire_rows(scoped_profile, locale)
+                    for scope, scoped_profile in scoped_profiles.items()
+                },
+            }
+        template = env.get_template(template_name)
         content = template.render(
             version=args.version,
             generated=args.generated,
@@ -98,6 +126,7 @@ def main():
             nav_downloads_href=nav_href("downloads", page["locale"]),
             nav_sunburst_href=f"render/sunburst.{page['locale']}.html",
             nav_table_href=f"render/browse.{page['locale']}.html",
+            **context,
         )
         out_path = out_dir / page["out"]
         out_path.write_text(content, encoding="utf-8")
