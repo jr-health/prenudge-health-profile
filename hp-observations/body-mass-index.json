@@ -98,7 +98,7 @@
         ]
       }
     ],
-    "discussion": ""
+    "discussion": "Entschieden (Issue #7, 09.12.2026): Der BMI wird aus selbst eingegebener Körpergröße und Körpergewicht berechnet (bestätigt von Telbiomed, 30.11.2026). Keine eigene Wearable-Quelle. Eine Gerätequelle (z. B. vernetzte Waage) wird bei Bedarf später als eigenes Messinstrument mit tatsächlicher Quelle und Berechnung ergänzt. FHIR IG: umgesetzt in PR #52 (Issue #16)."
   },
   "en": {
     "template": "observation",
@@ -193,6 +193,6 @@
         ]
       }
     ],
-    "discussion": ""
+    "discussion": "Decided (issue #7, 2026-12-09): BMI is calculated from user-entered body height and body weight (confirmed by Telbiomed, 2026-11-30). No separate wearable source. A device source (e.g. a connected scale) will be added later as its own measurement instrument with its actual source and calculation, if needed. FHIR IG: implemented in PR #52 (issue #16)."
   }
 }
