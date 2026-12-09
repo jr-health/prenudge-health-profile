@@ -434,8 +434,8 @@
 
   <main>
 <h1 class="page-title">Table — PreNUDGE Health Profile</h1>    <div class="meta-bar">
-      <p class="meta-text">Version 0.1.27-test · Generated: 2026-12-07 ·
-        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/6a7054ccf8d27adb886f834158f7b755d969c1cd">6a7054c</a> ·
+      <p class="meta-text">Version 0.1.27-test · Generated: 2026-12-09 ·
+        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/5725447afb43d2b59d335595fb98829c5571a751">5725447</a> ·
         <a class="consortium-link" href="https://prenudge.at/#konsortium">PreNUDGE Consortium</a></p>
       <div class="lang-switch"><a data-keep-scope href="browse.en.html" class="active">EN</a><a data-keep-scope href="browse.de.html">DE</a></div>
     </div>
@@ -477,7 +477,7 @@
       <td>Body-Mass-Index (kg/m²)</td>
       <td><div>Questionnaire · manual (self-reported)</div></td>
       <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html" target="_blank" rel="noopener">at-prenudge-bmi-observation</a></div></td>
-      <td class="discussion"></td>
+      <td class="discussion"><p>Decided (issue #7, 2026-12-09): BMI is calculated from user-entered body height and body weight (confirmed by Telbiomed, 2026-11-30). No separate wearable source. A device source (e.g. a connected scale) will be added later as its own measurement instrument with its actual source and calculation, if needed. FHIR IG: implemented in PR #52 (issue #16).</p></td>
     </tr>
     <tr data-category="anthropometry" data-observation="waist-circumference" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e0d3de;"></span>Anthropometry</td>
