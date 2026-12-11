@@ -114,6 +114,7 @@ def main():
             }
         template = env.get_template(template_name)
         content = template.render(
+            locale=locale,
             version=args.version,
             generated=args.generated,
             release_base=args.release_base,
