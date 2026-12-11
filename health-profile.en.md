@@ -1,4 +1,4 @@
-# PreNUDGE Health Profile — Catalogue
+# PreNUDGE Health Profile — Metadata
 
 _Version: 0.1.28-test | Generated: 2026-12-11_
 
@@ -1842,5 +1842,6 @@ _Changes since version v0.1.28-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-12 | Theresa.Weitlaner |
 | 2026-12-11 | Thomas Truskaller |
 | 2026-12-11 | Philip Stampfer |

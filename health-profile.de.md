@@ -1,4 +1,4 @@
-# PreNUDGE Gesundheitsprofil — Katalog
+# PreNUDGE Gesundheitsprofil — Metadaten
 
 _Version: 0.1.28-test | Generiert: 2026-12-11_
 
@@ -3242,5 +3242,6 @@ _Änderungen seit Version v0.1.28-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-12-12 | Theresa.Weitlaner |
 | 2026-12-11 | Thomas Truskaller |
 | 2026-12-11 | Philip Stampfer |
