@@ -1,40 +1,11 @@
 {
   "version": "0.1.28-test",
-  "generated": "2026-12-11T12:48:37.023004+00:00",
+  "generated": "2026-12-11T12:49:04.438858+00:00",
   "scope": "combined",
-  "commit": "90b8d8ad5b75b9b43d7a8928a3bc5a40ff0f9e38",
+  "commit": "4c5f3e2d8f047ef2c2a8a2dfba7abfc4c9a4950c",
   "activity": {
-    "since": "v0.1.27-test",
-    "entries": [
-      {
-        "date": "2026-12-11",
-        "author": "Philip Stampfer"
-      },
-      {
-        "date": "2026-12-11",
-        "author": "Theresa Weitlaner"
-      },
-      {
-        "date": "2026-12-09",
-        "author": "Thomas Truskaller"
-      },
-      {
-        "date": "2026-12-07",
-        "author": "Philip Stampfer"
-      },
-      {
-        "date": "2026-12-03",
-        "author": "Theresa Weitlaner"
-      },
-      {
-        "date": "2026-12-03",
-        "author": "Theresa.Weitlaner"
-      },
-      {
-        "date": "2026-12-03",
-        "author": "shaide79"
-      }
-    ]
+    "since": "v0.1.28-test",
+    "entries": []
   },
   "categories": [
     {
