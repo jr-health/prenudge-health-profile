@@ -1,11 +1,15 @@
 {
   "version": "0.1.27-test",
-  "generated": "2026-12-11T10:14:12.076124+00:00",
+  "generated": "2026-12-11T12:02:13.342068+00:00",
   "scope": "combined",
-  "commit": "c91a93cae887156235e6427b4094841483905ee0",
+  "commit": "a325c9ed0f0a4cc0734abf7e81906a9f0eae934a",
   "activity": {
     "since": "v0.1.27-test",
     "entries": [
+      {
+        "date": "2026-12-11",
+        "author": "Philip Stampfer"
+      },
       {
         "date": "2026-12-11",
         "author": "Theresa Weitlaner"
@@ -9341,6 +9345,8 @@
                   {
                     "source-type": "Wearable device / sensor · automated",
                     "device": "",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "",
                     "unit": "min",
                     "data-format": "min",
@@ -9366,7 +9372,9 @@
                   },
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
-                    "device": "PSQI - Frage zum Einschlagen",
+                    "device": "PSQI - Frage zum Einschlafen",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "Wie lange hat es während der letzten vier Wochen gewöhnlich gedauert, bis Sie eingeschlafen sind?",
                     "unit": "Minuten",
                     "data-format": "min (ohne Sekunden)\n\nDie beiben Erhebungen (questionnaire, wearable) dürfen nicht miteinander verglichen werden.",
@@ -9422,6 +9430,8 @@
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "",
                     "unit": "",
                     "data-format": "",
@@ -9446,6 +9456,8 @@
                   },
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "",
                     "unit": "",
                     "data-format": "",
