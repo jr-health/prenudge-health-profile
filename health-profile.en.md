@@ -1842,5 +1842,5 @@ _Changes since version v0.1.28-test:_
 
 | Date | Author |
 |---|---|
-| 2026-12-11 | Thomas Truskaller |
 | 2026-12-11 | Philip Stampfer |
+| 2026-12-11 | Thomas Truskaller |

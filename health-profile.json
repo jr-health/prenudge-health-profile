@@ -1,18 +1,18 @@
 {
   "version": "0.1.28-test",
-  "generated": "2026-12-11T13:10:40.872688+00:00",
+  "generated": "2026-12-11T13:32:26.207862+00:00",
   "scope": "combined",
-  "commit": "1792793aaf8fca7a61319c4d7a5c2419ef83b5af",
+  "commit": "cae49737ac5e712daffd5a5f9a4f2797de076cfa",
   "activity": {
     "since": "v0.1.28-test",
     "entries": [
       {
         "date": "2026-12-11",
-        "author": "Thomas Truskaller"
+        "author": "Philip Stampfer"
       },
       {
         "date": "2026-12-11",
-        "author": "Philip Stampfer"
+        "author": "Thomas Truskaller"
       }
     ]
   },
