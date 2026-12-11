@@ -1,6 +1,6 @@
 # PreNUDGE Health Profile — Catalogue
 
-_Version: 0.1.27-test | Generated: 2026-12-09_
+_Version: 0.1.27-test | Generated: 2026-12-11_
 
 ---
 
@@ -229,7 +229,7 @@ Optional: alle 3 Monate
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **FHIR IG Status:** draft
-- **Sunburst Chart Status:** draft
+- **Sunburst Chart Status:** open
 
 ---
 
@@ -1842,6 +1842,7 @@ _Changes since version v0.1.27-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-11 | Theresa Weitlaner |
 | 2026-12-09 | Thomas Truskaller |
 | 2026-12-07 | Philip Stampfer |
 | 2026-12-03 | Theresa Weitlaner |

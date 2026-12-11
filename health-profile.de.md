@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Katalog
 
-_Version: 0.1.27-test | Generiert: 2026-12-09_
+_Version: 0.1.27-test | Generiert: 2026-12-11_
 
 ---
 
@@ -332,7 +332,7 @@ Männer: ideal >0,90; moderates Risiko 0,90-0,99; erhöhtes Risiko >1,00
 - **Einheit:** dichotom
 - **Datenformat:** Kategoriell
 - **FHIR IG Status:** draft
-- **Sunburst-Chart Status:** draft
+- **Sunburst-Chart Status:** open
 
 ---
 
@@ -3263,6 +3263,7 @@ _Änderungen seit Version v0.1.27-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-12-11 | Theresa Weitlaner |
 | 2026-12-09 | Thomas Truskaller |
 | 2026-12-07 | Philip Stampfer |
 | 2026-12-03 | Theresa Weitlaner |
