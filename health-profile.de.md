@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Katalog
 
-_Version: 0.1.27-test | Generiert: 2026-12-11_
+_Version: 0.1.28-test | Generiert: 2026-12-11_
 
 ---
 
@@ -77,7 +77,6 @@ _Version: 0.1.27-test | Generiert: 2026-12-11_
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
 - [Literaturverzeichnis](#literaturverzeichnis)
-- [Bearbeitungshistorie](#bearbeitungshistorie)
 
 ---
 
@@ -3256,17 +3255,3 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
-
-## Bearbeitungshistorie
-
-_Änderungen seit Version v0.1.27-test:_
-
-| Datum | Bearbeiter |
-|---|---|
-| 2026-12-11 | Philip Stampfer |
-| 2026-12-11 | Theresa Weitlaner |
-| 2026-12-09 | Thomas Truskaller |
-| 2026-12-07 | Philip Stampfer |
-| 2026-12-03 | Theresa Weitlaner |
-| 2026-12-03 | Theresa.Weitlaner |
-| 2026-12-03 | shaide79 |

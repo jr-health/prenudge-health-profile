@@ -434,8 +434,8 @@
 
   <main>
 <h1 class="page-title">Sunburst — PräNUDGE Gesundheitsprofil</h1>    <div class="meta-bar">
-      <p class="meta-text">Version 0.1.27-test · Generiert: 2026-12-11 ·
-        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/a325c9ed0f0a4cc0734abf7e81906a9f0eae934a">a325c9e</a> ·
+      <p class="meta-text">Version 0.1.28-test · Generiert: 2026-12-11 ·
+        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/4c5f3e2d8f047ef2c2a8a2dfba7abfc4c9a4950c">4c5f3e2</a> ·
         <a class="consortium-link" href="https://prenudge.at/#konsortium">PräNUDGE Konsortium</a></p>
       <div class="lang-switch"><a data-keep-scope href="sunburst.en.html">EN</a><a data-keep-scope href="sunburst.de.html" class="active">DE</a></div>
     </div>
@@ -448,6 +448,16 @@
   </div>
   <span class="toolbar-spacer"></span>
   <button type="button" id="btn-download-png" class="toolbar-btn">⭳ PNG herunterladen</button>
+</div>
+<div class="scope-bar" style="overflow-x: auto">
+  <span id="disease-label">Krankheit</span>
+  <div class="scope-switch" id="disease-switch" role="group" aria-labelledby="disease-label" style="flex-shrink: 0">
+    <button type="button" data-disease="" aria-pressed="true">Alle</button>
+    <button type="button" data-disease="Diabetes Mellitus Type 2" aria-pressed="false">Typ-2-Diabetes</button>
+    <button type="button" data-disease="COPD" aria-pressed="false">COPD</button>
+    <button type="button" data-disease="Colorectal Cancer" aria-pressed="false">Darmkrebs</button>
+    <button type="button" data-disease="Depression" aria-pressed="false">Depression</button>
+  </div>
 </div>
 <p class="disclaimer">Im Aufbau — diese Seite zeigt vorläufige Testdaten und wird noch weiterentwickelt. Inhalt und Layout können sich noch ändern.</p>
 <div class="panel sunburst-panel sunburst-standalone">
@@ -464,8 +474,8 @@
   <div id="tooltip"></div>
 </div>
 <script src="https://d3js.org/d3.v7.min.js"></script>
-<script src="scope.js?v=0.1.27-test"></script>
-<script src="sunburst.js?v=0.1.27-test"></script>
+<script src="scope.js?v=0.1.28-test"></script>
+<script src="sunburst.js?v=0.1.28-test"></script>
   </main>
 </div>
 
