@@ -1233,27 +1233,6 @@ max: in Minuten: 15.120/Woche
 **Spezifische Normen:**
 - 150 min-300 min körperliche Aktivität (Fonds Gesundes Österreich, 2020)
 
-**Fragebögen:**
-- **EHIS-PAQ (Q4-Q7)**: Q4: An wie vielen Tagen in einer typischen Woche fahren Sie mindestens 10 Minuten ohne Unterbrechung mit dem Fahrrad, um von Ort zu Ort zu gelangen?  
-
-Antwortmöglichkeit: Nie oder seltener als einmal pro Woche; 1 Tag pro Woche; 2 Tage pro Woche  
-
-3 Tage pro Woche;  4 Tage pro Woche; 5 Tage pro Woche; 6 Tage pro Woche; 7 Tage pro Woche 
-
-Q5: Wie lange fahren Sie an einem typischen Tag mit dem Fahrrad, um von Ort zu Ort zu gelangen? 
-
-Antwortmöglichkeit: 10 – 29 Minuten pro Tag;  30 – 59 Minuten pro Tag;  1 Stunde bis unter 2 Stunden pro Tag  
-
-2 Stunden bis unter 3 Stunden pro Tag;  3 Stunden pro Tag oder mehr 
-
-Q6: An wie vielen Tagen in einer typischen Woche üben Sie mindestens 10 Minuten ohne  Unterbrechung Sport, Fitness oder körperliche Aktivität in der Freizeit aus?  Zum Beispiel (Nordic-)Walking, Ballsport, Joggen, Fahrradfahren, Schwimmen, Aerobic, Rudern  oder Badminton  
-
-Antwortmöglichkeiten: Nie oder seltener als einmal pro Woche; 1 Tag pro Woche; 2 Tage pro Woche; 3 Tage pro Woche; 4 Tage pro Woche; 5 Tage pro Woche; 6 Tage pro Woche; 7 Tage pro Woche 
-
-Q7: Wie viel Zeit verbringen Sie insgesamt in einer typischen Woche mit Sport, Fitness oder  körperlicher Aktivität in der Freizeit?   
-
-Antwortmöglichkeit:  \_\_\_ Stunden und \_\_\_ Minuten pro Woche
-
 **Scoring-Algorithmus:** Q7: Stunden in Minuten umrechnen
 
 **Quellen:**
@@ -3263,4 +3242,5 @@ _Änderungen seit Version v0.1.28-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-12-11 | Thomas Truskaller |
 | 2026-12-11 | Philip Stampfer |
