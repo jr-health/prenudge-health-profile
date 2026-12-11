@@ -23,6 +23,8 @@
       {
         "source-type": "Questionnaire · manual (self-reported)",
         "device": "",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "**Husten Sie an den meisten Tagen seit mindestens 8 Wochen, ohne verkühlt zu sein?** \n\n_Antwortmöglichkeit:_ Ja/Nein (Frage von Tobias) hab nach Literatur gefragt, noch keine Antwort bekommen",
         "unit": "dichotom",
         "data-format": "Kategoriell",
@@ -36,7 +38,7 @@
         "terminology-codes": [],
         "pn-fhir-ig-link": "",
         "pn-fhir-ig-status": "draft",
-        "vis-status": "draft",
+        "vis-status": "open",
         "qualification": "",
         "app-providers": []
       }
@@ -66,6 +68,8 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
@@ -78,7 +82,7 @@
         "terminology-codes": [],
         "pn-fhir-ig-link": "",
         "pn-fhir-ig-status": "draft",
-        "vis-status": "draft",
+        "vis-status": "open",
         "qualification": "",
         "app-providers": []
       }
