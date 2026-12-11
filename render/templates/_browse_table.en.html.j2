@@ -17,6 +17,7 @@
 {% set instruments = o.get('measurement-instrument', []) or obs.de.get('measurement-instrument', []) %}
 {% set scope_ids = {'Minimalset': 'minimalset', 'Extension': 'extended'} %}
 {% set obs_scope = scope_ids.get(o.get('dataset-scope') or obs.de.get('dataset-scope'), '') %}
+{% set diseases = obs.de.get('disease-association') or obs.en.get('disease-association') %}
 {% set ns = namespace(source_types=[], fhir_statuses=[], fhir_links=[], vis_statuses=[]) %}
 {% for instr in instruments %}
 {% if instr.get('source-type') and instr['source-type'] not in ns.source_types %}
@@ -32,7 +33,7 @@
 {% set ns.vis_statuses = ns.vis_statuses + [instr['vis-status']] %}
 {% endif %}
 {% endfor %}
-    <tr data-category="{{ c.key | default(cat.de.key) }}" data-observation="{{ o.key | default(obs.de.key) }}" data-scope="{{ obs_scope }}" data-source-type="{{ ns.source_types | join(' ') }}" data-fhir-status="{{ ns.fhir_statuses | join(' ') }}" data-vis-status="{{ ns.vis_statuses | join(' ') }}">
+    <tr data-category="{{ c.key | default(cat.de.key) }}" data-observation="{{ o.key | default(obs.de.key) }}" data-scope="{{ obs_scope }}"{% if diseases %} data-diseases='{{ diseases | tojson }}'{% endif %} data-source-type="{{ ns.source_types | join(' ') }}" data-fhir-status="{{ ns.fhir_statuses | join(' ') }}" data-vis-status="{{ ns.vis_statuses | join(' ') }}">
       <td><span class="swatch" style="background-color: {{ c.color | default(cat.de.color) | default('#cccccc') }};"></span>{{ c.title | default(cat.de.title) }}</td>
       <td>{{ o.title | default(obs.de.title) }}</td>
       <td>{% for st in ns.source_types %}<div>{{ st }}</div>{% endfor %}</td>

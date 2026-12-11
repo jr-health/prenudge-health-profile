@@ -1,0 +1,10 @@
+<div class="scope-bar" style="overflow-x: auto">
+  <span id="disease-label">{{ 'Krankheit' if locale == 'de' else 'Disease' }}</span>
+  <div class="scope-switch" id="disease-switch" role="group" aria-labelledby="disease-label" style="flex-shrink: 0">
+    <button type="button" data-disease="" aria-pressed="true">{{ 'Alle' if locale == 'de' else 'All' }}</button>
+    <button type="button" data-disease="Diabetes Mellitus Type 2" aria-pressed="false">{{ 'Typ-2-Diabetes' if locale == 'de' else 'Type 2 diabetes' }}</button>
+    <button type="button" data-disease="COPD" aria-pressed="false">COPD</button>
+    <button type="button" data-disease="Colorectal Cancer" aria-pressed="false">{{ 'Darmkrebs' if locale == 'de' else 'Colorectal cancer' }}</button>
+    <button type="button" data-disease="Depression" aria-pressed="false">Depression</button>
+  </div>
+</div>

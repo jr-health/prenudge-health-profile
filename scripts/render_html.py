@@ -99,6 +99,7 @@ def main():
             template = env.get_template(f"{page['name']}.{locale}.html.j2")
             content = template.render(
                 profile=profile,
+                locale=locale,
                 version=version,
                 generated=generated,
                 base_path="../",

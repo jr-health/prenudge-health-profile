@@ -478,6 +478,7 @@ function renderSunburst(profile) {
   d3.select("#chart").selectAll("*").remove();
   const emptyEl = document.getElementById("chart-empty");
   if (emptyEl) emptyEl.style.display = profile.categories.length ? "none" : "";
+  if (chartWrap) chartWrap.hidden = !profile.categories.length;
   if (!profile.categories.length) {
     document.dispatchEvent(new CustomEvent("hp:select", {
       detail: { category: null, observation: null },
@@ -832,7 +833,7 @@ d3.json(profileSrc).then(profile => {
 
   // current() rather than a plain "combined": the switch may already have
   // been changed while the profile JSON was still in flight.
-  renderSunburst(HPScope.filterProfile(profile, HPScope.current()));
+  renderFilteredSunburst();
 }).catch(err => {
   document.body.innerHTML =
     `<p style="color:red;padding:2rem">Fehler beim Laden von ${profileSrc}:<br>
@@ -841,7 +842,9 @@ d3.json(profileSrc).then(profile => {
      <code>py -m http.server</code></p>`;
 });
 
-document.addEventListener("hp:scope", event => {
+function renderFilteredSunburst() {
   if (!fullProfile) return;
-  renderSunburst(HPScope.filterProfile(fullProfile, event.detail.scope));
-});
+  renderSunburst(HPScope.filterProfile(fullProfile, HPScope.current(), HPScope.currentDisease()));
+}
+document.addEventListener("hp:scope", renderFilteredSunburst);
+document.addEventListener("hp:disease", renderFilteredSunburst);

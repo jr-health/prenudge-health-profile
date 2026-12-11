@@ -1,8 +1,6 @@
-// Row visibility in the browse table is driven by two independent filters -
-// the data-set switch ("hp:scope", see scope.js) and the sunburst selection
-// ("hp:select") - plus pagination on top. All three are held as state here and
-// applied together. Letting each event set row.style.display on its own would
-// make whichever fired last silently undo the others.
+// Combine the data-set and disease switches (see scope.js) with the sunburst
+// selection ("hp:select") before paginating. Applying visibility separately
+// would let whichever filter fired last undo the others.
 //
 // Pagination runs over the rows that pass the filters, not over every row, so
 // the page count tracks the current data set rather than the full catalogue.
@@ -15,7 +13,6 @@
 (() => {
   const PAGE_SIZE = 10;
 
-  let scopeFilter = HPScope.current();
   let selection = { category: null, observation: null };
   let currentPage = 1;
 
@@ -30,8 +27,11 @@
 
   function matchingRows() {
     const { category, observation } = selection;
+    const scope = HPScope.current();
+    const disease = HPScope.currentDisease();
     return allRows().filter(row =>
-      (scopeFilter === "combined" || row.dataset.scope === scopeFilter) &&
+      (scope === HPScope.COMBINED || row.dataset.scope === scope) &&
+      (!disease || JSON.parse(row.dataset.diseases || "[]").includes(disease)) &&
       (!category    || row.dataset.category    === category) &&
       (!observation || row.dataset.observation === observation)
     );
@@ -74,14 +74,15 @@
     render();
   });
 
-  document.addEventListener("hp:scope", event => {
-    scopeFilter = event.detail.scope;
-    // The sunburst rebuilds from scratch on a scope change and returns to its
+  function filtersChanged() {
+    // The sunburst rebuilds from scratch when a filter changes and returns to its
     // root, so the selection it had dispatched no longer applies.
     selection = { category: null, observation: null };
     currentPage = 1;
     render();
-  });
+  }
+  document.addEventListener("hp:scope", filtersChanged);
+  document.addEventListener("hp:disease", filtersChanged);
 
   // Discussion column on/off. Purely presentational (a class on the table, CSS
   // hides the cells), so it doesn't touch row filtering or pagination. The choice
