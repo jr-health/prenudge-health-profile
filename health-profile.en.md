@@ -77,6 +77,7 @@ _Version: 0.1.28-test | Generated: 2026-12-11_
   - [Impairment of employment](#impairment-of-employment)
   - [Work ability (Score)](#work-ability-score)
 - [References](#references)
+- [Edit History](#edit-history)
 
 ---
 
@@ -1834,3 +1835,11 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Edit History
+
+_Changes since version v0.1.28-test:_
+
+| Date | Author |
+|---|---|
+| 2026-12-11 | Philip Stampfer |
