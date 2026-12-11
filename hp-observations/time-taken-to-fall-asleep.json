@@ -30,6 +30,8 @@
       {
         "source-type": "Wearable device / sensor · automated",
         "device": "",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "min",
         "data-format": "min",
@@ -55,7 +57,9 @@
       },
       {
         "source-type": "Questionnaire · manual (self-reported)",
-        "device": "PSQI - Frage zum Einschlagen",
+        "device": "PSQI - Frage zum Einschlafen",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "Wie lange hat es während der letzten vier Wochen gewöhnlich gedauert, bis Sie eingeschlafen sind?",
         "unit": "Minuten",
         "data-format": "min (ohne Sekunden)\n\nDie beiben Erhebungen (questionnaire, wearable) dürfen nicht miteinander verglichen werden.",
@@ -111,6 +115,8 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
@@ -135,6 +141,8 @@
       },
       {
         "source-type": "Questionnaire · manual (self-reported)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
