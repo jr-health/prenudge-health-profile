@@ -18,7 +18,7 @@ doesn't silently change every time someone opens the file.
 Usage:
     python scripts/inject_cover_page.py health-profile-v1.2.0-2026-08-26.de.docx \
         --reference "render/templates/PräNUDGE Berichtsvorlage.docx" \
-        --title "PreNUDGE Gesundheitsprofil — Katalog" \
+        --title "PreNUDGE Gesundheitsprofil — Metadaten" \
         --version 1.2.0 --generated 2026-08-26 --lang de
 
 Requires:
@@ -40,7 +40,10 @@ VERSION_LINE = {
     "en": "Version {version} · Generated: {generated}",
 }
 
-CONSORTIUM_LABEL = "The PreNUDGE Consortium"
+CONSORTIUM_LABEL = {
+    "de": "© 2026+ PräNUDGE Konsortium",
+    "en": "© 2026+ PreNUDGE Consortium",
+}
 CONSORTIUM_URL = "https://prenudge.at/#konsortium"
 
 
@@ -216,7 +219,7 @@ def inject_cover_page(docx_path, reference_path, title, version, generated, lang
             set_sdt_text(sdt, title)
             unwrap_sdt(sdt)
         elif alias == "Autor":
-            set_sdt_two_lines(sdt, version_line, CONSORTIUM_LABEL, consortium_rid)
+            set_sdt_two_lines(sdt, version_line, CONSORTIUM_LABEL[lang], consortium_rid)
             unwrap_sdt(sdt)
 
     for blip in cover_para.findall(".//" + qn("a:blip")):

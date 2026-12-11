@@ -139,14 +139,14 @@ jobs:
               asciidoctor "${STEM}.${lang}.adoc" -b docbook -o "/tmp/${STEM}.${lang}.xml"
               if [ "$lang" = "de" ]; then
                 toc_title="Inhaltsverzeichnis"
-                title="PreNUDGE Gesundheitsprofil — Katalog"
+                title="PreNUDGE Gesundheitsprofil — Metadaten"
                 case "$scope" in
                   minimalset) title="${title} (Minimalset)" ;;
                   extended)   title="${title} (Erweiterter Datensatz)" ;;
                 esac
               else
                 toc_title="Table of Contents"
-                title="PreNUDGE Health Profile — Catalogue"
+                title="PreNUDGE Health Profile — Metadata"
                 case "$scope" in
                   minimalset) title="${title} (Minimal Set)" ;;
                   extended)   title="${title} (Extended Set)" ;;

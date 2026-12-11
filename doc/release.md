@@ -63,7 +63,7 @@ im README) — mal zwei Sprachen, also **sechs `.docx`**:
 
 Der Gesamt-Export behält bewusst den **unveränderten Dateinamen ohne Suffix**, damit
 bestehende Download-Links und die Downloads-Seite weiter funktionieren. Das Deckblatt der
-beiden gefilterten Exporte trägt den Datensatz im Titel (z. B. „… — Katalog (Minimalset)").
+beiden gefilterten Exporte trägt den Datensatz im Titel (z. B. „… — Metadaten (Minimalset)").
 
 Die versionierten `.md`/`.adoc`/`.docx`-Reportdateien selbst committet der Workflow **nicht**
 zurück ins Repo — sie liegen ausschließlich am GitHub Release selbst, nicht im Quellcode-Baum.
