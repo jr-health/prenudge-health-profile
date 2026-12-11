@@ -1,0 +1,43 @@
+{% autoescape true %}
+<div class="panel table-panel">
+  <table aria-label="{{ page_name }}">
+    <thead>
+      <tr>
+        <th scope="col">{{ provider_heading }}</th>
+        <th scope="col">{{ app_heading }}</th>
+        <th scope="col">{{ minimal_heading }}</th>
+        <th scope="col">{{ extended_heading }}</th>
+      </tr>
+    </thead>
+    <tbody>
+{% for provider in providers %}
+      <tr>
+        <td>{{ provider.name or unspecified }}</td>
+        <td>{{ provider.app or unspecified }}</td>
+{% for scope, total in totals.items() %}
+        <td>
+{% set indicators = provider.indicators[scope] %}
+{% set count = indicators | length ~ ' ' ~ of ~ ' ' ~ total %}
+{% if indicators %}
+          <details>
+            <summary style="cursor: pointer; color: #004E64; font-weight: 600">{{ count }}</summary>
+            <ul style="padding-left: 1.25rem">
+{% for category, indicator in indicators %}
+              <li>{{ category or unspecified }} / {{ indicator or unspecified }}</li>
+{% endfor %}
+            </ul>
+          </details>
+{% else %}
+          {{ count }}
+{% endif %}
+        </td>
+{% endfor %}
+      </tr>
+{% else %}
+      <tr><td colspan="4">{{ empty_message }}</td></tr>
+{% endfor %}
+    </tbody>
+  </table>
+  <p class="panel-caption">{{ counting_note }}</p>
+</div>
+{% endautoescape %}

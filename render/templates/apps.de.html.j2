@@ -1,0 +1,15 @@
+{% extends "_base.de.html.j2" %}
+{% set page_name = 'Apps' %}
+{% block title %}{{ page_name }} — PräNUDGE Gesundheitsprofil{% endblock %}
+{% block page_title %}<h1 class="page-title">{{ page_name }} — PräNUDGE Gesundheitsprofil</h1>{% endblock %}
+{% block content %}
+{% set provider_heading = 'Anbieter / Hersteller' %}
+{% set app_heading = 'App-Name' %}
+{% set minimal_heading = 'Minimalset' %}
+{% set extended_heading = 'Erweitertes Set' %}
+{% set unspecified = 'keine Angabe' %}
+{% set of = 'von' %}
+{% set empty_message = 'Keine App-Anbieter in den Metadaten hinterlegt.' %}
+{% set counting_note = 'Klicke auf eine Anzahl, um die zugeordneten Indikatoren zu sehen. Jeder Indikator zählt pro App einmal.' %}
+{% include "_apps_table.html.j2" %}
+{% endblock %}

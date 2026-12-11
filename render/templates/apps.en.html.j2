@@ -1,0 +1,15 @@
+{% extends "_base.en.html.j2" %}
+{% set page_name = 'Apps' %}
+{% block title %}{{ page_name }} — PreNUDGE Health Profile{% endblock %}
+{% block page_title %}<h1 class="page-title">{{ page_name }} — PreNUDGE Health Profile</h1>{% endblock %}
+{% block content %}
+{% set provider_heading = 'Provider / manufacturer' %}
+{% set app_heading = 'App name' %}
+{% set minimal_heading = 'Minimal set' %}
+{% set extended_heading = 'Extended set' %}
+{% set unspecified = 'Not specified' %}
+{% set of = 'of' %}
+{% set empty_message = 'No app providers are listed in the metadata.' %}
+{% set counting_note = 'Select a count to see the associated indicators. Each indicator counts once per app.' %}
+{% include "_apps_table.html.j2" %}
+{% endblock %}

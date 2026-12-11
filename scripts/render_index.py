@@ -1,5 +1,5 @@
 """
-Renders the GitHub Pages Explore, Downloads and Questionnaires pages via Jinja2
+Renders the GitHub Pages Explore, Downloads, Questionnaires and Apps pages via Jinja2
 templates.
 
 Unlike render_html.py/render_doc.py, version/generated/release-base are not read from
@@ -17,6 +17,7 @@ Templates:  render/templates/_base.{de,en}.html.j2        (shared sidebar/shell)
             render/templates/index.{de,en}.html.j2          (Explore)
             render/templates/downloads.{de,en}.html.j2       (Downloads)
             render/templates/questionnaires.{de,en}.html.j2 (Questionnaires)
+            render/templates/apps.{de,en}.html.j2           (Apps)
             render/templates/_browse_table.{de,en}.html.j2 (embedded on Explore, shared
                                                              with browse.{de,en}.html.j2)
 Output:     index.html          (English Explore page, served at the Pages root)
@@ -25,6 +26,8 @@ Output:     index.html          (English Explore page, served at the Pages root)
             downloads.de.html
             questionnaires.en.html
             questionnaires.de.html
+            apps.en.html
+            apps.de.html
 
 Usage:
     python scripts/render_index.py --version 0.1.2 --generated 2026-08-13 \
@@ -41,6 +44,7 @@ from pathlib import Path
 from shutil import copyfile
 from jinja2 import Environment, FileSystemLoader
 
+from apps import apps_overview
 from consolidate import SCOPES, filter_tree
 # The Explore page embeds the browse table partial, which uses md_html - share
 # render_html.py's filter instead of keeping a second copy (scripts/ is on
@@ -61,6 +65,8 @@ PAGES = [
     {"name": "downloads", "locale": "de", "active": "downloads", "out": "downloads.de.html"},
     {"name": "questionnaires", "locale": "en", "active": "questionnaires", "out": "questionnaires.en.html"},
     {"name": "questionnaires", "locale": "de", "active": "questionnaires", "out": "questionnaires.de.html"},
+    {"name": "apps", "locale": "en", "active": "apps", "out": "apps.en.html"},
+    {"name": "apps", "locale": "de", "active": "apps", "out": "apps.de.html"},
 ]
 
 
@@ -69,7 +75,7 @@ def nav_href(name, locale):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Render the GitHub Pages Explore, Downloads and Questionnaires pages")
+    parser = argparse.ArgumentParser(description="Render the GitHub Pages catalogue pages")
     parser.add_argument("--version", required=True, help="Release version, e.g. 0.1.2")
     parser.add_argument("--generated", required=True, help="Generated date, e.g. 2026-08-13")
     parser.add_argument("--release-base", required=True, help="Base URL for release download assets")
@@ -112,6 +118,9 @@ def main():
                     for scope, scoped_profile in scoped_profiles.items()
                 },
             }
+        elif page["name"] == "apps":
+            providers, totals = apps_overview(profile.get("data_providers") or [], scoped_profiles, locale)
+            context = {"providers": providers, "totals": totals}
         template = env.get_template(template_name)
         content = template.render(
             locale=locale,
