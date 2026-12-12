@@ -48,7 +48,12 @@
       }
     ],
     "population": "erwachsene Allgemeinbevölkerung",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2",
+      "COPD",
+      "Colorectal Cancer",
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Wearable device / sensor · automated",
@@ -197,7 +202,12 @@
       }
     ],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2",
+      "COPD",
+      "Colorectal Cancer",
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Wearable device / sensor · automated",

@@ -10,7 +10,10 @@
     "citizen-info": "",
     "verified-health-links": [],
     "population": "erwachsene Allgemeinbevölkerung",
-    "disease-association": [],
+    "disease-association": [
+      "COPD",
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
@@ -67,7 +70,10 @@
     "citizen-info": "",
     "verified-health-links": [],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "COPD",
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",

@@ -10,7 +10,9 @@
     "citizen-info": "Milch und Milchprodukte liefern reichlich Calcium, Vitamin B12, Eiweiß, Jod und Vitamin B2. Konsumieren Sie täglich 2 Portionen Milch und Milchprodukte. Bevorzugen Sie fettärmere und ungesüßte Produkte. Ideal sind je 1 Portion „weiße“ Milchprodukte (z.B. Milch, Joghurt, Topfen, Buttermilch, Hüttenkäse) und 1 Portion „gelbe“ Milchprodukte (= Käse). 1 Portion Milch/Milchprodukte entspricht einem Glas/Becher mit 150-200 ml bzw. 2 handflächengroßen dünnen Scheiben Käse.\n\nPflanzendrinks stellen keinen gleichwertigen Ersatz für Kuhmilch dar, da sie unterschiedliche Nährstoffgehalte aufweisen. Wer weniger Milch und Joghurt konsumiert, sollte bei pflanzlichen Produkten (z. B. Sojadrinks) auf ungesüßte Produkte mit zugesetztem Calcium, Vitamin B12 und Vitamin B2 zurückgreifen.",
     "verified-health-links": [],
     "population": "erwachsene Allgemeinbevölkerung",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
@@ -84,7 +86,9 @@
     "citizen-info": "",
     "verified-health-links": [],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",

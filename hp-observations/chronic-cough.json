@@ -18,7 +18,9 @@
       }
     ],
     "population": "erwachsene Allgemeinbevölkerung",
-    "disease-association": [],
+    "disease-association": [
+      "COPD"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
@@ -64,7 +66,9 @@
       }
     ],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "COPD"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",

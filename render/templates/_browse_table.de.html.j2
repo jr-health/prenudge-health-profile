@@ -1,10 +1,17 @@
+{%- macro type_label(st) -%}
+{%- if st.startswith('Questionnaire') -%}Fragebogen{%- elif st.startswith('Wearable') -%}Wearable{%- else -%}{{ st }}{%- endif -%}
+{%- endmacro -%}
+{%- macro type_chip(st) -%}
+<span class="inst-label {{ 'inst-w' if st.startswith('Wearable') else 'inst-q' }}">{{ type_label(st) }}</span>
+{%- endmacro -%}
 <table id="browse-table">
   <thead>
     <tr>
       <th>Kategorie</th>
       <th>Beobachtung / Gesundheitsindikator</th>
-      <th>Messinstrument</th>
-      <th>FHIR IG</th>
+      <th class="instrument">Messinstrument</th>
+      <th class="frequency">Frequenz <span class="th-sub">(mindestens / optional)</span></th>
+      <th class="fhir">FHIR IG</th>
       <th class="discussion">Diskussion</th>
     </tr>
   </thead>
@@ -36,13 +43,17 @@
     <tr data-category="{{ c.key }}" data-observation="{{ o.key }}" data-scope="{{ obs_scope }}"{% if diseases %} data-diseases='{{ diseases | tojson }}'{% endif %} data-source-type="{{ ns.source_types | join(' ') }}" data-fhir-status="{{ ns.fhir_statuses | join(' ') }}" data-vis-status="{{ ns.vis_statuses | join(' ') }}">
       <td><span class="swatch" style="background-color: {{ c.color | default('#cccccc') }};"></span>{{ c.title | default(cat.en.title) }}</td>
       <td>{{ o.title | default(obs.en.title) }}</td>
-      <td>{% for st in ns.source_types %}<div>{{ st }}</div>{% endfor %}</td>
-      <td>{% for link in ns.fhir_links %}
-{% set name = link.split('/')[-1] | replace('.html', '') %}
-{% if name.startswith('StructureDefinition-') %}{% set name = name[20:] %}{% endif %}
-{% if name.startswith('Questionnaire-') %}{% set name = name[14:] %}{% endif %}
-<div><a href="{{ link }}" target="_blank" rel="noopener">{{ name }}</a></div>
-{%- endfor %}</td>
+      {#- One cell spanning the instrument, frequency and FHIR IG columns: each instrument is a
+          three-column grid row, so name, frequency and FHIR resource line up at the same height. -#}
+      <td class="instr-cell" colspan="3">{% set de_instruments = obs.de.get('measurement-instrument', []) or [] %}{% for instr in instruments %}{% set de_instr = de_instruments[loop.index0] if de_instruments | length > loop.index0 else {} %}{% set device = instr.get('device') or de_instr.get('device') or '' %}{% set link = instr.get('pn-fhir-ig-link') or de_instr.get('pn-fhir-ig-link') or '' %}{% if instr.get('source-type') or device or link or instr.get('acquisition-frequency') or instr.get('recommended-monitoring-frequency') %}
+<div class="instr-row">
+<div>{% if instr.get('source-type') %}{{ type_chip(instr['source-type']) }}{% endif %}{% if (device | lower | trim) not in ['wearable', 'wearables'] %}{{ device }}{% endif %}</div>
+<div>{% if instr.get('acquisition-frequency') or instr.get('recommended-monitoring-frequency') %}
+{% if instr.get('acquisition-frequency') %}<span class="freq-key">mindestens</span>{{ instr['acquisition-frequency'] | e | replace('\n', '<br>') | safe }}{% endif %}
+{% if instr.get('recommended-monitoring-frequency') %}<span class="freq-key">optional</span>{{ instr['recommended-monitoring-frequency'] | e | replace('\n', '<br>') | safe }}{% endif %}{% endif %}</div>
+<div>{% if link %}{% set name = link.split('/')[-1] | replace('.html', '') %}{% if name.startswith('StructureDefinition-') %}{% set name = name[20:] %}{% endif %}{% if name.startswith('Questionnaire-') %}{% set name = name[14:] %}{% endif %}<a href="{{ link }}" target="_blank" rel="noopener">{{ name }}</a>{% endif %}</div>
+</div>
+{% endif %}{% endfor %}</td>
       <td class="discussion">{{ (o.get('discussion') or obs.en.get('discussion')) | md_html }}</td>
     </tr>
 {% endfor %}

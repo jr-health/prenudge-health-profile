@@ -223,6 +223,15 @@
   .table-panel tbody tr:hover { background: #f5f5f5; }
   .table-panel td div + div { margin-top: 0.5rem; }
   .table-panel td.discussion { min-width: 14rem; }
+  .table-panel th.instrument, .table-panel th.frequency, .table-panel th.fhir { width: 15%; min-width: 11rem; }
+  .table-panel td.instr-cell { padding: 0; }
+  .table-panel .instr-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .table-panel .instr-row > div { padding: 0.5rem 0.6rem; margin-top: 0; overflow-wrap: anywhere; }
+  .table-panel .instr-row + .instr-row { border-top: 1px solid #eee; margin-top: 0; }
+  .table-panel .inst-label { display: block; font-weight: 600; color: #888; }
+  .table-panel .freq-key { display: block; font-size: 0.75rem; color: #888; margin-top: 0.25rem; }
+  .table-panel .freq-key:first-child { margin-top: 0; }
+  .table-panel .th-sub { display: block; font-weight: 400; font-size: 0.75rem; color: #888; }
   .table-panel td.discussion p { margin: 0; }
   .table-panel td.discussion p + p { margin-top: 0.5rem; }
   .table-panel table.hide-discussion .discussion { display: none; }

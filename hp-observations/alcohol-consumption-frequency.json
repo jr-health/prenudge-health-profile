@@ -110,7 +110,11 @@
       }
     ],
     "population": "erwachsene Allgemeinbevölkerung",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2",
+      "Colorectal Cancer",
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
@@ -342,7 +346,11 @@
       }
     ],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2",
+      "Colorectal Cancer",
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",

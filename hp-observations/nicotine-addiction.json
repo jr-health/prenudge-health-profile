@@ -10,7 +10,9 @@
     "citizen-info": "",
     "verified-health-links": [],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "COPD"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
@@ -67,7 +69,9 @@
     "citizen-info": "",
     "verified-health-links": [],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "COPD"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",

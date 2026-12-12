@@ -10,7 +10,10 @@
     "citizen-info": "\"Der Bauchumfang bzw. Taillenumfang  bezeichnet den in der Mitte zwischen dem unteren Rippenbogen und dem Beckenkamm gemessenen Körperumfang. Die Messung des Bauchumfangs ist eine indirekte Methode zur Bestimmung des in der Bauchhöhle liegenden Fettgewebes, des sogenannten Bauchfettes.\"",
     "verified-health-links": [],
     "population": "erwachsene Allgemeinbevölkerung",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2",
+      "Colorectal Cancer"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
@@ -74,7 +77,10 @@
     "citizen-info": "",
     "verified-health-links": [],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "Diabetes Mellitus Type 2",
+      "Colorectal Cancer"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",

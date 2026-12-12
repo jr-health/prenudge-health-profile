@@ -10,7 +10,9 @@
     "citizen-info": "“Ein gewisses Maß an Stress ist positive. Er bewirkt, dass unser Körper Adrenalin ausschüttet, was uns hilft, Aufgaben und Projekte zu bewältigen, und sogar unsere Leistungsfähigkeit und Problemlösungsfähigkeit steigern kann. Chronischer stress jedoch, der ständig vorhanden ist und über einen längeren Zeitraum anhält, kann lähmend und überwältigend sein. Chronischer Stress kann sowohl unser körperliches als auch unser psychisches Wohlbefinden beeinträchtigen, indem er eine Vielzahl von Problemen verursacht, darunter Angstzustände, Schlaflosigkeit, Muskelschmerzen, Bluthochdruck und ein geschwächtes Immunsystem. Forschungsergebnisse zeigen, dass Stress zur Entstehung schwerwiegender Erkrankungen wie Herzkrankheiten, Depressionen und Adipositas beitragen kann“ (APA, 2024).",
     "verified-health-links": [],
     "population": "erwachsene Allgemeinbevölkerung",
-    "disease-association": [],
+    "disease-association": [
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
@@ -73,7 +75,9 @@
     "citizen-info": "",
     "verified-health-links": [],
     "population": "",
-    "disease-association": [],
+    "disease-association": [
+      "Depression"
+    ],
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
