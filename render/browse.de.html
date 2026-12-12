@@ -223,6 +223,15 @@
   .table-panel tbody tr:hover { background: #f5f5f5; }
   .table-panel td div + div { margin-top: 0.5rem; }
   .table-panel td.discussion { min-width: 14rem; }
+  .table-panel th.instrument, .table-panel th.frequency, .table-panel th.fhir { width: 15%; min-width: 11rem; }
+  .table-panel td.instr-cell { padding: 0; }
+  .table-panel .instr-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .table-panel .instr-row > div { padding: 0.5rem 0.6rem; margin-top: 0; overflow-wrap: anywhere; }
+  .table-panel .instr-row + .instr-row { border-top: 1px solid #eee; margin-top: 0; }
+  .table-panel .inst-label { display: block; font-weight: 600; color: #888; }
+  .table-panel .freq-key { display: block; font-size: 0.75rem; color: #888; margin-top: 0.25rem; }
+  .table-panel .freq-key:first-child { margin-top: 0; }
+  .table-panel .th-sub { display: block; font-weight: 400; font-size: 0.75rem; color: #888; }
   .table-panel td.discussion p { margin: 0; }
   .table-panel td.discussion p + p { margin-top: 0.5rem; }
   .table-panel table.hide-discussion .discussion { display: none; }
@@ -439,8 +448,8 @@
 
   <main>
 <h1 class="page-title">Tabelle — PräNUDGE Gesundheitsprofil</h1>    <div class="meta-bar">
-      <p class="meta-text">Version 0.1.29-test · Generiert: 2026-12-11 ·
-        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/77ca03f204f1920cd9c916bbaad69a978490012e">77ca03f</a> ·
+      <p class="meta-text">Version 0.1.29-test · Generiert: 2026-12-12 ·
+        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/31f186257fd067a1b469d305d30375f1dda8efed">31f1862</a> ·
         <a class="consortium-link" href="https://prenudge.at/#konsortium">© 2026+ PräNUDGE Konsortium</a></p>
       <div class="lang-switch"><a data-keep-scope href="browse.en.html">EN</a><a data-keep-scope href="browse.de.html" class="active">DE</a></div>
     </div>
@@ -474,416 +483,636 @@
     <tr>
       <th>Kategorie</th>
       <th>Beobachtung / Gesundheitsindikator</th>
-      <th>Messinstrument</th>
-      <th>FHIR IG</th>
+      <th class="instrument">Messinstrument</th>
+      <th class="frequency">Frequenz <span class="th-sub">(mindestens / optional)</span></th>
+      <th class="fhir">FHIR IG</th>
       <th class="discussion">Diskussion</th>
     </tr>
   </thead>
   <tbody>
-    <tr data-category="alcohol" data-observation="alcohol-consumption-frequency-and-amount" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="alcohol" data-observation="alcohol-consumption-frequency-and-amount" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #00a256;"></span>Alkohol</td>
-      <td>Alkohol (Tage/Woche oder Getränke/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html" target="_blank" rel="noopener">at-prenudge-alcoholuse-observation</a></div></td>
+      <td>Alkohol (Tage/Woche oder Getränke/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>2x pro Jahr (kategorisch), in der Folge nur Veränderungen abfragen<br>Optional: täglich/wöchentlich (numerische/metrische Variable)</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html" target="_blank" rel="noopener">at-prenudge-alcoholuse-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Literatur dazu von wo die zweite Frage kommt ()</p></td>
     </tr>
-    <tr data-category="anthropometry" data-observation="body-mass-index" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="anthropometry" data-observation="body-mass-index" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e0d3de;"></span>Anthropometrie</td>
-      <td>Body-Mass-Index (kg/m²)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html" target="_blank" rel="noopener">at-prenudge-bmi-observation</a></div></td>
+      <td>Body-Mass-Index (kg/m²)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Selbstangaben</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>Minimum: 2x pro Jahr<br>Optional: alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html" target="_blank" rel="noopener">at-prenudge-bmi-observation</a></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="anthropometry" data-observation="waist-circumference" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="anthropometry" data-observation="waist-circumference" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e0d3de;"></span>Anthropometrie</td>
-      <td>Taillen-/Bauchumfang (cm)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Taillen-/Bauchumfang (cm)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Selbstmessung</div>
+<div><span class="freq-key">mindestens</span>2x/Jahr</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="anthropometry" data-observation="waist-to-hip-ratio" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="anthropometry" data-observation="waist-to-hip-ratio" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e0d3de;"></span>Anthropometrie</td>
-      <td>Hüft-Taillen-Verhältnis</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Hüft-Taillen-Verhältnis</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>selbst-gemessene Werte</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="chronic-cough" data-observation="chronic-cough" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="open">
+    <tr data-category="chronic-cough" data-observation="chronic-cough" data-scope="minimalset" data-diseases='["COPD"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="open">
       <td><span class="swatch" style="background-color: ;"></span>Husten</td>
-      <td>Husten</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Husten</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>nach Rücksprache mit Dr Breyer aus dem LEAD-Team, habe ich die Bestätigung erhalten, dass diese Frage tatsächlich so in LEAD verwendet wurde. Die einzige Änderung betrifft die zeitliche Komponente, da es in der Zwischenzeit eine Änderung der Leitlinien von 12 auf 8 Wochen bei der Definition gegeben hat.</p><p>Finde gerne anbei dazu noch eine Publikation aus LEAD zu <em>chronic cough</em> zur Referenzierung.</p><p>Liebe Grüße,</p><p>Tobias</p></td>
     </tr>
-    <tr data-category="nutrition" data-observation="cereals-potatoes-portions-day" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="cereals-potatoes-portions-day" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Getreide/Erdäpfel (Portionen/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Getreide/Erdäpfel (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>österreichische Ernährungsempfehlungen</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="dairy-products-portions-day" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="dairy-products-portions-day" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Milchprodukte (Portionen/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Milchprodukte (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>österreichische Ernährungsempfehlungen</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
     <tr data-category="nutrition" data-observation="eggs" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Eier (Portionen/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Eier (Portionen/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Frage nach den Ernährungsempfehlungen</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="fish-portions-week" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="fish-portions-week" data-scope="extended" data-diseases='["Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Fisch (Portionen/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Fisch (Portionen/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Frage die die Österreichischen Ernährungsempfehlungen abfragt</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="vegetable-consumption" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="vegetable-consumption" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Gemüse (Portionen/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-vegetableportions-observation</a></div></td>
+      <td>Gemüse (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-vegetableportions-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Bei allen Ernährungsfragen von der letzten Woche.</p><p>Bild das beim GDA und in der Citizen-App entstehen soll, soll der Ernährungspyramide entsprechen.</p></td>
     </tr>
-    <tr data-category="nutrition" data-observation="legumes-portions-week" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="legumes-portions-week" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Hülsenfrüchte (Portionen/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Hülsenfrüchte (Portionen/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>österreichischen Ernährungsempfehlungen</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Comment Sandra: wir sind uns bei der Abfragefrequenz noch uneinheitlich.</p><p>Frage: alle 6 Monate oder 1xpro Jahr</p></td>
     </tr>
-    <tr data-category="nutrition" data-observation="meat-portions-week" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="meat-portions-week" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Fleisch (Portionen/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Fleisch (Portionen/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Frage nach den österreichischen Ernährungsempfehlungen</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="non-alcoholic-unsweetened-drinks-glasses-day" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="non-alcoholic-unsweetened-drinks-glasses-day" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Alkoholfreie, ungesüßte Getränke (Gläser/Tag) - österreichische Ernährungsempfehlungen</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Alkoholfreie, ungesüßte Getränke (Gläser/Tag) - österreichische Ernährungsempfehlungen</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Österreichische Ernährungsempfehlungen</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="fruit-consumption" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="fruit-consumption" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Obst (Portionen/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-fruitportions-observation</a></div></td>
+      <td>Obst (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-fruitportions-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>ich finde es fehlt noch die Spezifische erklärung</p></td>
     </tr>
-    <tr data-category="nutrition" data-observation="oils-fats-nuts-seeds-portions-day" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="oils-fats-nuts-seeds-portions-day" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Öle/Fette/Nüsse/Samen (Portionen/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Öle/Fette/Nüsse/Samen (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>österreichischen Ernährungsempfehlungen</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="sugary-salty-foods-portions-week" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="sugary-salty-foods-portions-week" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Zucker- fettes und salzreiche Lebensmittel (Portionen/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-sugarsalty-observation</a></div></td>
+      <td>Zucker- fettes und salzreiche Lebensmittel (Portionen/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Österreichische Ernährungsempfehlungen (AGES, n.d.)</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 6 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-sugarsalty-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Bei allen Ernährungsfragen von der letzten Woche.</p><p>Bild das beim GDA und in der Citizen-App entstehen soll, soll der Ernährungspyramide entsprechen.</p><p>Von FHIR IG Review: Von medicus.ai kam die Frage, warum die ursprünglich angedachte Frage DH6 vom ATHIS nach zuckerhaltigen Erfrischungsgetränken auf "Konsumhäufigkeit fett-, zucker- und salzreicher Lebensmittel" geändert wurde? Macht es Sinn eine abgeänderte Frage statt der DH6 ATHIS Frage zu verwenden?</p></td>
     </tr>
-    <tr data-category="physical-activity" data-observation="moderate-vigorous-endurance-oriented-activity-minutes-week" data-scope="minimalset" data-source-type="Wearable device / sensor · automated Questionnaire · manual (self-reported)" data-fhir-status="planned amendment needed" data-vis-status="published">
+    <tr data-category="physical-activity" data-observation="moderate-vigorous-endurance-oriented-activity-minutes-week" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer", "Depression"]' data-source-type="Wearable device / sensor · automated Questionnaire · manual (self-reported)" data-fhir-status="planned amendment needed" data-vis-status="published">
       <td><span class="swatch" style="background-color: #9bc6a0;"></span>Körperliche Aktivität</td>
-      <td>Moderate und intensive ausdauerorientierte Aktivität (Minuten/Woche)</td>
-      <td><div>Wearable device / sensor · automated</div><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html" target="_blank" rel="noopener">at-prenudge-physical-activity-minutes-observation</a></div><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html" target="_blank" rel="noopener">EhisPaqPhysicalActivityQuestionnaire</a></div></td>
+      <td>Moderate und intensive ausdauerorientierte Aktivität (Minuten/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span></div>
+<div><span class="freq-key">mindestens</span>2x Jahr<br>7 Tage Tragedauer<br>Mindestens 4 valide Tage<br>Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag<span class="freq-key">optional</span>wöchentlich</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html" target="_blank" rel="noopener">at-prenudge-physical-activity-minutes-observation</a></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>European Health Interview Survey – Physical Activity Questionnaire (EHIS-PAQ) (Finger et al., 2015)</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html" target="_blank" rel="noopener">EhisPaqPhysicalActivityQuestionnaire</a></div>
+</div>
+</td>
       <td class="discussion"><p>Fragebogen und/oder Wearable</p><p>(messen unterschiedliche Dinge und können nicht umgerechnet werden!)</p><p>Von FHIR IG Review: @APCA fragen ob folgende Änderung bzgl. LOINC Codes Sinn macht oder etwas dagegen spricht:</p><p>- 77592-4 → 101689-8 "Duration of moderate activity"<br>- 77593-2 → 101690-6 "Duration of vigorous activity"</p><p>Antwort APCA (09.11.2026): Änderung umgesetzt – Wearable-Codes jetzt 101691-4 (gesamt), 101689-8 „Duration of moderate activity“ und 101690-6 „Duration of vigorous activity“ (generische Duration-Observables, konsistent zu 101691-4; 77592-4/77593-2 sind IPAQ-Fragebogen-Items). SNOMED 246501002 „Technique“ entfernt (Qualifier ohne Aussage). Für den IG: ×2-Regel für intensive Minuten dokumentieren. Codes verifiziert (tx.fhir.org, SNOMED CT Int./LOINC).</p></td>
     </tr>
-    <tr data-category="physical-activity" data-observation="walking-steps-day" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="physical-activity" data-observation="walking-steps-day" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD"]' data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #9bc6a0;"></span>Körperliche Aktivität</td>
-      <td>Gehen (Schritte/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div><div>Wearable device / sensor · automated</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html" target="_blank" rel="noopener">StepCountEhisPaqQuestionnaire</a></div><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html" target="_blank" rel="noopener">at-prenudge-stepcount-observation</a></div></td>
+      <td>Gehen (Schritte/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>European Health Interview Survey – Physical Activity Questionnaire (EHIS-PAQ) (Finger et al., 2015)</div>
+<div><span class="freq-key">mindestens</span>2x pro Jahr<span class="freq-key">optional</span>Optimum: täglich</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html" target="_blank" rel="noopener">StepCountEhisPaqQuestionnaire</a></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span></div>
+<div><span class="freq-key">mindestens</span>2x Jahr<br>7 Tage Tragedauer<br>Mindestens 4 valide Tage<br>Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag<span class="freq-key">optional</span>Täglich</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html" target="_blank" rel="noopener">at-prenudge-stepcount-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Fragebogen und/oder Wearable</p><p>Anmerkung: Fragen des z.B. EHIS-PAQ können nicht mit gemessenen Daten verglichen werden!</p></td>
     </tr>
-    <tr data-category="physical-activity" data-observation="balance-training" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="physical-activity" data-observation="balance-training" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #9bc6a0;"></span>Körperliche Aktivität</td>
-      <td>Gleichgewichtstraining</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Gleichgewichtstraining</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div><span class="freq-key">mindestens</span>Minimum: 2x pro Jahr<span class="freq-key">optional</span>Optional: alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="physical-activity" data-observation="flexibility-training-units-weeks" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="physical-activity" data-observation="flexibility-training-units-weeks" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #9bc6a0;"></span>Körperliche Aktivität</td>
-      <td>Beweglichkeitstraining (Einheiten/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Beweglichkeitstraining (Einheiten/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>nicht standardisierte Frage, fragt die Bewegungsempfehlungen ab</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>Minimum: 2x pro Jahr<br>Optional: alle 3 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="physical-activity" data-observation="muscle-strengthening-exercises-units-week" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="physical-activity" data-observation="muscle-strengthening-exercises-units-week" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #9bc6a0;"></span>Körperliche Aktivität</td>
-      <td>Muskelkräftigende Übungen (Einheiten/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div><div>Wearable device / sensor · automated</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html" target="_blank" rel="noopener">EhisPaqMuscleStrengtheningQuestionnaire</a></div><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html" target="_blank" rel="noopener">at-prenudge-muscle-strengthening-observation</a></div></td>
+      <td>Muskelkräftigende Übungen (Einheiten/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>European Health Interview Survey – Physical Activity Questionnaire (EHIS-PAQ) (Finger et al., 2015)</div>
+<div><span class="freq-key">mindestens</span>2x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html" target="_blank" rel="noopener">EhisPaqMuscleStrengtheningQuestionnaire</a></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span></div>
+<div><span class="freq-key">mindestens</span>2x Jahr<br>7 Tage Tragedauer<br>Mindestens 4 valide Tage<span class="freq-key">optional</span>Wöchentlich</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html" target="_blank" rel="noopener">at-prenudge-muscle-strengthening-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Fragebogen und/oder Wearable</p></td>
     </tr>
-    <tr data-category="physical-activity" data-observation="sitting-hours-per-day" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="physical-activity" data-observation="sitting-hours-per-day" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #9bc6a0;"></span>Körperliche Aktivität</td>
-      <td>Sitzzeit (Stunden/Tag)</td>
-      <td><div>Questionnaire · manual (self-reported)</div><div>Wearable device / sensor · automated</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html" target="_blank" rel="noopener">EhisPaqSittingHoursQuestionnaire</a></div><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html" target="_blank" rel="noopener">at-prenudge-sitting-hours-observation</a></div></td>
+      <td>Sitzzeit (Stunden/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>European Health Interview Survey – Physical Activity Questionnaire (EHIS-PAQ) (Finger et al., 2015)</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html" target="_blank" rel="noopener">EhisPaqSittingHoursQuestionnaire</a></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span>Wearable, Smartphone</div>
+<div><span class="freq-key">mindestens</span>2x/Jahr<span class="freq-key">optional</span>Täglich</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html" target="_blank" rel="noopener">at-prenudge-sitting-hours-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Fragebogen und/oder Wearable</p></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="potential-access-barriers" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="potential-access-barriers" data-scope="extended" data-diseases='["Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Diskriminierung im Gesundheitssystem</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Diskriminierung im Gesundheitssystem</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Diskriminierung im Gesundheitssystem -Survey on Health Care Access and Experiences -</div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Sandra:</p><p>1) Beschreibung ausständig;</p><p>2) Da müssten wir eine Forward und Backward translation machen</p></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="self-reported-stress" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="self-reported-stress" data-scope="minimalset" data-diseases='["Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Stress</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html" target="_blank" rel="noopener">at-prenudge-bdsst-score-observation</a></div></td>
+      <td>Stress</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Brief Daily Stressors Screening Tool</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html" target="_blank" rel="noopener">at-prenudge-bdsst-score-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>kann sein, dass wir noch was unterschreiben müssen.</p><p>Sandra kümmert sich darum</p></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="self-reported-resilience" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="self-reported-resilience" data-scope="extended" data-diseases='["Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Resilienz</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Resilienz</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Brief Resilience Scale</div>
+<div><span class="freq-key">mindestens</span>1mal pro Jahr<span class="freq-key">optional</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Sandra:</p><p>1) Beschreibung ausständig</p><p>2) ist auf deutsch vorhanden (hier ist nichts mehr notwendig)</p></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="self-reported-emotional-burden" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="self-reported-emotional-burden" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Emotionale Belastung</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html" target="_blank" rel="noopener">at-prenudge-whooley-observation</a></div></td>
+      <td>Emotionale Belastung</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>“Whooley Questions” (BÄK & KBV & AWMF, 2022)</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>2x pro Jahr</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html" target="_blank" rel="noopener">at-prenudge-whooley-observation</a></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="fatigue" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="fatigue" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Müdigkeit</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Müdigkeit</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Athis; 2026</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Sandra: Beschreibung ausständig</p></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="self-reported-significant-life-events" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="self-reported-significant-life-events" data-scope="extended" data-diseases='["Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Bedeutende Lebensereignisse</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Bedeutende Lebensereignisse</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>GoWell health and well-being survey</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Foward und Backward fehlt?</p></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="susceptibility-to-infection-number-period" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="susceptibility-to-infection-number-period" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "COPD"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Infektanfälligkeit (Anzahl innerhalb definierter Periode)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Infektanfälligkeit (Anzahl innerhalb definierter Periode)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Diskussion mit Franz bleibt noch offen;  wird am 22.10 zwischen Thomas und Franz entschieden ob es drinnen bleibt; auch abhängig davon was wir mit dem Symptom "Husten" tun</p><p>Sandra: Beschreibung offen</p><p>noch alles offen, noch kein Fragebogen ausgesucht</p></td>
     </tr>
-    <tr data-category="psychosocial-factors" data-observation="change-in-body-weight" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="psychosocial-factors" data-observation="change-in-body-weight" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #6e4e69;"></span>Psychosoziale Faktoren</td>
-      <td>Verlust des Körpergewichts (kg)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Verlust des Körpergewichts (kg)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Frage aus einem validierte Fragebogen</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Beschreibung offen</p></td>
     </tr>
-    <tr data-category="quality-of-life" data-observation="quality-of-life-score" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="quality-of-life" data-observation="quality-of-life-score" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f8e4bf;"></span>Lebensqualität</td>
-      <td>Lebensqualität (0-100 Score)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html" target="_blank" rel="noopener">at-prenudge-whoqol-bref-score-observation</a></div></td>
+      <td>Lebensqualität (0-100 Score)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>WHOQOL-BREF (WHO, 1996)</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>2x pro Jahr</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html" target="_blank" rel="noopener">at-prenudge-whoqol-bref-score-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Fragebogen</p></td>
     </tr>
-    <tr data-category="self-management" data-observation="health-literacy" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="self-management" data-observation="health-literacy" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #c7d2d3;"></span>Selbstmanagement</td>
-      <td>Verständnis von gesundheitsbezogener Information</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Verständnis von gesundheitsbezogener Information</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Brief Health Literacy Screener</div>
+<div><span class="freq-key">mindestens</span>jährlich<span class="freq-key">optional</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Sandra: Beschreibung noch ausständig; nicht auf Deutsch validiert (Forward, Backward Translation wäre notwendig)</p></td>
     </tr>
-    <tr data-category="self-management" data-observation="reporting-symptoms-or-changes" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="self-management" data-observation="reporting-symptoms-or-changes" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #c7d2d3;"></span>Selbstmanagement</td>
-      <td>Meldung von Symptomen oder Veränderungen an Fachkräfte</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Meldung von Symptomen oder Veränderungen an Fachkräfte</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>ist abhängig was wir mit den Symptomen tun (muss noch geklärt werden)</p><p>Sandra: noch alles ausständig</p></td>
     </tr>
-    <tr data-category="self-management" data-observation="medication-side-effects" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="self-management" data-observation="medication-side-effects" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #c7d2d3;"></span>Selbstmanagement</td>
-      <td>Nebenwirkungen von Medikamenten</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Nebenwirkungen von Medikamenten</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Patient-Reported Adverse Drug Event Questionnaire</div>
+<div><span class="freq-key">mindestens</span>wenn neue Medikamente verordnet wurden</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Wenn es einen Medikationsplan (z.B. über ELGA) gibt, Überprüfung ob dieser eingehalten wird.</p><p>Erinnerung an Überprüfung des Impfstatus</p><p>Sandra: Beschreibung ausständig; nicht auf Deutsch validiert (Forward, Backward Translation wäre notwendig)</p></td>
     </tr>
-    <tr data-category="self-management" data-observation="blood-glucose-level" data-scope="extended" data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="self-management" data-observation="blood-glucose-level" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #c7d2d3;"></span>Selbstmanagement</td>
-      <td>Blutzuckerwert (mg/dl)</td>
-      <td><div>Questionnaire · manual (self-reported)</div><div>Wearable device / sensor · automated</div></td>
-      <td></td>
+      <td>Blutzuckerwert (mg/dl)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Selbstmesssung laut Gerätebeschreibung</div>
+<div><span class="freq-key">mindestens</span>abhängig, muss mit GDA besprochen werden<span class="freq-key">optional</span>abhängig, muss mit GDA besprochen werden</div>
+<div></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span>Kontinuierliche Glukosemesssystem</div>
+<div><span class="freq-key">mindestens</span>individuell mit GDA abstimmen<span class="freq-key">optional</span>individuell mit GDA abstimmen</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Anmerkung von Graz: Hba1C wird nicht dabei sein; Uhrzeit soll unbedingt dabei sein (erledigt)</p><p>Von FHIR IG Review: Von Medicus.AI ist die Frage gekommen, wie wir den Blutzucker genau abbilden wollen, weil ein erster Entwurf im aktuellen FHIR-IG schon enthalten ist, obwohl Blutzucker zum Extended-Set gehört.</p><p>- Unser Vorschlag:<br>        - Labormessungen sind out of Scope<br>        - CGM-Messungen sind out of Scope<br>        - Messungen im Urin sind out of Scope<br>        - Umsetzung bleibt bei LOINC 41653-7 “Glucose [Mass/volume] in Capillary blood by Glucometer”, Einheit mg/dl<br>        - Der Meal Context bleibt SNOMED-codiert, damit die GDAs den Wert auch korrekt interpretieren können<br>            - 16985007  "Fasting"<br>            - 307165006 "Before meal"<br>            - 24863003  "Postprandial"<br>            - Die Apps müssen diesen Kontext verpflichtend mitliefern, „unbekannt“ gibt es nicht.<br>        - Alternative Codes werden nicht genutzt<br>            - 41604-0 Fasting glucose [Mass/volume] in Capillary blood by Glucometer<br>            - 1558-6 Fasting glucose [Mass/volume] in Serum or Plasma (nur Labor)<br>            - 2345-7 Glucose [Mass/volume] in Serum or Plasma (nur Labor)<br>            - 16915-1 Glucose [Mass/volume] in Serum or Plasma --post meal (nur Labor)</p></td>
     </tr>
-    <tr data-category="self-management" data-observation="blood-pressure" data-scope="extended" data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="self-management" data-observation="blood-pressure" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #c7d2d3;"></span>Selbstmanagement</td>
-      <td>Blutdruck (mmHg)</td>
-      <td><div>Questionnaire · manual (self-reported)</div><div>Wearable device / sensor · automated</div></td>
-      <td></td>
+      <td>Blutdruck (mmHg)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Blutdruckselbstmessung</div>
+<div><span class="freq-key">mindestens</span>abhängig<span class="freq-key">optional</span>abhängig</div>
+<div></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span></div>
+<div><span class="freq-key">mindestens</span>keine Empfehlung, individuell abstimmen<span class="freq-key">optional</span>abhängig vom Ziel</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>@Mirna: hab die Laienbeschreibung von der BVAEB benommen: <a href="https://www.bvaeb.at/cdscontent/?contentid=10007.840446&amp;portal=bvaebbportal" target="_blank" rel="noopener">https://www.bvaeb.at/cdscontent/?contentid=10007.840446&amp;portal=bvaebbportal</a></p></td>
     </tr>
-    <tr data-category="self-management" data-observation="heart-rate" data-scope="extended" data-source-type="Wearable device / sensor · automated Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="self-management" data-observation="heart-rate" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Wearable device / sensor · automated Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #c7d2d3;"></span>Selbstmanagement</td>
-      <td>Herzfrequenz (bpm)</td>
-      <td><div>Wearable device / sensor · automated</div><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Herzfrequenz (bpm)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span></div>
+<div></div>
+<div></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Selbstmessung</div>
+<div><span class="freq-key">mindestens</span>individuell</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Eigenständige Dokumentation --&gt; überall streichen</p></td>
     </tr>
-    <tr data-category="self-management" data-observation="vaccination-status-check" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="self-management" data-observation="vaccination-status-check" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #c7d2d3;"></span>Selbstmanagement</td>
-      <td>Impfstatus</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Impfstatus</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>unstandardisierte  Fragebogen</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="sleep" data-observation="self-reported-chronotype" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sleep" data-observation="self-reported-chronotype" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #007ba7;"></span>Schlaf</td>
-      <td>Chronotyp</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Chronotyp</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>nicht standardisierte Frage</div>
+<div><span class="freq-key">optional</span>1x</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="sleep" data-observation="sleep-hygiene-adherence-routines-week" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sleep" data-observation="sleep-hygiene-adherence-routines-week" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #007ba7;"></span>Schlaf</td>
-      <td>Schlafhygiene (Häufigkeit der Einhaltung schlaffördernder Routinen/Woche)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Schlafhygiene (Häufigkeit der Einhaltung schlaffördernder Routinen/Woche)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Sleep Hygiene Index (SHI)</div>
+<div><span class="freq-key">optional</span>2x pro Jahr</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>Sandra: Beschreibung ausständig; Forward-Backward-Translation bereits erledigt und eingegeben; Lizenzpflichtig</p></td>
     </tr>
-    <tr data-category="sleep" data-observation="sleep-duration" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sleep" data-observation="sleep-duration" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported) Wearable device / sensor · automated" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #007ba7;"></span>Schlaf</td>
-      <td>Schlafdauer (Stunden/Nacht)</td>
-      <td><div>Questionnaire · manual (self-reported)</div><div>Wearable device / sensor · automated</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html" target="_blank" rel="noopener">SleepDurationQuestionnaire</a></div><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html" target="_blank" rel="noopener">at-prenudge-sleep-duration-observation</a></div></td>
+      <td>Schlafdauer (Stunden/Nacht)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>DEGS (RKI, 2009)</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Fragebogen: alle 6 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html" target="_blank" rel="noopener">SleepDurationQuestionnaire</a></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span></div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Wöchentlich</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html" target="_blank" rel="noopener">at-prenudge-sleep-duration-observation</a></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="sleep" data-observation="sleep-quality" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sleep" data-observation="sleep-quality" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #007ba7;"></span>Schlaf</td>
-      <td>Schlafqualität</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html" target="_blank" rel="noopener">SleepQualityQuestionnaire</a></div></td>
+      <td>Schlafqualität</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>WHOQOL-BREF (WHO, 1996)</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>alle 6 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html" target="_blank" rel="noopener">SleepQualityQuestionnaire</a></div>
+</div>
+</td>
       <td class="discussion"><p>Schlafqualität wird per Fragebogen (WHOQOL-BREF Q16) erfasst. Gerätespezifische Schlafqualitätsscores werden nicht aufgenommen, da die Ergebnisse zwischen Geräten nicht vergleichbar sind.</p><p>Frühere Hinweise aus dem FHIR-IG-Review:</p><p>Questionnaire · manual (self-reported) - WHOQOL-BREF (WHO, 1996): Die Terminologie wird auf Loinc <a href="https://loinc.org/98933-5" target="_blank" rel="noopener">https://loinc.org/98933-5</a> und Answer List <a href="https://loinc.org/LL6072-4" target="_blank" rel="noopener">https://loinc.org/LL6072-4</a> geändert. Das direkt zum WHOQOL-BREF mit <a href="https://loinc.org/98917-8" target="_blank" rel="noopener">https://loinc.org/98917-8</a></p><p>Schlaf Score aus Wearables sind nicht vergleichbar. Aus med. Seite wäre gut zu wissen, welche der messbaren Größen relevant sind</p><p>- total sleep time<br>    - sleep efficiency (time asleep / time in bed, in %)<br>    - sleep onset latency (min)<br>    - wake after sleep onset (WASO, min)<br>    - number of awakenings<br>    - durations or shares of light/core, deep and REM sleep</p><p>Antwort APCA (09.11.2026): Umstellung umgesetzt – Fragebogen jetzt LOINC 98933-5 „Satisfaction with sleep in last 2 weeks“ mit Answer List LL6072-4 (LA14638-3 / LA29496-9 / LA31733-1 / LA29495-1 / LA14642-5, entspricht 1:1 den fünf Antwortoptionen) und Panel 98917-8; PROMIS 61987-4 und die zugehörigen LA-Codes entfernt. SNOMED 248254009 (Konzept) und 11741000202105 (Interpretation) bleiben. Wearable: als codierbare Kandidaten eingetragen 93832-4 Sleep duration, 93831-6 Deep, 93830-8 Light, 93829-0 REM, 103210-1 Awakening duration (≈ WASO); Schlafeffizienz und Einschlaflatenz als Messwert haben keinen LOINC-/SNOMED-Code → lokaler Code. Auswahl der medizinisch relevanten Größen durch MED (Vorschlag: Gesamtschlafzeit, Schlafeffizienz, WASO). Codes verifiziert (tx.fhir.org).</p></td>
     </tr>
-    <tr data-category="sleep" data-observation="time-taken-to-fall-asleep" data-scope="extended" data-source-type="Wearable device / sensor · automated Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sleep" data-observation="time-taken-to-fall-asleep" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Wearable device / sensor · automated Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #007ba7;"></span>Schlaf</td>
-      <td>Dauer der Einschlafzeit (durchschnittliche Minuten)</td>
-      <td><div>Wearable device / sensor · automated</div><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Dauer der Einschlafzeit (durchschnittliche Minuten)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-w">Wearable</span></div>
+<div><span class="freq-key">mindestens</span>Die Messung sollte von mindestens 4 von 7 aufeinanderfolgenden Tagen vorhanden sein, damit man gute Aussagen treffen kann.<span class="freq-key">optional</span>2x/Jahr</div>
+<div></div>
+</div>
+<div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>PSQI - Frage zum Einschlafen</div>
+<div><span class="freq-key">mindestens</span>2x/Jahr</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>@Mirna: Originallit hat ich hinzugefügt. Beschreibungen fehlen noch</p></td>
     </tr>
-    <tr data-category="smoking" data-observation="smoking-status" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="smoking" data-observation="smoking-status" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #004e64;"></span>Rauchen</td>
-      <td>Rauchverhalten</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html" target="_blank" rel="noopener">at-prenudge-smokingstatus-observation</a></div></td>
+      <td>Rauchverhalten</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Rohdatenerhebung 2x pro Jahr (kategorische Variablen): Nichtraucher:in, Ex-Raucher:in, Raucher:in<br>In der Folge nur Veränderungen abfragen<br>Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl der Zigaretten pro Tag (pack years) (numerische/metrische Variable)</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html" target="_blank" rel="noopener">at-prenudge-smokingstatus-observation</a></div>
+</div>
+</td>
       <td class="discussion"><p>Fragebogen</p></td>
     </tr>
-    <tr data-category="smoking" data-observation="attempts-to-give-up" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="smoking" data-observation="attempts-to-give-up" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "COPD"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #004e64;"></span>Rauchen</td>
-      <td>Entwöhnungsversuche (Anzahl/Jahr)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Entwöhnungsversuche (Anzahl/Jahr)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>DEBRA Baseline Questionnaire (Frage 29)</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>@Mirna: Beschreibung fehlt; kann Tobias weiterhelfen?</p></td>
     </tr>
-    <tr data-category="smoking" data-observation="nicotine-addiction" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="smoking" data-observation="nicotine-addiction" data-scope="extended" data-diseases='["COPD"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #004e64;"></span>Rauchen</td>
-      <td>Nikotinabhängigkeit</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Nikotinabhängigkeit</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p><a href="https://www.euda.europa.eu/drugs-library/fagerstrom-test-nicotine-dependence_en" target="_blank" rel="noopener">https://www.euda.europa.eu/drugs-library/fagerstrom-test-nicotine-dependence_en</a></p></td>
     </tr>
-    <tr data-category="smoking" data-observation="pack-years" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="smoking" data-observation="pack-years" data-scope="extended" data-diseases='["COPD"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #004e64;"></span>Rauchen</td>
-      <td>Pack years - nicht validiert mit Pulmologe entwickelt</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Pack years - nicht validiert mit Pulmologe entwickelt</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div><span class="freq-key">mindestens</span>2x/Jahr</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>muss es noch mit dem minimalset abgleichen; da haben wir jetzt doppelte Sachen drinnen</p></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="age" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="age" data-scope="minimalset" data-diseases='["Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Alter (Jahre)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html" target="_blank" rel="noopener">at-aps-patient</a></div></td>
+      <td>Alter (Jahre)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Selbst definierte Frage</div>
+<div><span class="freq-key">mindestens</span>einmalig<span class="freq-key">optional</span>einmalig</div>
+<div><a href="https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html" target="_blank" rel="noopener">at-aps-patient</a></div>
+</div>
+</td>
       <td class="discussion"><p>ID-Austria (automatische Übernahme)</p></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="gender" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="gender" data-scope="minimalset" data-diseases='["Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Geschlecht (weiblich, männlich, inter, divers, offen, unbekannt, keine Angabe)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html" target="_blank" rel="noopener">at-aps-patient</a></div></td>
+      <td>Geschlecht (weiblich, männlich, inter, divers, offen, unbekannt, keine Angabe)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Selbst definierte Frage</div>
+<div><span class="freq-key">mindestens</span>einmalig<span class="freq-key">optional</span>einmalig (oder 1x im Jahr; falls sich noch was ändert)</div>
+<div><a href="https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html" target="_blank" rel="noopener">at-aps-patient</a></div>
+</div>
+</td>
       <td class="discussion"><p>Wenn andere Antworten als Weiblich und Männlich gewählt werden, können bei einigen Parametern keine Referenzwerte angegeben werden.</p></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="housing-type" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="housing-type" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Wohnform (Eigenheim, Mietwohnung, Sonstiges)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Wohnform (Eigenheim, Mietwohnung, Sonstiges)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>validierte Frage von Statitistik Austria</div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="residence" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="residence" data-scope="extended" data-diseases='["Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Wohnortgröße (Stadt/Land)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Wohnortgröße (Stadt/Land)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>soll zusätzlich zur PLZ erhoben werden</p></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="marital-status" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="marital-status" data-scope="extended" data-diseases='["Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Familienstand (ledig, verheiratet, in Partnerschaft, getrennt, verwitwet)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Familienstand (ledig, verheiratet, in Partnerschaft, getrennt, verwitwet)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>nicht standardisierte Frage</div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>noch im Athis nachschauen. Vl ist die Frage dort besser (brauchen partnerschaft nicht verheiratet)</p><p>sollte nur in Beziehung sein?</p><p>@Thomas: Hab im Athis nachgeschaut. Es wird gleich erhoben. Wenn ich eine Partnerschaft habe, aber nicht verheiratet bin, bin ich ledig. Wir müssten es ändern und nicht nach dem Familienstand, sondern der aktuellen Lebensstiation fragen:</p><p><strong>„Wie ist Ihre aktuelle Lebenssituation?“</strong></p><p>- Ich lebe in einer festen Partnerschaft / Ehe.<br>- Ich bin Single / lebe in keiner festen Partnerschaft</p></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="ethnicity" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="ethnicity" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Alltagssprache</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Alltagssprache</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Statistik Austria</div>
+<div><span class="freq-key">mindestens</span>1x</div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p><em>noch eine Frage dazu ob man deutsch versteht?</em></p><p><em>Komment Sandra: Hab nachgeschaut. Laut Literatur ist es nicht nötig noch eine weitere Frage zum Verständnis einzufügen</em></p></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="education-level-isced" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="education-level-isced" data-scope="minimalset" data-diseases='["COPD", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Höchste abgeschlossene Schulbildung (ISCED-Level)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html" target="_blank" rel="noopener">at-prenudge-education-observation</a></div></td>
+      <td>Höchste abgeschlossene Schulbildung (ISCED-Level)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>ISCED-Level (UNESCO Institute for Statistics, 2012)</div>
+<div><span class="freq-key">mindestens</span>einmalig<span class="freq-key">optional</span>einmalig (oder 1x im Jahr; falls sich noch was ändert)</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html" target="_blank" rel="noopener">at-prenudge-education-observation</a></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="sociodemographic-data" data-observation="employment-status-income" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="sociodemographic-data" data-observation="employment-status-income" data-scope="extended" data-diseases='["COPD", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Berufliche Situation / Einkommen</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Berufliche Situation / Einkommen</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"><p>noch offen</p><p>@Felix: Da wird es noch zu Änderungen/Anpassungen kommen</p></td>
     </tr>
     <tr data-category="sociodemographic-data" data-observation="sexuelle-orientation" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #e28913;"></span>Soziodemografische Daten</td>
-      <td>Sexuelle Orientierung</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Sexuelle Orientierung</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>validerte Frage von OECD</div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="work" data-observation="employment" data-scope="extended" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="work" data-observation="employment" data-scope="extended" data-diseases='["COPD", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #C5DDC8;"></span>Arbeit</td>
-      <td>Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td></td>
+      <td>Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Statistik Austria. ATHIS 2025.</div>
+<div></div>
+<div></div>
+</div>
+</td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="work" data-observation="work-ability" data-scope="minimalset" data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="work" data-observation="work-ability" data-scope="minimalset" data-diseases='["COPD", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #C5DDC8;"></span>Arbeit</td>
-      <td>Arbeitsfähigkeit (Score)</td>
-      <td><div>Questionnaire · manual (self-reported)</div></td>
-      <td><div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html" target="_blank" rel="noopener">WorkAbilityIndexQuestionnaire</a></div></td>
+      <td>Arbeitsfähigkeit (Score)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>WAI (INQA WAI Netzwerk, n.d.)</div>
+<div><span class="freq-key">mindestens</span>alle 6 Monate<span class="freq-key">optional</span>2x pro Jahr</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html" target="_blank" rel="noopener">WorkAbilityIndexQuestionnaire</a></div>
+</div>
+</td>
       <td class="discussion"><p>Die Terminologie für WAI ist noch zu klären. Der FHIR IG verwendet die lokalen CodeSystems prenudge-workability und prenudge-wai-answer.</p></td>
     </tr>
   </tbody>

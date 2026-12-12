@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Metadaten
 
-_Version: 0.1.29-test | Generiert: 2026-12-11_
+_Version: 0.1.29-test | Generiert: 2026-12-12_
 
 ---
 
@@ -77,6 +77,7 @@ _Version: 0.1.29-test | Generiert: 2026-12-11_
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
 - [Literaturverzeichnis](#literaturverzeichnis)
+- [Bearbeitungshistorie](#bearbeitungshistorie)
 
 ---
 
@@ -94,6 +95,8 @@ Dieser Gesundheitsindikator zeigt auf, wie häufig die Personen in den vergangen
 “Um ein “sicheres” Maß an Alkoholkonsum zu bestimmen, müssten stichhaltige wissenschaftliche Belege zeigen, dass bis zu einem bestimmten Niveau und darunter kein Risiko für Erkrankungen oder Verletzungen im Zusammenhang mit dem Alkoholkonsum besteht. Die neue Stellungnahme der WHO stellt klar: Die derzeit verfügbaren Erkenntnisse lassen nicht auf die Existenz eines Schwellenwerts schließen, ab dem die krebserregenden Wirkungen von Alkohol „einsetzen“ und sich im menschlichen Körper bemerkbar machen“ (World Health Organization, 2023).
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -186,6 +189,8 @@ Dieser Gesundheitsindikator zeigt den Body-Mass-Index, welcher auf Basis der sel
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Colorectal Cancer
+
 **Information für Bevölkerung:**
 
 „Der Body-Mass-Index (BMI) wird benutzt, um das Körpergewicht eines Menschen einzuordnen. Der BMI errechnet sich aus der Körpergröße im Verhältnis zum Körpergewicht (IQWiG, 2022b): Gewicht in Kilogramm / (Körpergröße in Metern x Körpergröße in Metern)
@@ -241,6 +246,8 @@ Dieser Gesundheitsindikator zeigt auf,
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer
+
 **Information für Bevölkerung:**
 
 "Der Bauchumfang bzw. Taillenumfang  bezeichnet den in der Mitte zwischen dem unteren Rippenbogen und dem Beckenkamm gemessenen Körperumfang. Die Messung des Bauchumfangs ist eine indirekte Methode zur Bestimmung des in der Bauchhöhle liegenden Fettgewebes, des sogenannten Bauchfettes."
@@ -288,6 +295,8 @@ Männer <0,90
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -322,6 +331,8 @@ Männer: ideal >0,90; moderates Risiko 0,90-0,99; erhöhtes Risiko >1,00
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** COPD
+
 **Verifizierte Gesundheitsinformation:**
 - [68154008](http://snomed.info/sct)
 
@@ -346,6 +357,8 @@ Männer: ideal >0,90; moderates Risiko 0,90-0,99; erhöhtes Risiko >1,00
 Getreide, Getreideprodukte und Erdäpfel sind gute Kohlenhydratquellen. Sie enthalten hochwertiges Eiweiß und liefern viele Vitamine – vor allem Vitamin B – Mineralstoffe, Ballaststoffe und sekundäre Pflanzenstoffe Das gilt besonders für Vollkornprodukte. Wichtige Getreidearten sind Weizen, Roggen, Reis, Gerste, Mais, Hirse, Hafer oder Dinkel. Getreideprodukte sind z.B. Brot oder Nudeln.
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 #### Messinstrumente
 
@@ -398,6 +411,8 @@ Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Obst abgefr
 **Definition: "**Milch und Milchprodukte enthalten hochwertiges Eiweiß. Zudem enthalten sie zahlreiche wichtige Vitamine, wie Vitamin A, B2 und Vitamin B12, und Mineralstoffe, vor allem Calcium und Jod. Milch und Milchprodukte haben neben der Nährstoffversorgung auch eine Bedeutung für die Prävention verschiedener ernährungsmitbedingter Erkrankungen. So sind Milch und Milchprodukte als Calciumquelle für den Aufbau und den Erhalt der Knochenmasse von Bedeutung." [https://www.gesundheit.gv.at/leben/ernaehrung/info/oesterreichische-ernaehrungspyramide/ernaehrungspyramide-milchprodukte1.html](https://www.gesundheit.gv.at/leben/ernaehrung/info/oesterreichische-ernaehrungspyramide/ernaehrungspyramide-milchprodukte1.html)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 **Information für Bevölkerung:**
 
@@ -531,6 +546,8 @@ Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Fisch abgef
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Depression
+
 **Information für Bevölkerung:**
 
 "Fisch ist ein sehr wertvolles Lebensmittel. Frische und tiefgekühlte Süßwasser- und Meeresfische stellen jedoch eine in hygienischer Sicht sensible Warengruppe dar. Durch Hygienemängel können sich krankheitserregende Keime vermehren. Weitere Gesundheitsrisiken stellen Parasiten sowie Rückstände und Kontaminanten z. B. Schwermetalle, Tierarzneimittel, Pestizide dar. Der Verzehr von bestimmten Buttermakrelen (u.a. in Sushi-Gerichten) kann bei empfindlichen Personen schwere Verdauungsstörungen auslösen."
@@ -593,6 +610,8 @@ Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Gemüse abg
 [![](/media/Ern%C3%A4hrungspyramide%20mit%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (mit Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)[![](/media/Ern%C3%A4hungspyramide%20ohne%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (ohne Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -690,6 +709,8 @@ Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Hülsenfrü
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Information für Bevölkerung:**
 
 **Definition:** "Hülsenfrüchte (Linsen, Bohnen, Kichererbsen, Erbsen, Sojabohnen, Lupinen) liefern Eiweiß und enthalten neben Vitaminen und Mineralstoffen viele Ballaststoffe. Auch Tofu, Tempeh und texturiertes Sojaprotein (Sojaschnetzel, -granulat) sind gute Eiweißlieferanten. 
@@ -773,6 +794,8 @@ Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Fleisch abg
 - Durch den Verzehr von Meeresfischen, insbesondere großen Raubfischen wie Schwertfisch oder Thunfisch, nehmen wir Quecksilber auf. Wir Menschen können eine gewisse Menge Quecksilber aufnehmen, ohne dass unsere Gesundheit geschädigt wird. Die Europäische Behörde für Lebensmittelsicherheit (EFSA) hat für Quecksilber eine tolerierbare wöchentliche Aufnahme festgelegt. Wie viel Fisch Sie bedenkenlos essen können, können Sie ganz leicht mit unserem Quecksilber-Rechner herausfinden. Babys, Kleinkinder, Schwangere, Stillende und Frauen mit Kinderwunsch sollten auf jedoch auf diese Raubfische ganz verzichten. (ernährungsempfehlung.at)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer
 
 **Information für Bevölkerung:**
 
@@ -861,6 +884,8 @@ Bei diesem Gesundheitsindikator werden die aufgenommen Mengen an alkoholfreien, 
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Information für Bevölkerung:**
 
 **Allgemein:** Flüssigkeit ist für den Körper lebensnotwendig, da der Körper ständig Flüssigkeit über Nieren, Darm, Haut und die Lunge durch das Atmen ausscheidet. Zur Deckung des Flüssigkeitsbedarfes sollten hauptsächlich ungesüßte Getränke verwendet werden. Dazu zählen Leitungswasser, das in Österreich in einwandfreier Qualität und ausreichender Menge zur Verfügung steht, sowie Mineralwasser und ungesüßte Kräuter- und Früchtetees.
@@ -933,6 +958,8 @@ Obst und Gemüse essen, denn diese enthalten ebenfalls Flüssigkeit. Dennoch sol
 „Bei den österreichischen Ernährungsempfehlungen handelt es sich um sogenannte lebensmittelbasierte Ernährungsempfehlungen (Food-Based Dietary Guidelines, FBDG), die anhand von Lebensmittelgruppen die optimale Zusammenstellung einer gesunden Ernährung darstellen. Die aktuelle Version, dargestellt in Form einer Ernährungspyramide, berücksichtigt evidenzbasierte Empfehlungen zur Nährstoffzufuhr und Erkenntnisse zur Prävention ernährungsbedingter Krankheiten“ (BMASGPK, 2026b).
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -1017,6 +1044,8 @@ Bei diesem Gesundheitsindikator werden die konsumierten Mengen an Öle, Fette, N
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Information für Bevölkerung:**
 
 ei diesem Gesundheitsindikator werden die konsumierten Mengen an Öle, Fette, Nüsse Samen pro Tag abgefragt.
@@ -1098,6 +1127,8 @@ Essen Sie Lebensmittel wie Süßigkeiten, Mehlspeisen und Knabbereien wie Chips 
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Information für Bevölkerung:**
 
 „Eine ausgewogene und bedarfsgerechte Ernährung trägt entscheidend zu Ihrer Gesundheit und Ihrem Wohlbefinden bei. Dabei kommt es vor allem auf die Verhältnisse von Lebensmitteln an. Die österreichischen Ernährungspyramiden veranschaulichen die aktuellen Empfehlungen mit Fisch und Fleisch sowie ohne Fisch und Fleisch.“ (AGES, n.d.)[![](/media/Ernährungspyramide%20mit%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (mit Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)[![](/media/Ernähungspyramide%20ohne%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (ohne Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)
@@ -1171,6 +1202,8 @@ Dieser Gesundheitsindikator zeigt auf, wie viel ausdauerorientierte Aktivität d
 **Empfehlung für gesunde Erwachsene:** „Die Österreichischen Bewegungsempfehlungen beinhalten die Durchführung von ausdauerorientierter Bewegung mit mittlerer Intensität im Ausmaß von mindestens 150 bis 300 Minuten pro Woche. Hierzu gehören zügiges Gehen, Laufen, Radfahren, Schwimmen, Basketball oder Tanzen.“ (Fonds Gesundes Österreich, 2020) ODER „75 Minuten bis 150 Minuten pro Woche mit höherer Intensität ODER eine entsprechende Kombination aus ausdauerorientierter Bewegung mit mittlerer und höherer Intensität durchführen“ (Fonds Gesundes Österreich, 2020).
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -1255,6 +1288,8 @@ Dieser Gesundheitsindikator zeigt auf, wie viel Alltagsaktivität pro Woche bei 
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD
+
 **Information für Bevölkerung:**
 
 „Es muss nicht immer die schweißtreibende Sporteinheit sein. Auch kleine Bewegungen im Alltag sind ein Booster für unsere Gesundheit. Vor allem dann, wenn sie einfach sind. Und wenn sie zur täglichen Routine gehören“ (Die Bewegungsrevolution, 2026). 
@@ -1327,6 +1362,8 @@ Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
 
 **Population:** ältere Erwachsene (ab 65 Jahren)
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Information für Bevölkerung:**
 
 **Wofür sind Gleichgewichtsübungen gut?** Alte Menschen haben ein erhöhtes Sturzrisiko, wenn sie schon einmal gestürzt sind oder beim Gehen Schwierigkeiten haben. Daher sollen ältere und alte Menschen regelmäßig körperlich aktiv sein und koordinative Übungen, zu denen auch Gleichgewichtsübungen gehören, durchführen. Beispiele für Gleichgewichtsübungen sind: Auf Zehenspitzen gehen, auf den Fersen gehen, Übungen auf einem Wackelbrett (für fitte ältere Menschen) oder Übungen auf einem Bein stehend. Generell verbessert die Kräftigung der Rücken-, Bauch- und Beinmuskulatur durch die Erhöhung der Rumpfstabilität auch das Gleichgewicht.
@@ -1359,6 +1396,8 @@ Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
 ### Beweglichkeitstraining (Einheiten/Woche)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 **Information für Bevölkerung:**
 
@@ -1417,6 +1456,8 @@ Dieser Gesundheitsindikator zeigt auf, an wie vielen Tagen pro Woche die Persone
 --> Nicht aufeinanderfolgende Tage
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -1495,6 +1536,8 @@ Dieser Gesundheitsindikator zeigt auf, wie viele Stunden pro Tag die Personen in
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Information für Bevölkerung:**
 
 „Sitzendes Verhalten ist gekennzeichnet durch einen geringen Energieverbrauch. Hierzu zählen beispielsweise Sitzen, Liegen, Stehen, die meisten Formen von Büroarbeit, Fernsehen, Computerspielen oder Autofahren“ (Fonds Gesundes Österreich, 2020).
@@ -1568,6 +1611,8 @@ Bei diesem Gesundheitsindikator werden....
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Depression
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -1605,6 +1650,8 @@ Dieser Gesundheitsindikator erfasst die (chronische) Stressbelastung der Persone
 **Empfehlung:** Stress sollte möglichst vermieden werden. Es gibt keine offiziellen Cut-off-Werte. Ein Vergleich über die Zeit ist jedoch sinnvoll.
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Depression
 
 **Information für Bevölkerung:**
 
@@ -1644,6 +1691,8 @@ Maximalwert: 40 Punkte
 ### Resilienz
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Depression
 
 #### Messinstrumente
 
@@ -1691,6 +1740,8 @@ Dieser Gesundheitsindikator erfasst mithilfe von 2 Fragen, die selbstberichteten
 **Definition:** „Psychische Gesundheit ist eine wesentliche Voraussetzung von Lebensqualität, Leistungsfähigkeit und sozialer Teilhabe. Beeinträchtigungen der psychischen Gesundheit sind weit verbreitet und reichen von leichten Belastungen bis zu schweren Symptomen oder psychischen Störungen. Sie gehen mit erheblichen individuellen und gesellschaftlichen Folgen einher und hängen sowohl mit der körperlichen Gesundheit und als auch dem Gesundheitsverhalten zusammen” (Robert Koch-Institut, 2026).
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -1743,6 +1794,8 @@ Dieser Indikator soll sie dabei unterstützen, Ihren aktuellen emotionalen Zusta
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Depression
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -1771,6 +1824,8 @@ Dieser Indikator soll sie dabei unterstützen, Ihren aktuellen emotionalen Zusta
 ### Bedeutende Lebensereignisse
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Depression
 
 **Information für Bevölkerung:**
 
@@ -1814,6 +1869,8 @@ Selbstbericht über bedeutende Lebensereignisse (z. B. Trennung, Todesfall, Jo
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -1830,6 +1887,8 @@ Selbstbericht über bedeutende Lebensereignisse (z. B. Trennung, Todesfall, Jo
 ### Verlust des Körpergewichts (kg)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 #### Messinstrumente
 
@@ -1873,6 +1932,8 @@ Selbstbericht über bedeutende Lebensereignisse (z. B. Trennung, Todesfall, Jo
 **Definition:** “Lebensqualität wird von der WHO definiert als “die Wahrnehmung der/s Einzelnen hinsichtlich ihrer/seiner Stellung im Leben im Kontext der Kultur und der Wertesysteme, in denen sie/er lebt, sowie im Verhältnis zu ihren/seinen Zielen, Erwartungen, Maßstäben und Anliegen.“ Es handelt sich um ein weit gefasstes Konzept, das auf komplexe Weise die körperliche Gesundheit, den psychischen Zustand, den Grad der Selbstständigkeit, die sozialen Beziehungen, die persönlichen Überzeugungen sowie die Beziehungen des Einzelnen zu wesentlichen Merkmalen seiner Umgebung umfasst“ (World Health Organization, 1998).
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -1933,6 +1994,8 @@ The second transformation method converts domain scores to a 0-100 scale.
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -1967,6 +2030,8 @@ The second transformation method converts domain scores to a 0-100 scale.
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -1974,6 +2039,8 @@ The second transformation method converts domain scores to a 0-100 scale.
 - **Sunburst-Chart Status:** draft
 
 ### Nebenwirkungen von Medikamenten
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 #### Messinstrumente
 
@@ -2023,6 +2090,8 @@ The second transformation method converts domain scores to a 0-100 scale.
 ### Blutzuckerwert (mg/dl)
 
 **Population:** erwachsene Allgemeinbevölkerung (Schwangere sind ausgenommen)
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 **Information für Bevölkerung:**
 
@@ -2104,6 +2173,8 @@ nüchtern: 0-24
 ### Blutdruck (mmHg)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 **Information für Bevölkerung:**
 
@@ -2279,6 +2350,8 @@ Diastolisch: 0-500
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 #### Messinstrumente
 
 **Messinstrument 1** — Wearable device / sensor · automated
@@ -2321,6 +2394,8 @@ Der Impfplan Österreich 2026/2027, Version 1.0 wurde in enger Zusammenarbeit d
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Verifizierte Gesundheitsinformation:**
 - []()
 
@@ -2355,6 +2430,8 @@ Der Impfplan Österreich 2026/2027, Version 1.0 wurde in enger Zusammenarbeit d
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -2371,6 +2448,8 @@ Der Impfplan Österreich 2026/2027, Version 1.0 wurde in enger Zusammenarbeit d
 ### Schlafhygiene (Häufigkeit der Einhaltung schlaffördernder Routinen/Woche)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Depression
 
 #### Messinstrumente
 
@@ -2410,6 +2489,8 @@ Dieser Gesundheitsindikator zeigt auf, wie viel effektive Schlafzeit die Persone
 **Definition:** „Einen guten Schlaf hat, wer leicht einschläft, während der Nacht nicht wieder ganz wach wird, nicht zu früh aufwacht und sich morgens erholt fühlt. Regelmäßig Probleme mit dem Ein- oder Durchschlafen zu haben, ist für gesunde Menschen in keinem Alter normal. Doch nicht jeder braucht gleich viel Schlaf – und nicht in jeder Lebensphase hat der Schlaf die gleiche Qualität“ (IQWiG, 2024).
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 **Information für Bevölkerung:**
 
@@ -2484,6 +2565,8 @@ Sonderfall: “Schichtarbeit ist Arbeit zu wechselnden Tageszeiten oder zu konst
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
+
 **Information für Bevölkerung:**
 
 „Schlaf ist eine lebensnotwendige Funktion des Gehirns und des gesamten Körpers. Von allen Organen ist das Gehirn dasjenige, welches am meisten von Schlaf profitiert. Ausreichender Schlaf von guter Qualität ist notwendig, um die Funktionen des menschlichen Körpers auf kurze und lange Sicht aufrecht zu erhalten“ (Heidinger, 2019).
@@ -2537,6 +2620,8 @@ Informationsbroschüre: Gesund schlafen, Informationsbroschüre zu gesundem Schl
 ### Dauer der Einschlafzeit (durchschnittliche Minuten)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2
 
 **Information für Bevölkerung:**
 
@@ -2606,6 +2691,8 @@ Der Raucher:innenstatus zeigt auf, ob die Person aktuell raucht oder nicht bzw. 
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
+
 **Information für Bevölkerung:**
 
 „Dauerhaftes Rauchen verkürzt die Lebenserwartung um mehrere Jahre und hat viele gesundheitliche Nachteile. Es erhöht das Risiko für viele Krebsarten – insbesondere für Lungenkrebs und bösartige Tumoren im Mund- und Halsbereich. Mehr als 85% aller Lungenkrebserkrankungen lassen sich auf das Rauchen zurückführen.“ (IQWiG, 2022a)
@@ -2664,6 +2751,8 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, COPD
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -2721,6 +2810,8 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 
 - ☐ Ja — **1 Punkt**
 - ☐ Nein — **0 Punkte**
+
+**Krankheitsbild(er):** COPD
 
 #### Messinstrumente
 
@@ -2825,6 +2916,8 @@ Pack-Years = (Zigaretten pro Tag ÷ 20) × Anzahl der Raucherjahre
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** COPD
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -2855,6 +2948,8 @@ Pack-Years = (Zigaretten pro Tag ÷ 20) × Anzahl der Raucherjahre
 **Definition:** Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Colorectal Cancer, Depression
 
 **Information für Bevölkerung:**
 
@@ -2891,6 +2986,8 @@ _Antwortmöglichkeiten:_ weiblich, männlich, unbekannt, divers, inter, offen, k
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Colorectal Cancer, Depression
+
 **Information für Bevölkerung:**
 
 Nicht erforderlich
@@ -2925,6 +3022,8 @@ Nicht erforderlich
 
 **Population:** Allgemeinbevölkerung
 
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Depression
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -2953,6 +3052,8 @@ Nicht erforderlich
 
 ### Wohnortgröße (Stadt/Land)
 
+**Krankheitsbild(er):** Depression
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -2972,6 +3073,8 @@ Nicht erforderlich
 | http://snomed.info/sct | 5794003 | Country dweller |
 
 ### Familienstand (ledig, verheiratet, in Partnerschaft, getrennt, verwitwet)
+
+**Krankheitsbild(er):** Depression
 
 #### Messinstrumente
 
@@ -2997,6 +3100,8 @@ Nicht erforderlich
 ### Alltagssprache
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer
 
 #### Messinstrumente
 
@@ -3025,6 +3130,8 @@ Nicht erforderlich
 **Definition:** Dieser Indikator zeigt auf, über welche höchste abgeschlossene Schulbildung die Personen verfügen (kategorische Variable). „Der sozioökonomische Status hat wesentlichen Einfluss auf den Gesundheitszustand. Die einwirkenden Kriterien sind vielschichtig (insbesondere Ausbildungsniveau, Einkommen, Beschäftigung etc.)“ (BMASGPK, 2026a)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** COPD, Depression
 
 **Information für Bevölkerung:**
 
@@ -3061,6 +3168,8 @@ Nicht erforderlich
 ### Berufliche Situation / Einkommen
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** COPD, Depression
 
 #### Messinstrumente
 
@@ -3119,6 +3228,8 @@ Nicht erforderlich
 
 **Population:** erwachsene Allgemeinbevölkerung
 
+**Krankheitsbild(er):** COPD, Depression
+
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
@@ -3157,6 +3268,8 @@ Dieser Gesundheitsindikator erhebt die Arbeitsfähigkeit der Personen.
 „Arbeitsfähigkeit ist die Übereinstimmung zwischen dem, was ein Betrieb dauerhaft verlangt und dem, was eine Person leisten kann und will“ (Kloimüller, n.d.)
 
 **Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** COPD, Depression
 
 **Information für Bevölkerung:**
 
@@ -3234,3 +3347,11 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Bearbeitungshistorie
+
+_Änderungen seit Version v0.1.29-test:_
+
+| Datum | Bearbeiter |
+|---|---|
+| 2026-12-12 | Theresa.Weitlaner |

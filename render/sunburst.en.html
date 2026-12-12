@@ -223,6 +223,15 @@
   .table-panel tbody tr:hover { background: #f5f5f5; }
   .table-panel td div + div { margin-top: 0.5rem; }
   .table-panel td.discussion { min-width: 14rem; }
+  .table-panel th.instrument, .table-panel th.frequency, .table-panel th.fhir { width: 15%; min-width: 11rem; }
+  .table-panel td.instr-cell { padding: 0; }
+  .table-panel .instr-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .table-panel .instr-row > div { padding: 0.5rem 0.6rem; margin-top: 0; overflow-wrap: anywhere; }
+  .table-panel .instr-row + .instr-row { border-top: 1px solid #eee; margin-top: 0; }
+  .table-panel .inst-label { display: block; font-weight: 600; color: #888; }
+  .table-panel .freq-key { display: block; font-size: 0.75rem; color: #888; margin-top: 0.25rem; }
+  .table-panel .freq-key:first-child { margin-top: 0; }
+  .table-panel .th-sub { display: block; font-weight: 400; font-size: 0.75rem; color: #888; }
   .table-panel td.discussion p { margin: 0; }
   .table-panel td.discussion p + p { margin-top: 0.5rem; }
   .table-panel table.hide-discussion .discussion { display: none; }
@@ -439,8 +448,8 @@
 
   <main>
 <h1 class="page-title">Sunburst — PreNUDGE Health Profile</h1>    <div class="meta-bar">
-      <p class="meta-text">Version 0.1.29-test · Generated: 2026-12-11 ·
-        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/77ca03f204f1920cd9c916bbaad69a978490012e">77ca03f</a> ·
+      <p class="meta-text">Version 0.1.29-test · Generated: 2026-12-12 ·
+        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/31f186257fd067a1b469d305d30375f1dda8efed">31f1862</a> ·
         <a class="consortium-link" href="https://prenudge.at/#konsortium">© 2026+ PreNUDGE Consortium</a></p>
       <div class="lang-switch"><a data-keep-scope href="sunburst.en.html" class="active">EN</a><a data-keep-scope href="sunburst.de.html">DE</a></div>
     </div>

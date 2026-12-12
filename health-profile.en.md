@@ -1,6 +1,6 @@
 # PreNUDGE Health Profile — Metadata
 
-_Version: 0.1.29-test | Generated: 2026-12-11_
+_Version: 0.1.29-test | Generated: 2026-12-12_
 
 ---
 
@@ -77,6 +77,7 @@ _Version: 0.1.29-test | Generated: 2026-12-11_
   - [Impairment of employment](#impairment-of-employment)
   - [Work ability (Score)](#work-ability-score)
 - [References](#references)
+- [Edit History](#edit-history)
 
 ---
 
@@ -85,6 +86,8 @@ _Version: 0.1.29-test | Generated: 2026-12-11_
 <img src="media/wine_white.png" alt="Alcohol" width="48" style="background-color: #00a256; padding: 6px; border-radius: 6px;">
 
 ### Alcohol consumption frequency (days/week or drinks/day)
+
+**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Verified Health Information:**
 - [https://alkoholleitlinie.de/](https://alkoholleitlinie.de/) _(Audience: Healthcare professionals)_
@@ -142,6 +145,8 @@ Optional: täglich/wöchentlich (numerische/metrische Variable)
 
 ### Body-Mass-Index (kg/m²)
 
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Colorectal Cancer
+
 **Verified Health Information:**
 - [https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html](https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html) _(Audience: Laymen / citizens)_
 
@@ -175,6 +180,8 @@ Optional: alle 3 Monate
 
 ### Waist circumference (cm)
 
+**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -195,6 +202,8 @@ Optional: alle 3 Monate
 | http://snomed.info/sct | 445396007 | Measurement of circumference of waist |
 
 ### Waist-to-hip ratio (WHR)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 #### Measurement Instruments
 
@@ -221,6 +230,8 @@ Optional: alle 3 Monate
 
 ### Chronic Cough
 
+**Disease Association:** COPD
+
 **Verified Health Information:**
 - [http://snomed.info/sct](http://snomed.info/sct)
 
@@ -237,6 +248,8 @@ Optional: alle 3 Monate
 <img src="media/apple.png" alt="Nutrition" width="48" style="background-color: #f2c57c; padding: 6px; border-radius: 6px;">
 
 ### Cereals, potatoes (portions/day)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 #### Measurement Instruments
 
@@ -261,6 +274,8 @@ Optional: alle 3 Monate
 | http://snomed.info/sct | 364395008 | Dietary intake |
 
 ### Dairy products (portions/day)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 #### Measurement Instruments
 
@@ -317,6 +332,8 @@ Homepage geht grad nicht soll von dem kopiert werden.
 
 ### Fish (portions/week)
 
+**Disease Association:** Depression
+
 **Verified Health Information:**
 - [https://ernaehrungsempfehlung.at/empfehlungen/fleisch-und-fisch/](https://ernaehrungsempfehlung.at/empfehlungen/fleisch-und-fisch/)
 
@@ -342,6 +359,8 @@ Homepage geht grad nicht soll von dem kopiert werden.
 | http://snomed.info/sct | 364395008 | Dietary intake |
 
 ### Vegetable consumption (portions/day)
+
+**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Verified Health Information:**
 - [https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/](https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/)
@@ -378,6 +397,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 
 ### Legumes (portions/week)
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -399,6 +420,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 | http://snomed.info/sct | 364395008 | Dietary intake |
 
 ### Meat (portions/week)
+
+**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer
 
 **Verified Health Information:**
 - [https://ernaehrungsempfehlung.at/empfehlungen/fleisch-und-fisch/](https://ernaehrungsempfehlung.at/empfehlungen/fleisch-und-fisch/)
@@ -426,6 +449,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 
 ### Non-alcoholic, unsweetened drinks (glasses/day)
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -450,6 +475,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 | http://snomed.info/sct | 251992000 | Fluid intake |
 
 ### Fruit consumption (portions/day)
+
+**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Verified Health Information:**
 - []()
@@ -479,6 +506,8 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 
 ### Oils, fats, nuts, and seeds (portions/day)
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -504,6 +533,8 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 | http://snomed.info/sct | 364395008 | Dietary intake |
 
 ### Consumption of sugary and salty foods (portions/week)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 **Verified Health Information:**
 - [https://ernaehrungsempfehlung.at/empfehlungen/fleisch-und-fisch/](https://ernaehrungsempfehlung.at/empfehlungen/fleisch-und-fisch/)
@@ -550,6 +581,8 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 **Description for Healthcare Professionals:**
 
 _Endurance based physical activity indicator dimension covers total weekly minutes of moderate and vigorous aerobic activity and compliance with recommended thresholds (≥150 min moderate or ≥75 min vigorous activity/week)._
+
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Information for the Public:**
 
@@ -610,6 +643,8 @@ max: in Minuten: 15.120/Woche
 
 ### Walking (steps/day)
 
+**Disease Association:** Diabetes Mellitus Type 2, COPD
+
 **Verified Health Information:**
 - [https://diebewegungsrevolution.at/bewegung-tipps/](https://diebewegungsrevolution.at/bewegung-tipps/)
 - [https://fgoe.org/sites/fgoe.org/files/2022-01/WB_17_bewegungsempfehlungen_bfrei.pdf](https://fgoe.org/sites/fgoe.org/files/2022-01/WB_17_bewegungsempfehlungen_bfrei.pdf)
@@ -656,6 +691,8 @@ Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
 
 ### balance-training
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -675,6 +712,8 @@ Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
 | http://snomed.info/sct | 386293009 |  |
 
 ### Flexibility and balance training (units/week)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 #### Measurement Instruments
 
@@ -696,6 +735,8 @@ Optional: alle 3 Monate
 | http://snomed.info/sct | 229070002 | Stretching exercises |
 
 ### Muscle-strengthening exercises (units/week)
+
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Verified Health Information:**
 - [https://fgoe.org/sites/fgoe.org/files/2022-01/WB_17_bewegungsempfehlungen_bfrei.pdf](https://fgoe.org/sites/fgoe.org/files/2022-01/WB_17_bewegungsempfehlungen_bfrei.pdf)
@@ -740,6 +781,8 @@ Mindestens 4 valide Tage
 | http://loinc.org | 82291-6 |  |
 
 ### Sitting time (hours/day)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 **Verified Health Information:**
 - [https://fgoe.org/sites/fgoe.org/files/2022-01/WB_17_bewegungsempfehlungen_bfrei.pdf](https://fgoe.org/sites/fgoe.org/files/2022-01/WB_17_bewegungsempfehlungen_bfrei.pdf)
@@ -790,6 +833,8 @@ max: 24 Stunden
 
 ### Potential access barriers
 
+**Disease Association:** Depression
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -816,6 +861,8 @@ max: 24 Stunden
 
 ### Self-reported stress
 
+**Disease Association:** Depression
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -841,6 +888,8 @@ Maximalwert: 40 Punkte
 | http://snomed.info/sct | 23085004 |  |
 
 ### Self-reported coping ability (resilience)
+
+**Disease Association:** Depression
 
 #### Measurement Instruments
 
@@ -869,6 +918,8 @@ Maximalwert: 40 Punkte
 | http://snomed.info/sct | 733904000 | Lack of psychological resilience |
 
 ### Self-reported emotional burden
+
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Verified Health Information:**
 - [https://www.promenteaustria.at/](https://www.promenteaustria.at/) _(Audience: Healthcare professionals)_
@@ -905,6 +956,8 @@ Maximalwert: 40 Punkte
 
 ### Fatigue and daily energy/performance capacity
 
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Depression
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -928,6 +981,8 @@ Maximalwert: 40 Punkte
 | http://snomed.info/sct | 224960004 | Tired |
 
 ### Self-reported significant life events
+
+**Disease Association:** Depression
 
 #### Measurement Instruments
 
@@ -962,6 +1017,8 @@ Maximalwert: 40 Punkte
 
 ### Susceptibility to infection (number within a defined period)
 
+**Disease Association:** Diabetes Mellitus Type 2, COPD
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -976,6 +1033,8 @@ Maximalwert: 40 Punkte
 | http://snomed.info/sct | 102466009 | Increased susceptibility to infections |
 
 ### Change in body weight over defined periods (kg)
+
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 #### Measurement Instruments
 
@@ -1007,6 +1066,8 @@ Maximalwert: 40 Punkte
 <img src="media/heart-plus.png" alt="Quality of Life" width="48" style="background-color: #f8e4bf; padding: 6px; border-radius: 6px;">
 
 ### Quality of Life (0-100 Score)
+
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Verified Health Information:**
 - [https://iris.who.int/server/api/core/bitstreams/4c5cd94a-599e-450f-9141-4a21a7b74849/content](https://iris.who.int/server/api/core/bitstreams/4c5cd94a-599e-450f-9141-4a21a7b74849/content)
@@ -1046,6 +1107,8 @@ max: 20 (Transformiert 100)
 
 ### Health literacy
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1074,6 +1137,8 @@ max: 20 (Transformiert 100)
 
 ### Reporting symptoms or changes to healthcare professionals
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1081,6 +1146,8 @@ max: 20 (Transformiert 100)
 - **Sunburst Chart Status:** draft
 
 ### Independent monitoring of medication and vaccination status
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 #### Measurement Instruments
 
@@ -1126,6 +1193,8 @@ max: 20 (Transformiert 100)
 | http://snomed.info/sct | 18963009 | Mood swings |
 
 ### Blood glucose level (mmol/l)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 #### Measurement Instruments
 
@@ -1173,6 +1242,8 @@ nüchtern: 0-24
 | http://snomed.info/sct | 439926003 | Ambulatory continuous glucose monitoring of interstitial tissue fluid |
 
 ### Blood pressure (mmHg?)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 #### Measurement Instruments
 
@@ -1227,6 +1298,8 @@ Diastolisch: 0-500
 
 ### Heart rate (bpm?)
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Wearable device / sensor · automated
@@ -1257,6 +1330,8 @@ Diastolisch: 0-500
 | http://snomed.info/sct | 78564009 | Pulse rate |
 
 ### Vaccination-status-check
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 **Verified Health Information:**
 - []()
@@ -1289,6 +1364,8 @@ Diastolisch: 0-500
 
 ### Self-reported chronotype
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1303,6 +1380,8 @@ Diastolisch: 0-500
 | http://loinc.org | 65580-3 | Do you consider yourself to be a morning person - early bird, an evening person - night owl, or neither [PhenX] |
 
 ### Sleep hygiene (frequency of adherence to sleep-promoting routines/week)
+
+**Disease Association:** Diabetes Mellitus Type 2, Depression
 
 #### Measurement Instruments
 
@@ -1323,6 +1402,8 @@ Diastolisch: 0-500
 | http://snomed.info/sct | 443483005 | Inadequate sleep hygiene |
 
 ### Sleep duration (hours/night)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 **Verified Health Information:**
 - [https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html](https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html)
@@ -1365,6 +1446,8 @@ max: 24
 
 ### Self-assessment of sleep quality
 
+**Disease Association:** Diabetes Mellitus Type 2
+
 **Verified Health Information:**
 - [https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html](https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html)
 - [https://register.awmf.org/assets/guidelines/063-001l_S3_SBAS_2023-01_verlaengert_und_Hinweis_Teil-Aktualisierung.pdf](https://register.awmf.org/assets/guidelines/063-001l_S3_SBAS_2023-01_verlaengert_und_Hinweis_Teil-Aktualisierung.pdf)
@@ -1399,6 +1482,8 @@ max: 24
 | http://snomed.info/sct | 11741000202105 | Good quality of sleep |
 
 ### Time taken to fall asleep (average minutes)
+
+**Disease Association:** Diabetes Mellitus Type 2
 
 **Verified Health Information:**
 - [https://www.aok.de/pk/magazin/wohlbefinden/schlaf/warum-schlaf-wichtig-fuer-koerper-und-psyche-ist/](https://www.aok.de/pk/magazin/wohlbefinden/schlaf/warum-schlaf-wichtig-fuer-koerper-und-psyche-ist/)
@@ -1440,6 +1525,8 @@ max: 24
 <img src="media/cigarette-off.png" alt="Smoking" width="48" style="background-color: #004e64; padding: 6px; border-radius: 6px;">
 
 ### Smoking status (never, former, current)
+
+**Disease Association:** Diabetes Mellitus Type 2, COPD, Colorectal Cancer, Depression
 
 **Verified Health Information:**
 - [https://register.awmf.org/assets/guidelines/076-006l_S3_Rauchen-_Tabakabhaengigkeit-Screening-Diagnostik-Behandlung_2021-03.pdf](https://register.awmf.org/assets/guidelines/076-006l_S3_Rauchen-_Tabakabhaengigkeit-Screening-Diagnostik-Behandlung_2021-03.pdf) _(Audience: Healthcare professionals)_
@@ -1485,6 +1572,8 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 
 ### attempts to give up
 
+**Disease Association:** Diabetes Mellitus Type 2, COPD
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1504,6 +1593,8 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 
 ### nicotine addiction
 
+**Disease Association:** COPD
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1520,6 +1611,8 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 | http://snomed.info/sct | 56294008 | Nicotine dependence |
 
 ### Pack Years
+
+**Disease Association:** COPD
 
 #### Measurement Instruments
 
@@ -1546,6 +1639,8 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 
 ### Age (years)
 
+**Disease Association:** Colorectal Cancer, Depression
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1561,6 +1656,8 @@ max: 120
 - Nicht anwendbar
 
 ### Gender (female, male, inter, diverse, open, unknown, no answer)
+
+**Disease Association:** Colorectal Cancer, Depression
 
 #### Measurement Instruments
 
@@ -1582,6 +1679,8 @@ max: 120
 | http://snomed.info/sct | 33791000087105 |  |
 
 ### Housing type (owned home, rented apartment, other)
+
+**Disease Association:** Diabetes Mellitus Type 2, Depression
 
 #### Measurement Instruments
 
@@ -1608,6 +1707,8 @@ max: 120
 
 ### Residence (urban/rural)
 
+**Disease Association:** Depression
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1627,6 +1728,8 @@ max: 120
 | http://snomed.info/sct | 5794003 | Country dweller |
 
 ### Marital status (single, married, in a partnership, separated, widowed)
+
+**Disease Association:** Depression
 
 #### Measurement Instruments
 
@@ -1649,6 +1752,8 @@ max: 120
 
 ### Origin (Ethnicity)
 
+**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1669,6 +1774,8 @@ max: 120
 | http://snomed.info/sct | 407643006 | Main spoken language German |
 
 ### Highest completed education (ISCED level)
+
+**Disease Association:** COPD, Depression
 
 #### Measurement Instruments
 
@@ -1692,6 +1799,8 @@ max: 120
 | http://snomed.info/sct | 473461003 |  |
 
 ### Employment status / Income
+
+**Disease Association:** COPD, Depression
 
 #### Measurement Instruments
 
@@ -1745,6 +1854,8 @@ max: 120
 
 ### Impairment of employment
 
+**Disease Association:** COPD, Depression
+
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
@@ -1772,6 +1883,8 @@ Frage 2) 1 oder 2
 | http://snomed.info/sct | 160904001 | Part-time employment |
 
 ### Work ability (Score)
+
+**Disease Association:** COPD, Depression
 
 **Verified Health Information:**
 - [https://www.netzwerk-bgf.at/cdscontent/load?contentid=10008.773130&version=1673273440](https://www.netzwerk-bgf.at/cdscontent/load?contentid=10008.773130&version=1673273440)
@@ -1834,3 +1947,11 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Edit History
+
+_Changes since version v0.1.29-test:_
+
+| Date | Author |
+|---|---|
+| 2026-12-12 | Theresa.Weitlaner |

@@ -1,11 +1,16 @@
 {
   "version": "0.1.29-test",
-  "generated": "2026-12-11T23:36:13.194061+00:00",
+  "generated": "2026-12-12T00:36:43.065985+00:00",
   "scope": "combined",
-  "commit": "77ca03f204f1920cd9c916bbaad69a978490012e",
+  "commit": "31f186257fd067a1b469d305d30375f1dda8efed",
   "activity": {
     "since": "v0.1.29-test",
-    "entries": []
+    "entries": [
+      {
+        "date": "2026-12-12",
+        "author": "Theresa.Weitlaner"
+      }
+    ]
   },
   "categories": [
     {
@@ -295,7 +300,11 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -527,7 +536,11 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -734,7 +747,11 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -835,7 +852,11 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -922,7 +943,10 @@
                 "citizen-info": "\"Der Bauchumfang bzw. Taillenumfang  bezeichnet den in der Mitte zwischen dem unteren Rippenbogen und dem Beckenkamm gemessenen Körperumfang. Die Messung des Bauchumfangs ist eine indirekte Methode zur Bestimmung des in der Bauchhöhle liegenden Fettgewebes, des sogenannten Bauchfettes.\"",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -986,7 +1010,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1046,7 +1073,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1110,7 +1139,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1230,7 +1261,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1276,7 +1309,9 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1443,7 +1478,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1520,7 +1557,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1593,7 +1632,9 @@
                 "citizen-info": "Milch und Milchprodukte liefern reichlich Calcium, Vitamin B12, Eiweiß, Jod und Vitamin B2. Konsumieren Sie täglich 2 Portionen Milch und Milchprodukte. Bevorzugen Sie fettärmere und ungesüßte Produkte. Ideal sind je 1 Portion „weiße“ Milchprodukte (z.B. Milch, Joghurt, Topfen, Buttermilch, Hüttenkäse) und 1 Portion „gelbe“ Milchprodukte (= Käse). 1 Portion Milch/Milchprodukte entspricht einem Glas/Becher mit 150-200 ml bzw. 2 handflächengroßen dünnen Scheiben Käse.\n\nPflanzendrinks stellen keinen gleichwertigen Ersatz für Kuhmilch dar, da sie unterschiedliche Nährstoffgehalte aufweisen. Wer weniger Milch und Joghurt konsumiert, sollte bei pflanzlichen Produkten (z. B. Sojadrinks) auf ungesüßte Produkte mit zugesetztem Calcium, Vitamin B12 und Vitamin B2 zurückgreifen.",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1667,7 +1708,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1871,7 +1914,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -1948,7 +1993,9 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2070,7 +2117,11 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2197,7 +2248,11 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2263,7 +2318,9 @@
                 "citizen-info": "**Definition:** \"Hülsenfrüchte (Linsen, Bohnen, Kichererbsen, Erbsen, Sojabohnen, Lupinen) liefern Eiweiß und enthalten neben Vitaminen und Mineralstoffen viele Ballaststoffe. Auch Tofu, Tempeh und texturiertes Sojaprotein (Sojaschnetzel, -granulat) sind gute Eiweißlieferanten. \n\n**Inhaltsstoffe**\n\n- **\"Eiweiße:** Enthalten essentielle Aminosäuren. Diese sind für wichtige Körperfunktionen wie Muskeln, Haut, Haare, Hormone und das Immunsystem unerlässlich.\n- **Komplexe Kohlenhydrate**\n- **Vitamine**\n- **Mineralstoffe**\n- **Sekundäre Pflanzenstoffe**\n- **Ballaststoffe:** Helfen bei der Verdauung und regen die Darmtätigkeit an. Auf diese Weise verhindern sie Verstopfung und Darmerkrankungen. Sie können sogar dazu beitragen, den Cholesterinspiegel zu senken. Ballaststoffe fördern außerdem das Sättigungsgefühl und unterstützen ein gesundes Körpergewicht.\" (ernährungsempfehlung.at)\n\n**Gut zu wissen**\n\n- \"Hülsenfrüchte (z. B. Erbsen, Linsen, Bohnen, Sojabohnen, Kichererbsen, Lupinen) zählen neben Getreide zu den wichtigsten pflanzlichen Eiweißlieferanten.\n- Auch Tofu, Tempeh und texturiertes Sojaeiweiß (Sojaschnetzel, -granulat) sind gute Eiweißlieferanten.\" (ernährungsempfehlung.at)\n\n**Tipps**\n\n- \"Nicht gekocht sind Hülsenfrüchte ungenießbar und unverdaulich. Damit sie bekömmlich werden, müssen sie zuvor gegart werden.\n- Vor dem Kochen werden Hülsenfrüchte in reichlich Wasser eingeweicht (am besten über Nacht), anschließend abgeseiht und in frischem Wasser weichgekocht. Geschälte kleine (gelbe oder rote) Linsen müssen nicht eingeweicht werden, sie haben eine relativ kurze Garzeit.\n- Hülsenfrüchte wie Erbsen, Linsen und Bohnen eignen sich hervorragend für Salate, Suppen, Eintöpfe, Laibchen sowie als Beilage oder Aufstriche.\" (ernährungsempfehlung.at)",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2327,7 +2384,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2395,7 +2454,10 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2472,7 +2534,10 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2537,7 +2602,9 @@
                 "citizen-info": "**Allgemein:** Flüssigkeit ist für den Körper lebensnotwendig, da der Körper ständig Flüssigkeit über Nieren, Darm, Haut und die Lunge durch das Atmen ausscheidet. Zur Deckung des Flüssigkeitsbedarfes sollten hauptsächlich ungesüßte Getränke verwendet werden. Dazu zählen Leitungswasser, das in Österreich in einwandfreier Qualität und ausreichender Menge zur Verfügung steht, sowie Mineralwasser und ungesüßte Kräuter- und Früchtetees.\n\n**Was zählt**\n\n- \"Wasser: Trinken Sie täglich mindestens 1,5 Liter, bevorzugt Wasser.\n- Tee: Sie können auch zu anderen alkoholfreien, kalorienarmen Getränke wie ungezuckerte Früchte- oder Kräutertees greifen.\n- Kaffee: Schwarzer Tee oder Kaffee in Maßen (bis zu vier Tassen insgesamt pro Tag) können Teil einer gesunden Ernährung sein.\n- Limonade: Zuckergesüßte Getränke sind als Durstlöscher nicht geeignet. Sie haben meist viele Kalorien und können zur Entstehung von Übergewicht beitragen.\"[https://ernaehrungsempfehlung.at/empfehlungen/getraenke/](https://ernaehrungsempfehlung.at/empfehlungen/getraenke/)\n\n**Gut zu wissen**\n\n- \"Ausreichend zu trinken ist lebensnotwendig. Wasser hat viele wichtige Aufgaben im Körper. Trinken Sie daher regelmäßig über den Tag verteilt. An heißen Tagen oder bei viel Bewegung brauchen Sie mehr Flüssigkeit.\n- Wenig zu trinken kann zu Kopfschmerzen, Schwindel oder Müdigkeit führen und die Leistungsfähigkeit mindern. Ein Durstgefühl deutet bereits auf einen Flüssigkeitsmangel hin. Daher sollte bereits getrunken werden, bevor ein Durstgefühl auftritt, am besten Wasser.\"  ([https://ernaehrungsempfehlung.at/empfehlungen/getraenke/](https://ernaehrungsempfehlung.at/empfehlungen/getraenke/))\n\n**Tipps**\n\n- Der regelmäßige Konsum von Mineralwässern kann einen Beitrag zur Zufuhr von Mineralstoffen und Spurenelementen leisten, ohne dabei Energie zu liefern. Mineralwässer mit einem Calciumgehalt von >150 mg/l werden als calciumhaltig bezeichnet und können zur Versorgung mit diesem Nährstoff beitragen.\n- In Kräuter- und Früchtetees können auch Vitamine und Mineralstoffe enthalten sein – im Gegensatz zu schwarzem und grünem Tee beinhalten sie keine anregenden Inhaltsstoffe wie Koffein (Ausnahme: Matetee).\n- Kräuter- sowie Grün- und Schwarztee können mit Pyrrolizidinalkaloiden verunreinigt sein und sind bei längerer Aufnahme gesundheitlich bedenklich. Auch wenn kein akutes Gesundheitsrisiko besteht, sollten Kräutertees abwechselnd mit anderen Getränken konsumiert werden und hauptsächlich Trinkwasser zur Deckung des täglichen Flüssigkeitsbedarfs verwendet werden.\n- Als Durstlöscher eignen sich zudem mit Wasser verdünnte Obst- und Gemüsesäfte (im Verhältnis 1 Teil Saft zu 3 Teilen Wasser) – sie liefern neben Wasser ebenfalls Vitamine und Spurenelemente.\n- Reine Fruchtsäfte zählen aufgrund ihres Energiegehalts nicht zu den optimalen Durstlöschern.\" ([https://ernaehrungsempfehlung.at/empfehlungen/getraenke/](https://ernaehrungsempfehlung.at/empfehlungen/getraenke/))",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2616,7 +2683,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2699,7 +2768,11 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2777,7 +2850,11 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2843,7 +2920,9 @@
                 "citizen-info": "ei diesem Gesundheitsindikator werden die konsumierten Mengen an Öle, Fette, Nüsse Samen pro Tag abgefragt.\n\n**Allgemein:** In Fetten und Ölen sind gesättigte, ungesättigte und essenzielle mehrfach ungesättigte Fettsäuren sowie Vitamin E enthalten. Bei der Auswahl von Fetten sollte unbedingt Qualität vor Menge gelten. Die Fettqualität wird im Wesentlichen durch die enthaltenen Fettsäuren bestimmt. Pflanzliche Öle sowie Nüsse und Samen enthalten wertvolle, ungesättigte Fettsäuren und fettlösliche Vitamine. Weniger empfehlenswerte gesättigte Fettsäuren sind insbesondere in tierischen Fetten enthalten. Aber auch Kokos- und Palmfett enthalten viele gesättigte Fettsäuren. Gesättigte Fettsäuren sollten maximal ein Drittel der als Fett zugeführten Energie darstellen.\n\n**Inhaltsstoffe:** \n\n- Vitamin E Wichtig für den Zellschutz und das Immunsystem.\n- Omega-6- und Omega-3-Fettsäuren\n\n**Gut zu wissen**\n\n- \"Fett übernimmt viele wichtige Aufgaben im Körper. Es ist Träger fettlöslicher Vitamine und Lieferant essenzieller (= lebensnotwendiger) Fettsäuren. Fett ist aber auch ein bedeutender Energielieferant und trägt bei einer überhöhten Zufuhr zur Entstehung von Übergewicht bei.\n- Pflanzliche Öle, Nüsse und Samen enthalten wertvolle Fettsäuren.\n- Das Risiko für Herz-Kreislauf-Erkrankungen lässt sich senken, wenn weniger gesättigte Fettsäuren konsumiert werden.\n- Eine hohe Zufuhr gesättigter Fettsäuren kann sich ungünstig auf die Blutfettwerte auswirken. Sie können zu einem erhöhten LDL-Cholesterinspiegel führen. Gesättigte Fettsäuren sind vor allem in tierischen Lebensmitteln wie z. B. Butter, Schmalz, Fleisch, Wurstwaren, Käse oder Schlagobers, aber auch in Kokosfett enthalten.\" ([https://ernaehrungsempfehlung.at/empfehlungen/oele-fette-nuesse-und-samen/](https://ernaehrungsempfehlung.at/empfehlungen/oele-fette-nuesse-und-samen/))\n\n**Tipps**\n\n- \"Nehmen Sie für Salatdressings einen Esslöffel, um die Menge des Öls zu dosieren. Als Alternative eignen sich auch Joghurtdressings sehr gut.\n- Achten Sie auf fettarme Zubereitungsmethoden wie z. B. Dünsten, Dampfgaren, Grillen statt Frittieren oder Panieren.\n- Streichen Sie anstatt Butter und Margarine Senf, Kräutertopfen oder Ajvar (Paprikapaste) auf das Brot.\n- Soßen müssen nicht fett sein. Pürieren Sie z. B. gegartes Gemüse oder Hülsenfrüchte.\" ([https://ernaehrungsempfehlung.at/empfehlungen/oele-fette-nuesse-und-samen/](https://ernaehrungsempfehlung.at/empfehlungen/oele-fette-nuesse-und-samen/))",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -2927,7 +3006,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -3064,7 +3145,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -3201,7 +3284,9 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -3442,7 +3527,12 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Wearable device / sensor · automated",
@@ -3591,7 +3681,12 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Wearable device / sensor · automated",
@@ -3785,7 +3880,10 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -3897,7 +3995,10 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4003,7 +4104,9 @@
                 "citizen-info": "**Wofür sind Gleichgewichtsübungen gut?** Alte Menschen haben ein erhöhtes Sturzrisiko, wenn sie schon einmal gestürzt sind oder beim Gehen Schwierigkeiten haben. Daher sollen ältere und alte Menschen regelmäßig körperlich aktiv sein und koordinative Übungen, zu denen auch Gleichgewichtsübungen gehören, durchführen. Beispiele für Gleichgewichtsübungen sind: Auf Zehenspitzen gehen, auf den Fersen gehen, Übungen auf einem Wackelbrett (für fitte ältere Menschen) oder Übungen auf einem Bein stehend. Generell verbessert die Kräftigung der Rücken-, Bauch- und Beinmuskulatur durch die Erhöhung der Rumpfstabilität auch das Gleichgewicht.",
                 "verified-health-links": [],
                 "population": "ältere Erwachsene (ab 65 Jahren)",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4057,7 +4160,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4107,7 +4212,9 @@
                 "citizen-info": "**Definition:** \"Beweglichkeitstraining dient dem Erhalt oder der Verbesserung des Bewegungsspielraumes in einem oder mehreren Gelenken. Wesentlichen Einfluss auf die Beweglichkeit haben die Elastizität der Muskeln und des Bindegewebes sowie Bau und Funktionszustand der Gelenke. Auch die Entspannungsfähigkeit der Muskulatur – also ihre Fähigkeit, sich über die Ruhelänge hinaus zu dehnen – spielt eine wesentliche Rolle. Jegliche Form von Beweglichkeitstraining soll über die gesamte schmerzfrei erreichbare maximale Bewegungsreichweite durchgeführt werden. Eine ruhige Atmung kann die Entspannungsfähigkeit der Muskulatur unterstützen. Da die Beweglichkeit stark sowohl von der Körpertemperatur als auch der Umgebungstemperatur abhängig ist, soll Beweglichkeitstraining stets in aufgewärmtem Zustand und bei kaltem Wetter nach Möglichkeit nicht im Freien erfolgen.\n\nIn Kombination mit dem Krafttraining eingesetzt, kann Beweglichkeitstraining einen wertvollen Beitrag zur Beseitigung muskulärer Dysbalancen liefern, die oftmals Folgeerscheinungen einseitiger Belastungen in Beruf, Haushalt und Freizeit sind.\n\nBeim Beweglichkeitstraining werden aktive und passive sowie statische und dynamische Methoden unterschieden.\n\nBei der aktiv dynamischen Methode werden die Extremitäten schwunghaft – jedoch ohne zu reißen und ohne Schmerz zu verursachen – über den gesamten Bewegungsspielraum des jeweiligen Gelenkes bewegt. Diese Dehnmethode eignet sich besonders gut zum Mobilisieren und zum Aufwärmen vor dem sportlichen Training und wird für ca. 30 Sekunden je Muskelgruppe durchgeführt.\n\nBei der aktiv statischen Methode werden die Gelenke durch eigene Muskelkraft – sprich durch Anspannen der muskulären Gegenspieler – an der individuellen Beweglichkeitsgrenze für 10 bis 20 Sekunden gehalten. Diese Dehnmethode ist eine Kombination aus Beweglichkeitstraining und Kräftigungstraining.\n\nBei der passiv statischen Methode, auch bekannt als „Stretching“, wird unter Zuhilfenahme des eigenen Körpergewichtes, Partnerhilfe oder anderer Hilfsmittel bis zur individuellen Beweglichkeitsgrenze für 20 bis 60 Sekunden gedehnt. Durch diese Dehnmethode kommt es zu einer spannungsreduzierenden Wirkung auf die Muskulatur. Die Methode eignet sich zur allgemeinen Verbesserung der Beweglichkeit, zur schnelleren Regeneration nach sportlichen Aktivitäten, zur körperlichen und mentalen Entspannung und zur Beseitigung muskulärer Verspannungen. Passiv dynamische Methoden werden im Gesundheitssport nicht empfohlen, weil sie sehr rasch zu Überbelastungen und Verletzungen führen können.\n\n**Beweglichkeitstraining wofür?** Beweglichkeit ist eine Fitnesskomponente neben Ausdauer, Kraft, Schnelligkeit und Koordination. Viele alltägliche Aktivitäten erfordern ein höheres Maß an Beweglichkeit (z.B. Schuhe anziehen, Körperpflege, Autofahren usw.). Um die Beweglichkeit zu erhöhen, eignen sich Gymnastik- und Dehnungsübungen. Beweglichkeitsübungen sind eine sinnvolle Ergänzung zu einem Bewegungsprogramm, auch wenn diese keine nachgewiesenen positiven Wirkungen auf die Gesundheit oder die Verletzungsprophylaxe haben. Der Zeitaufwand für ein Beweglichkeitstraining kann nicht für die Erreichung der Bewegungsempfehlungen (Ausdauer und Kraft) miteingerechnet werden.\"",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4161,7 +4268,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4299,7 +4408,12 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4415,7 +4529,12 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4606,7 +4725,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4724,7 +4845,9 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4855,7 +4978,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -4925,7 +5050,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5041,7 +5168,9 @@
                 "citizen-info": "“Ein gewisses Maß an Stress ist positive. Er bewirkt, dass unser Körper Adrenalin ausschüttet, was uns hilft, Aufgaben und Projekte zu bewältigen, und sogar unsere Leistungsfähigkeit und Problemlösungsfähigkeit steigern kann. Chronischer stress jedoch, der ständig vorhanden ist und über einen längeren Zeitraum anhält, kann lähmend und überwältigend sein. Chronischer Stress kann sowohl unser körperliches als auch unser psychisches Wohlbefinden beeinträchtigen, indem er eine Vielzahl von Problemen verursacht, darunter Angstzustände, Schlaflosigkeit, Muskelschmerzen, Bluthochdruck und ein geschwächtes Immunsystem. Forschungsergebnisse zeigen, dass Stress zur Entstehung schwerwiegender Erkrankungen wie Herzkrankheiten, Depressionen und Adipositas beitragen kann“ (APA, 2024).",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5104,7 +5233,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5189,7 +5320,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5283,7 +5416,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5571,7 +5706,12 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5714,7 +5854,12 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5817,7 +5962,11 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -5896,7 +6045,11 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6001,7 +6154,9 @@
                 "citizen-info": "Selbstbericht über bedeutende Lebensereignisse (z. B. Trennung, Todesfall, Jobverlust, schwere Erkrankung) (ja/nein)",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6123,7 +6278,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6292,7 +6449,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6341,7 +6501,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6416,7 +6579,12 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6495,7 +6663,12 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6641,7 +6814,12 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6737,7 +6915,12 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6873,7 +7056,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -6958,7 +7143,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7043,7 +7230,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7081,7 +7270,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7145,7 +7336,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7325,7 +7518,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7531,7 +7726,9 @@
                 "citizen-info": "**\"Definition:** Als Blutzucker bezeichnet man die Konzentration von [Glukose](https://flexikon.doccheck.com/de/Glukose) im [Blut](https://flexikon.doccheck.com/de/Blut). Der Blutzuckerwert kann in mg/dl oder mmol/l angegeben werden.\n\n**Nomenklatur:**  Da die Bestimmung der Glukose im Labor im [Blutserum](https://flexikon.doccheck.com/de/Blutserum) erfolgt, kann man auch von Serumglukose sprechen. Dieser Begriff hat sich in der klinischen Alltagssprache jedoch nicht durchgesetzt.\n\n**Einteilung:** In Abhängigkeit vom Zeitpunkt der Messung unterscheidet man:\n\n| [Nüchternblutzucker](https://flexikon.doccheck.com/de/N%C3%BCchternblutzucker) | [Blutentnahme](https://flexikon.doccheck.com/de/Blutentnahme)morgens *vor* der ersten Nahrungsaufnahme nach mindestens achtstündiger[Nahrungskarenz](https://flexikon.doccheck.com/de/Nahrungskarenz)(*Nüchternglukose*) |\n| [Präprandialer](https://flexikon.doccheck.com/de/Pr%C3%A4prandial)Blutzucker | Blutentnahme *vor* einer beliebigen Mahlzeit |\n| [Postprandialer](https://flexikon.doccheck.com/de/Postprandial)Blutzucker | Blutentnahme meist 1-2 Stunden *nach* einer Mahlzeit (*2-Stunden-Glukosewert*) |\n| [Glucose-Tagesprofil](https://flexikon.doccheck.com/de/Blutzuckertagesprofil) | Blutentnahmen um 8:00 Uhr nüchtern, um 12:00 Uhr und um 16:00 Uhr |\n\nDes Weiteren wird – vor allem in der Kommunikation mit dem Patienten – der aus dem [HbA1c](https://flexikon.doccheck.com/de/HbA1)-Wert ermittelte [Durchschnittsblutzucker](https://flexikon.doccheck.com/de/Durchschnittsblutzucker) verwendet.\"",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung (Schwangere sind ausgenommen)",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7668,7 +7865,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7795,7 +7994,9 @@
                 "citizen-info": "\"Bluthochdruck zählt in Österreich zu den häufigsten chronischen Erkrankungen. Da Bluthochdruck keine eindeutigen Beschwerden verursacht, bleibt er oft lange unerkannt. Fast die Hälfte aller Menschen in Österreich mit Bluthochdruck weiß nichts davon.\n\nDas Tückische ist: Bluthochdruck schädigt auf Dauer die Blutgefäße und kann zu Herzinfarkt, Schlaganfall und anderen schweren Erkrankungen führen.\n\n**Woran merke ich, dass mein Blutdruck zu hoch ist?**\n\nDer einzige Weg, um Bluthochdruck sicher zu erkennen, ist die regelmäßige Blutdruckmessung. Beschwerden wie Schwindelgefühl, Kopfschmerzen, Ohrensausen oder Nasenbluten können, müssen aber nicht auftreten. Viele Patientinnen und Patienten mit Bluthochdruck haben keinerlei Beschwerden und fühlen sich scheinbar wohl.\n\n**Normal ... zu hoch?**\n\nEin normaler Blutdruck liegt unter 120/70 mmHg.\nWerte zwischen 120/70 und 139/89 mmHg gelten bereits als erhöht und sollten von einer Ärztin bzw. einem Arzt überprüft werden. Ab einem Wert von 140/90 mmHg spricht man von einem Bluthochdruck, der sogenannten Hypertonie.\n\n**Wichtig:**\n\n- Bei all diesen Werten handelt es sich um Richtwerte. Es kann auch sein, dass Ihre Ärztin bzw. Ihr Arzt, in Abhängigkeit von eventuell vorliegenden Erkrankungen, Ihren ganz persönlichen Zielblutdruckwert festlegt.\n- Ein einmalig erhöhter Blutdruck bedeutet noch lange nicht, dass Sie krank sind. Erst ein regelmäßig erhöhter Blutdruck muss behandelt werden.\n\n\"Oberer Wert – unterer Wert\" – Was bedeutet das?\n\nDer Blutdruck wird in Millimeter Quecksilbersäule (mmHg) gemessen und in zwei Werten angegeben, zum Beispiel 120/70 mmHg.\n\n**120 = systolischer Blutdruck (\"oberer Wert\"):**\nDieser Wert wird gemessen, wenn sich das Herz während des Pumpvorganges zusammenzieht und das Blut in die Hauptschlagader sowie in den Körper auswirft.\nDieser Wert erhöht sich bei körperlicher und psychischer Belastung.\n\n**70 = diastolischer Blutdruck (\"unterer Wert\"):**\nDieser Wert wird gemessen, wenn sich das Herz wieder mit Blut füllt und beschreibt den konstanten Druck, der während der Entspannungsphase des Herzens in den Gefäßen herrscht. Dieser kontinuierliche Druck kann die Gefäße und das Herz schädigen, wenn er dauerhaft erhöht ist.\n\n**Ist der Blutdruck immer konstant?**\n\nDer Blutdruck unterliegt Schwankungen, abhängig von unserer Aktivität. Bei körperlicher Aktivität oder psychischer Belastung treten höhere Werte auf als in Ruhe. Am niedrigsten ist der Blutdruck während des Schlafes.\n\nBei der Behandlung des Bluthochdrucks ist die Kenntnis der Blutdruckwerte im Tagesverlauf nützlich.\n\n**Was passiert bei hohem Blutdruck?**\n\nDas Herz muss gegen einen zu hohen Druck pumpen, was zu einer Überlastung und Schwächung des Herzmuskels führt.\n\nGleichzeitig kommt es zu einer Schädigung der Blutgefäße. Um der Belastung standzuhalten, versteifen und verdicken sich die Gefäßwände. An der Gefäßinnenwand kommt es zu Verkalkungen und somit zu einer Gefäßverengung. Dies führt zu einer immer schlechteren Durchblutung und zu einer weiteren Druckbelastung.\n\nDas Herz plagt sich immer mehr – ein Teufelskreis entsteht!\n\n**Wie wird Bluthochdruck behandelt?**\n\nEinen wichtigen Teil der Behandlung haben Sie selbst in der Hand:\n\nFolgendes können Sie tun:\n\n- Essen Sie natriumarm (salzarm) mit viel Obst und Gemüse.\n- Bleiben Sie aktiv: 75 Minuten intensives oder 150 Minuten moderates Ausdauertraining pro Woche und zusätzlich 2-3x Krafttraining.\n- Geben Sie Stress keine Chance: Finden Sie Ihren persönlichen Weg zur Entspannung.\n- Verzichten Sie auf Alkohol und Nikotin.\n- Achten Sie auf Ihr Gewicht. Falls nötig, streben Sie eine Gewichtsreduktion an.\n- Nehmen Sie die verordneten Medikamente wie von der Ärztin bzw. von dem Arzt empfohlen ein.\n- Kontrollieren Sie Ihren Blutdruck in regelmäßigen Abständen, auch wenn Ihre Werte bereits im Normalbereich liegen.\n\nReicht eine Lebensstiländerung nicht aus, um erhöhte Blutdruckwerte zu senken, ist eine medikamentöse Therapie erforderlich. Diese muss in Absprache mit der behandelnden Ärztin bzw. dem behandelnden Arzt erfolgen. In der Regel ist Bluthochdruck gut behandelbar. Mit der richtigen Therapie können Folgeerkrankungen verhindert werden.\n\nSollten Sie mit einer medikamentösen Bluthochdruck-Therapie beginnen, geben Sie sich und Ihrem Körper genügend Zeit. Viele Patientinnen und Patienten fühlen sich zu Beginn der Therapie müde und schlapp. Mitunter dauert es einige Wochen, bis Ihr Körper sich wieder an \"normale\" Blutdruckverhältnisse gewöhnt hat. Eventuell ist es notwendig, das Blutdruckmedikament zu wechseln. Oder es kann sein, dass Sie mehrere Blutdruckmedikamente benötigen. Hauptsache, Ihr Blutdruck zeigt wieder normale Werte.\n\n**Drei Regeln zur medikamentösen Blutdruck-Therapie:**\n\n- Medikamente regelmäßig einnehmen\n- Niemals die Medikamente auf eigene Faust, ohne Rücksprache mit Ihrer Ärztin bzw. Ihrem Arzt absetzen oder Dosierungsveränderungen vornehmen\n- Regelmäßige ärztliche Kontrollen wahrnehmen\n\nEin wichtiger Bestandteil der Blutdruck-Therapie ist die Selbstmessung.\n\n**Werden Sie zum Mess-Profi**\n\nRegelmäßiges Blutdruckmessen hilft dabei eine bestehende Hypertonie gut unter Kontrolle zu behalten. Die regelmäßige Blutdruck-Selbstmessung stellt eine wichtige Ergänzung zur Messung bei Ihrer Ärztin bzw. Ihrem Arzt dar.\n\nEine korrekt durchgeführte wiederholte Blutdruck-Selbstmessung ist aussagekräftiger als die fallweise Messung bei der Ärztin bzw. beim Arzt. \n\nAufregung, Unruhe und ungewohnte Umgebung können zu (meist erhöhten) falschen Ergebnissen führen (der sogenannte \"Weißkittel-Effekt\"). Wenn bei Ihnen eine regelmäßige Blutdruckmessung notwendig ist, können Sie selbst die besten Voraussetzungen für verlässliche Blutdruckmesswerte schaffen.\n\n**Folgende Punkte sollten Sie bei der Selbstmessung beachten:**\n\n- Vereinbaren Sie mit Ihrer Ärztin bzw. Ihrem Arzt die Messzeitpunkte.\n- Die Messung soll in einer möglichst entspannten Atmosphäre stattfinden.\nSetzen Sie sich an einen Tisch, sodass Sie die Unterarme bequem ablegen können. Lehnen Sie sich mit dem Rücken an Ihrer Sessellehne an und stellen Sie beide Füße auf den Boden. Starten Sie erst mit der Messung, wenn Sie zur Ruhe gekommen sind.\n- Ein an Ihren Oberarm angepasstes, elektronisches Messgerät liefert die verlässlichsten Werte und wird daher bevorzugt.\n- Messung am Oberarm: \nLegen Sie den Unterarm auf den Tisch, sodass sich die Blutdruckmanschette am Oberarm auf Herzhöhe befindet:\n- Messung am Handgelenk:\nWenn Sie den Blutdruck mit einem Handgelenksmessgerät messen wollen, ist es wichtig, dass sich das Handgelenk während der gesamten Messung auf Herzhöhe befindet. Stützen Sie dazu Ihren Ellbogen auf einem Tisch auf und halten Sie das Handgelenk auf Höhe der Achsel.\n\n\nBild 2: ID 445800178](https://www.bvaeb.at/GenticsImageStore/800/auto/prop/cdscontent/load?contentid=10008.746628&version=1698070543 \"\n\n- Während der Messung soll der Messarm ruhig gehalten werden; Sie sollten auch nicht sprechen.\n- Idealerweise messen Sie zweimal im Abstand von 1 – 2 Minuten und berechnen danach den Mittelwert der beiden Messwerte.\n- Notieren Sie auch den dritten Wert - das ist ihre Herzfrequenz\n\nHinweis: Herstellerbeschreibung beachten, wie es gemessen werden muss.",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -7958,7 +8159,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8115,7 +8318,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Wearable device / sensor · automated",
@@ -8207,7 +8412,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Wearable device / sensor · automated",
@@ -8301,7 +8508,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8364,7 +8573,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8479,7 +8690,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8521,7 +8734,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8589,7 +8804,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8643,7 +8861,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8740,7 +8961,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -8843,7 +9066,9 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -9059,7 +9284,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -9185,7 +9412,9 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -9293,7 +9522,9 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Wearable device / sensor · automated",
@@ -9379,7 +9610,9 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -9659,7 +9892,12 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -9809,7 +10047,12 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD",
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -9917,7 +10160,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -9965,7 +10211,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10013,7 +10262,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10070,7 +10321,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10127,7 +10380,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10189,7 +10444,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10303,7 +10560,10 @@
                 "citizen-info": "Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10354,7 +10614,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10427,7 +10690,10 @@
                 "citizen-info": "Nicht erforderlich",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10484,7 +10750,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Colorectal Cancer",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10563,7 +10832,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10646,7 +10918,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10729,7 +11004,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10801,7 +11078,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10899,7 +11178,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -10971,7 +11252,9 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11065,7 +11348,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11123,7 +11409,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "Diabetes Mellitus Type 2",
+                  "Colorectal Cancer"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11207,7 +11496,10 @@
                 "citizen-info": "Nicht erforderlich",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11273,7 +11565,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11335,7 +11630,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11392,7 +11690,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11724,7 +12025,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11826,7 +12130,10 @@
                 "citizen-info": "",
                 "verified-health-links": [],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11936,7 +12243,10 @@
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
@@ -11992,7 +12302,10 @@
                   }
                 ],
                 "population": "",
-                "disease-association": [],
+                "disease-association": [
+                  "COPD",
+                  "Depression"
+                ],
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
