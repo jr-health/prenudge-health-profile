@@ -106,9 +106,9 @@ _Version: 0.1.29-test | Generated: 2026-12-12_
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** 2x pro Jahr (kategorisch), in der Folge nur Veränderungen abfragen
-Optional: täglich/wöchentlich (numerische/metrische Variable)
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** 2x per year (categorical), thereafter only ask about changes
+Optional: daily/weekly (numeric/metric variable)
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -155,9 +155,9 @@ Optional: täglich/wöchentlich (numerische/metrische Variable)
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** min: <18,5
 max: ≥ 40
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** Minimum: 2x pro Jahr
-Optional: alle 3 Monate
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** Minimum: 2x per year
+Optional: every 3 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -186,7 +186,7 @@ Optional: alle 3 Monate
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 30-250 cm
-- **Acquisition Frequency:** 2x/Jahr
+- **Acquisition Frequency:** 2x/year
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -209,7 +209,7 @@ Optional: alle 3 Monate
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** Ergebnisse des Verhältnisses: 0 bis 3
-- **Acquisition Frequency:** alle 6 Monate
+- **Acquisition Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -255,7 +255,7 @@ Optional: alle 3 Monate
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-4
-- **Acquisition Frequency:** alle 6 Monate
+- **Acquisition Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -281,8 +281,8 @@ Optional: alle 3 Monate
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-99
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -316,7 +316,7 @@ Homepage geht grad nicht soll von dem kopiert werden.
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-4
-- **Acquisition Frequency:** alle 6 Monate
+- **Acquisition Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -341,8 +341,8 @@ Homepage geht grad nicht soll von dem kopiert werden.
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-99
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -377,8 +377,8 @@ Homepage geht grad nicht soll von dem kopiert werden.
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** DH3: kategoriell (5 Auswahlmöglichkeiten)
 DH4: 1-99 (bei halben Portionen aufrunden)
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -403,8 +403,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-99
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -430,8 +430,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-99
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -455,8 +455,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** > 0 bis 40
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** alle 3 Monate
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -486,8 +486,8 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** DH1: kategoriell (5 Auswahlmöglichkeiten)
 DH2: 1-99 (bei halben Portionen aufrunden)
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -512,8 +512,8 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-99
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -550,8 +550,8 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 6 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 6 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -600,11 +600,11 @@ Regular evidence-based physical activity, such as brisk walking or cycling, stre
 - **Data Type:** integer
 - **Range of Values:** min: 0min/Woche
 max: 15.120 min/Woche
-- **Acquisition Frequency:** 2x Jahr
-7 Tage Tragedauer
-Mindestens 4 valide Tage
-Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
-- **Recommended Monitoring Frequency:** wöchentlich
+- **Acquisition Frequency:** 2x per year
+7 days of wear time
+At least 4 valid days
+A valid day requires at least 8 hours of wear time per day
+- **Recommended Monitoring Frequency:** weekly
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html
 - **FHIR IG Status:** planned
 - **Sunburst Chart Status:** published
@@ -625,8 +625,8 @@ Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
 - **Range of Values:** für Q7:
 min: in Minuten 0
 max: in Minuten: 15.120/Woche
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** alle 3 Monate
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** every 3 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html
 - **FHIR IG Status:** amendment needed
 - **Sunburst Chart Status:** published
@@ -656,8 +656,8 @@ max: in Minuten: 15.120/Woche
 - **Range of Values:** Q2:
 min: 0
 max: 7
-- **Acquisition Frequency:** 2x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: täglich
+- **Acquisition Frequency:** 2x per year
+- **Recommended Monitoring Frequency:** Optimum: daily
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -674,11 +674,11 @@ max: 7
 **Measurement Instrument 2** — Wearable device / sensor · automated
 - **Range of Values:** min: 0 Schritte/Tag
 max: n.a.
-- **Acquisition Frequency:** 2x Jahr
-7 Tage Tragedauer
-Mindestens 4 valide Tage
-Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
-- **Recommended Monitoring Frequency:** Täglich
+- **Acquisition Frequency:** 2x per year
+7 days of wear time
+At least 4 valid days
+A valid day requires at least 8 hours of wear time per day
+- **Recommended Monitoring Frequency:** Daily
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -697,8 +697,8 @@ Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 0-7
-- **Acquisition Frequency:** Minimum: 2x pro Jahr
-- **Recommended Monitoring Frequency:** Optional: alle 3 Monate
+- **Acquisition Frequency:** Minimum: 2x per year
+- **Recommended Monitoring Frequency:** Optional: every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -719,9 +719,9 @@ Ein valider Tag mindestens 8 Stunden Tragezeit pro Tag
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 0-7
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** Minimum: 2x pro Jahr
-Optional: alle 3 Monate
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** Minimum: 2x per year
+Optional: every 3 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -747,8 +747,8 @@ Optional: alle 3 Monate
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** 2x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** 2x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -766,10 +766,10 @@ Optional: alle 3 Monate
 **Measurement Instrument 2** — Wearable device / sensor · automated
 - **Range of Values:** min: 0
 max: 7
-- **Acquisition Frequency:** 2x Jahr
-7 Tage Tragedauer
-Mindestens 4 valide Tage
-- **Recommended Monitoring Frequency:** Wöchentlich
+- **Acquisition Frequency:** 2x per year
+7 days of wear time
+At least 4 valid days
+- **Recommended Monitoring Frequency:** Weekly
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -795,8 +795,8 @@ Mindestens 4 valide Tage
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** min: 0 Stunden
 max: 24 Stunden
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -813,8 +813,8 @@ max: 24 Stunden
 **Measurement Instrument 2** — Wearable device / sensor · automated
 - **Range of Values:** min: 0 Stunden
 max: 24 Stunden
-- **Acquisition Frequency:** 2x/Jahr
-- **Recommended Monitoring Frequency:** Täglich
+- **Acquisition Frequency:** 2x/year
+- **Recommended Monitoring Frequency:** Daily
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -871,8 +871,8 @@ max: 24 Stunden
 Gesamtscore:
 Minimalwert: 0 Punkte
 Maximalwert: 40 Punkte
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Optimum: alle 3 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -895,8 +895,8 @@ Maximalwert: 40 Punkte
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** jeder Wert kann 1-5 sein
-- **Acquisition Frequency:** 1mal pro Jahr
-- **Recommended Monitoring Frequency:** alle 6 Monate
+- **Acquisition Frequency:** once per year
+- **Recommended Monitoring Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -934,8 +934,8 @@ Maximalwert: 40 Punkte
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** 2x pro Jahr
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** 2x per year
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -962,8 +962,8 @@ Maximalwert: 40 Punkte
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1-4
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** alle 6 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -988,7 +988,7 @@ Maximalwert: 40 Punkte
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** alle 6 Monate
+- **Acquisition Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1040,8 +1040,8 @@ Maximalwert: 40 Punkte
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** ja/ oder Nein
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** alle 6 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1078,8 +1078,8 @@ Maximalwert: 40 Punkte
 - **Licence Required:** Yes — [Request licence / permission](https://www.who.int/about/policies/publishing/permissions)
 - **Range of Values:** min: 4 (Transformiert 0)
 max: 20 (Transformiert 100)
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** 2x pro Jahr
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** 2x per year
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1114,8 +1114,8 @@ max: 20 (Transformiert 100)
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Licence Required:** Yes
 - **Range of Values:** 3-15
-- **Acquisition Frequency:** jährlich
-- **Recommended Monitoring Frequency:** alle 6 Monate
+- **Acquisition Frequency:** yearly
+- **Recommended Monitoring Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1153,7 +1153,7 @@ max: 20 (Transformiert 100)
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** wenn neue Medikamente verordnet wurden
+- **Acquisition Frequency:** when new medication has been prescribed
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1202,8 +1202,8 @@ max: 20 (Transformiert 100)
 - **Range of Values:** Selbstangabe: 0-1000
 Uhrzeit: 00:00-24:00
 nüchtern: 0-24
-- **Acquisition Frequency:** abhängig, muss mit GDA besprochen werden
-- **Recommended Monitoring Frequency:** abhängig, muss mit GDA besprochen werden
+- **Acquisition Frequency:** depends, to be discussed with the health service provider
+- **Recommended Monitoring Frequency:** depends, to be discussed with the health service provider
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1226,8 +1226,8 @@ nüchtern: 0-24
 
 **Measurement Instrument 2** — Wearable device / sensor · automated
 - **Range of Values:** 0-1000
-- **Acquisition Frequency:** individuell mit GDA abstimmen
-- **Recommended Monitoring Frequency:** individuell mit GDA abstimmen
+- **Acquisition Frequency:** to be agreed individually with the health service provider
+- **Recommended Monitoring Frequency:** to be agreed individually with the health service provider
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1251,8 +1251,8 @@ nüchtern: 0-24
 - **Range of Values:** systolisch: 500
 diastolisch: 500
 Blutdruck: 500
-- **Acquisition Frequency:** abhängig
-- **Recommended Monitoring Frequency:** abhängig
+- **Acquisition Frequency:** depends
+- **Recommended Monitoring Frequency:** depends
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1275,8 +1275,8 @@ Blutdruck: 500
 **Measurement Instrument 2** — Wearable device / sensor · automated
 - **Range of Values:** Systolisch: 0-500
 Diastolisch: 0-500
-- **Acquisition Frequency:** keine Empfehlung, individuell abstimmen
-- **Recommended Monitoring Frequency:** abhängig vom Ziel
+- **Acquisition Frequency:** no recommendation, agree individually
+- **Recommended Monitoring Frequency:** depends on the goal
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1317,7 +1317,7 @@ Diastolisch: 0-500
 
 **Measurement Instrument 2** — Questionnaire · manual (self-reported)
 - **Range of Values:** 0-500
-- **Acquisition Frequency:** individuell
+- **Acquisition Frequency:** individually
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1340,7 +1340,7 @@ Diastolisch: 0-500
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1 oder 2
-- **Acquisition Frequency:** alle 6 Monate
+- **Acquisition Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1388,7 +1388,7 @@ Diastolisch: 0-500
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Licence Required:** Yes — [Request licence / permission](ePROVIDE-Plattform des Mapi Research Trust.)
 - **Range of Values:** Für den Gesamtscore: 13-65 Punkte
-- **Recommended Monitoring Frequency:** 2x pro Jahr
+- **Recommended Monitoring Frequency:** 2x per year
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1413,8 +1413,8 @@ Diastolisch: 0-500
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** min: 0
 max: 24
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Fragebogen: alle 6 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Questionnaire: every 6 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1432,8 +1432,8 @@ max: 24
 **Measurement Instrument 2** — Wearable device / sensor · automated
 - **Range of Values:** min: 0
 max: 24
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Wöchentlich
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Weekly
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1458,8 +1458,8 @@ max: 24
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** alle 6 Monate
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** every 6 months
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1492,8 +1492,8 @@ max: 24
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** >=0
-- **Acquisition Frequency:** Die Messung sollte von mindestens 4 von 7 aufeinanderfolgenden Tagen vorhanden sein, damit man gute Aussagen treffen kann.
-- **Recommended Monitoring Frequency:** 2x/Jahr
+- **Acquisition Frequency:** Measurements should be available for at least 4 out of 7 consecutive days in order to draw good conclusions.
+- **Recommended Monitoring Frequency:** 2x/year
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1505,7 +1505,7 @@ max: 24
 
 **Measurement Instrument 2** — Questionnaire · manual (self-reported)
 - **Range of Values:** >?0
-- **Acquisition Frequency:** 2x/Jahr
+- **Acquisition Frequency:** 2x/year
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1547,10 +1547,10 @@ max: 140
 F5:
 min: 1
 max: kann nicht höher als das Alter sein
-- **Acquisition Frequency:** 1x pro Jahr
-- **Recommended Monitoring Frequency:** Rohdatenerhebung 2x pro Jahr (kategorische Variablen): Nichtraucher:in, Ex-Raucher:in, Raucher:in
-In der Folge nur Veränderungen abfragen
-Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl der Zigaretten pro Tag (pack years) (numerische/metrische Variable)
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Raw data collection 2x per year (categorical variables): non-smoker, ex-smoker, smoker
+Thereafter only ask about changes
+If smoker/ex-smoker, additionally collect years of smoking and number of cigarettes per day (pack years) (numeric/metric variable)
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1578,7 +1578,7 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** 1) erste Frage: 0-100
-- **Acquisition Frequency:** alle 6 Monate
+- **Acquisition Frequency:** every 6 months
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1617,7 +1617,7 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
-- **Acquisition Frequency:** 2x/Jahr
+- **Acquisition Frequency:** 2x/year
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1646,8 +1646,8 @@ Wenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** min: 0
 max: 120
-- **Acquisition Frequency:** einmalig
-- **Recommended Monitoring Frequency:** einmalig
+- **Acquisition Frequency:** once
+- **Recommended Monitoring Frequency:** once
 - **FHIR IG Link:** https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1663,8 +1663,8 @@ max: 120
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** einmalig
-- **Recommended Monitoring Frequency:** einmalig (oder 1x im Jahr; falls sich noch was ändert)
+- **Acquisition Frequency:** once
+- **Recommended Monitoring Frequency:** once (or 1x per year, in case anything changes)
 - **FHIR IG Link:** https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1781,8 +1781,8 @@ max: 120
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** nicht zutreffend
-- **Acquisition Frequency:** einmalig
-- **Recommended Monitoring Frequency:** einmalig (oder 1x im Jahr; falls sich noch was ändert)
+- **Acquisition Frequency:** once
+- **Recommended Monitoring Frequency:** once (or 1x per year, in case anything changes)
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
@@ -1895,8 +1895,8 @@ Frage 2) 1 oder 2
 - **Range of Values:** WAI:
 min: 7
 max: 49
-- **Acquisition Frequency:** alle 6 Monate
-- **Recommended Monitoring Frequency:** 2x pro Jahr
+- **Acquisition Frequency:** every 6 months
+- **Recommended Monitoring Frequency:** 2x per year
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft

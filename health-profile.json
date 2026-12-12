@@ -1,8 +1,8 @@
 {
   "version": "0.1.29-test",
-  "generated": "2026-12-12T00:36:43.065985+00:00",
+  "generated": "2026-12-12T00:53:55.025741+00:00",
   "scope": "combined",
-  "commit": "31f186257fd067a1b469d305d30375f1dda8efed",
+  "commit": "78cdd7721ec0f1302a6c687e025b61bcd52b8acb",
   "activity": {
     "since": "v0.1.29-test",
     "entries": [
@@ -549,8 +549,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "2x pro Jahr (kategorisch), in der Folge nur Veränderungen abfragen\nOptional: täglich/wöchentlich (numerische/metrische Variable)",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "2x per year (categorical), thereafter only ask about changes\nOptional: daily/weekly (numeric/metric variable)",
                     "norms": [],
                     "sources": [
                       {
@@ -865,8 +865,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: <18,5\nmax: ≥ 40",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "Minimum: 2x pro Jahr\nOptional: alle 3 Monate",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "Minimum: 2x per year\nOptional: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -1024,7 +1024,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "30-250 cm",
-                    "acquisition-frequency": "2x/Jahr",
+                    "acquisition-frequency": "2x/year",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -1152,7 +1152,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "Ergebnisse des Verhältnisses: 0 bis 3",
-                    "acquisition-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "every 6 months",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -1568,7 +1568,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-4",
-                    "acquisition-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "every 6 months",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -1721,8 +1721,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-99",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -1862,7 +1862,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-4",
-                    "acquisition-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "every 6 months",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -2006,8 +2006,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-99",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -2261,8 +2261,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 1-99 (bei halben Portionen aufrunden)",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -2397,8 +2397,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-99",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -2548,8 +2548,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-99",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -2696,8 +2696,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "> 0 bis 40",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "alle 3 Monate",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -2863,8 +2863,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "DH1: kategoriell (5 Auswahlmöglichkeiten)\nDH2: 1-99 (bei halben Portionen aufrunden)",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -3019,8 +3019,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-99",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -3295,8 +3295,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 6 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 6 months",
                     "norms": [],
                     "sources": [
                       {
@@ -3695,8 +3695,8 @@
                     "data-format": "",
                     "data-type": "integer",
                     "range-of-vales": "min: 0min/Woche\nmax: 15.120 min/Woche",
-                    "acquisition-frequency": "2x Jahr\n7 Tage Tragedauer\nMindestens 4 valide Tage\nEin valider Tag mindestens 8 Stunden Tragezeit pro Tag",
-                    "recommended-monitoring-frequency": "wöchentlich",
+                    "acquisition-frequency": "2x per year\n7 days of wear time\nAt least 4 valid days\nA valid day requires at least 8 hours of wear time per day",
+                    "recommended-monitoring-frequency": "weekly",
                     "norms": [],
                     "sources": [
                       {
@@ -3744,8 +3744,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "für Q7:\nmin: in Minuten 0\nmax: in Minuten: 15.120/Woche",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "alle 3 Monate",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -4007,8 +4007,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "Q2:\nmin: 0\nmax: 7",
-                    "acquisition-frequency": "2x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: täglich",
+                    "acquisition-frequency": "2x per year",
+                    "recommended-monitoring-frequency": "Optimum: daily",
                     "norms": [],
                     "sources": [
                       {
@@ -4041,8 +4041,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 0 Schritte/Tag\nmax: n.a.",
-                    "acquisition-frequency": "2x Jahr\n7 Tage Tragedauer\nMindestens 4 valide Tage\nEin valider Tag mindestens 8 Stunden Tragezeit pro Tag",
-                    "recommended-monitoring-frequency": "Täglich",
+                    "acquisition-frequency": "2x per year\n7 days of wear time\nAt least 4 valid days\nA valid day requires at least 8 hours of wear time per day",
+                    "recommended-monitoring-frequency": "Daily",
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [
@@ -4173,8 +4173,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "0-7",
-                    "acquisition-frequency": "Minimum: 2x pro Jahr",
-                    "recommended-monitoring-frequency": "Optional: alle 3 Monate",
+                    "acquisition-frequency": "Minimum: 2x per year",
+                    "recommended-monitoring-frequency": "Optional: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -4281,8 +4281,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "0-7",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "Minimum: 2x pro Jahr\nOptional: alle 3 Monate",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "Minimum: 2x per year\nOptional: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -4543,8 +4543,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "2x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "2x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -4582,8 +4582,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 0\nmax: 7",
-                    "acquisition-frequency": "2x Jahr\n7 Tage Tragedauer\nMindestens 4 valide Tage",
-                    "recommended-monitoring-frequency": "Wöchentlich",
+                    "acquisition-frequency": "2x per year\n7 days of wear time\nAt least 4 valid days",
+                    "recommended-monitoring-frequency": "Weekly",
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [
@@ -4856,8 +4856,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 0 Stunden\nmax: 24 Stunden",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -4890,8 +4890,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 0 Stunden\nmax: 24 Stunden",
-                    "acquisition-frequency": "2x/Jahr",
-                    "recommended-monitoring-frequency": "Täglich",
+                    "acquisition-frequency": "2x/year",
+                    "recommended-monitoring-frequency": "Daily",
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [
@@ -5246,8 +5246,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "Einzel-Werte: 0-4\n\nGesamtscore:\nMinimalwert: 0 Punkte\nMaximalwert: 40 Punkte",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
                     "sources": [
                       {
@@ -5429,8 +5429,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "jeder Wert kann 1-5 sein",
-                    "acquisition-frequency": "1mal pro Jahr",
-                    "recommended-monitoring-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "once per year",
+                    "recommended-monitoring-frequency": "every 6 months",
                     "norms": [],
                     "sources": [
                       {
@@ -5868,8 +5868,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "2x pro Jahr",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "2x per year",
                     "norms": [],
                     "sources": [
                       {
@@ -6060,8 +6060,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1-4",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "every 6 months",
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [
@@ -6289,7 +6289,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "every 6 months",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -6679,8 +6679,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "ja/ oder Nein",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "every 6 months",
                     "norms": [],
                     "sources": [
                       {
@@ -6931,8 +6931,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 4 (Transformiert 0)\nmax: 20 (Transformiert 100)",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "2x pro Jahr",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "2x per year",
                     "norms": [],
                     "sources": [
                       {
@@ -7156,8 +7156,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "3-15",
-                    "acquisition-frequency": "jährlich",
-                    "recommended-monitoring-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "yearly",
+                    "recommended-monitoring-frequency": "every 6 months",
                     "norms": [],
                     "sources": [
                       {
@@ -7531,7 +7531,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "wenn neue Medikamente verordnet wurden",
+                    "acquisition-frequency": "when new medication has been prescribed",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -7878,8 +7878,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "Selbstangabe: 0-1000\nUhrzeit: 00:00-24:00\nnüchtern: 0-24",
-                    "acquisition-frequency": "abhängig, muss mit GDA besprochen werden",
-                    "recommended-monitoring-frequency": "abhängig, muss mit GDA besprochen werden",
+                    "acquisition-frequency": "depends, to be discussed with the health service provider",
+                    "recommended-monitoring-frequency": "depends, to be discussed with the health service provider",
                     "norms": [],
                     "sources": [
                       {
@@ -7950,8 +7950,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "0-1000",
-                    "acquisition-frequency": "individuell mit GDA abstimmen",
-                    "recommended-monitoring-frequency": "individuell mit GDA abstimmen",
+                    "acquisition-frequency": "to be agreed individually with the health service provider",
+                    "recommended-monitoring-frequency": "to be agreed individually with the health service provider",
                     "norms": [],
                     "sources": [
                       {
@@ -8170,8 +8170,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "systolisch: 500\ndiastolisch: 500\nBlutdruck: 500",
-                    "acquisition-frequency": "abhängig",
-                    "recommended-monitoring-frequency": "abhängig",
+                    "acquisition-frequency": "depends",
+                    "recommended-monitoring-frequency": "depends",
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [
@@ -8244,8 +8244,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "Systolisch: 0-500\nDiastolisch: 0-500",
-                    "acquisition-frequency": "keine Empfehlung, individuell abstimmen",
-                    "recommended-monitoring-frequency": "abhängig vom Ziel",
+                    "acquisition-frequency": "no recommendation, agree individually",
+                    "recommended-monitoring-frequency": "depends on the goal",
                     "norms": [],
                     "sources": [
                       {
@@ -8457,7 +8457,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "0-500",
-                    "acquisition-frequency": "individuell",
+                    "acquisition-frequency": "individually",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [],
@@ -8584,7 +8584,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1 oder 2",
-                    "acquisition-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "every 6 months",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -8876,7 +8876,7 @@
                     "data-type": "",
                     "range-of-vales": "Für den Gesamtscore: 13-65 Punkte",
                     "acquisition-frequency": "",
-                    "recommended-monitoring-frequency": "2x pro Jahr",
+                    "recommended-monitoring-frequency": "2x per year",
                     "norms": [],
                     "sources": [
                       {
@@ -9077,8 +9077,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 0\nmax: 24",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Fragebogen: alle 6 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Questionnaire: every 6 months",
                     "norms": [],
                     "sources": [
                       {
@@ -9117,8 +9117,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 0\nmax: 24",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Wöchentlich",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Weekly",
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [
@@ -9423,8 +9423,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "every 6 months",
                     "norms": [],
                     "sources": [
                       {
@@ -9623,8 +9623,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": ">=0",
-                    "acquisition-frequency": "Die Messung sollte von mindestens 4 von 7 aufeinanderfolgenden Tagen vorhanden sein, damit man gute Aussagen treffen kann.",
-                    "recommended-monitoring-frequency": "2x/Jahr",
+                    "acquisition-frequency": "Measurements should be available for at least 4 out of 7 consecutive days in order to draw good conclusions.",
+                    "recommended-monitoring-frequency": "2x/year",
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [
@@ -9649,7 +9649,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": ">?0",
-                    "acquisition-frequency": "2x/Jahr",
+                    "acquisition-frequency": "2x/year",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -10061,8 +10061,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "F1, F2, F3, F6, F7, F8: nicht zutreffend\nF4:\nmin: 1\nmax: 140\nF5:\nmin: 1\nmax: kann nicht höher als das Alter sein",
-                    "acquisition-frequency": "1x pro Jahr",
-                    "recommended-monitoring-frequency": "Rohdatenerhebung 2x pro Jahr (kategorische Variablen): Nichtraucher:in, Ex-Raucher:in, Raucher:in\nIn der Folge nur Veränderungen abfragen\nWenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl der Zigaretten pro Tag (pack years) (numerische/metrische Variable)",
+                    "acquisition-frequency": "1x per year",
+                    "recommended-monitoring-frequency": "Raw data collection 2x per year (categorical variables): non-smoker, ex-smoker, smoker\nThereafter only ask about changes\nIf smoker/ex-smoker, additionally collect years of smoking and number of cigarettes per day (pack years) (numeric/metric variable)",
                     "norms": [],
                     "sources": [
                       {
@@ -10223,7 +10223,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "1) erste Frage: 0-100",
-                    "acquisition-frequency": "alle 6 Monate",
+                    "acquisition-frequency": "every 6 months",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [
@@ -10455,7 +10455,7 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "",
-                    "acquisition-frequency": "2x/Jahr",
+                    "acquisition-frequency": "2x/year",
                     "recommended-monitoring-frequency": "",
                     "norms": [],
                     "sources": [],
@@ -10626,8 +10626,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "min: 0\nmax: 120",
-                    "acquisition-frequency": "einmalig",
-                    "recommended-monitoring-frequency": "einmalig",
+                    "acquisition-frequency": "once",
+                    "recommended-monitoring-frequency": "once",
                     "norms": [],
                     "sources": [
                       {
@@ -10762,8 +10762,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "einmalig",
-                    "recommended-monitoring-frequency": "einmalig (oder 1x im Jahr; falls sich noch was ändert)",
+                    "acquisition-frequency": "once",
+                    "recommended-monitoring-frequency": "once (or 1x per year, in case anything changes)",
                     "norms": [],
                     "sources": [
                       {
@@ -11579,8 +11579,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "nicht zutreffend",
-                    "acquisition-frequency": "einmalig",
-                    "recommended-monitoring-frequency": "einmalig (oder 1x im Jahr; falls sich noch was ändert)",
+                    "acquisition-frequency": "once",
+                    "recommended-monitoring-frequency": "once (or 1x per year, in case anything changes)",
                     "norms": [],
                     "sources": [
                       {
@@ -12314,8 +12314,8 @@
                     "data-format": "",
                     "data-type": "",
                     "range-of-vales": "WAI:\nmin: 7\nmax: 49",
-                    "acquisition-frequency": "alle 6 Monate",
-                    "recommended-monitoring-frequency": "2x pro Jahr",
+                    "acquisition-frequency": "every 6 months",
+                    "recommended-monitoring-frequency": "2x per year",
                     "norms": [],
                     "sources": [
                       {
