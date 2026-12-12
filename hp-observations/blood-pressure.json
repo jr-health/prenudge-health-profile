@@ -186,8 +186,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "systolisch: 500\ndiastolisch: 500\nBlutdruck: 500",
-        "acquisition-frequency": "abhängig",
-        "recommended-monitoring-frequency": "abhängig",
+        "acquisition-frequency": "depends",
+        "recommended-monitoring-frequency": "depends",
         "norms": [],
         "sources": [],
         "terminology-codes": [
@@ -260,8 +260,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "Systolisch: 0-500\nDiastolisch: 0-500",
-        "acquisition-frequency": "keine Empfehlung, individuell abstimmen",
-        "recommended-monitoring-frequency": "abhängig vom Ziel",
+        "acquisition-frequency": "no recommendation, agree individually",
+        "recommended-monitoring-frequency": "depends on the goal",
         "norms": [],
         "sources": [
           {

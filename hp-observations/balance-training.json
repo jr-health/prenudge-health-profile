@@ -79,8 +79,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "0-7",
-        "acquisition-frequency": "Minimum: 2x pro Jahr",
-        "recommended-monitoring-frequency": "Optional: alle 3 Monate",
+        "acquisition-frequency": "Minimum: 2x per year",
+        "recommended-monitoring-frequency": "Optional: every 3 months",
         "norms": [],
         "sources": [
           {

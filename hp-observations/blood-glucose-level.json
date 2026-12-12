@@ -162,8 +162,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "Selbstangabe: 0-1000\nUhrzeit: 00:00-24:00\nnüchtern: 0-24",
-        "acquisition-frequency": "abhängig, muss mit GDA besprochen werden",
-        "recommended-monitoring-frequency": "abhängig, muss mit GDA besprochen werden",
+        "acquisition-frequency": "depends, to be discussed with the health service provider",
+        "recommended-monitoring-frequency": "depends, to be discussed with the health service provider",
         "norms": [],
         "sources": [
           {
@@ -234,8 +234,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "0-1000",
-        "acquisition-frequency": "individuell mit GDA abstimmen",
-        "recommended-monitoring-frequency": "individuell mit GDA abstimmen",
+        "acquisition-frequency": "to be agreed individually with the health service provider",
+        "recommended-monitoring-frequency": "to be agreed individually with the health service provider",
         "norms": [],
         "sources": [
           {

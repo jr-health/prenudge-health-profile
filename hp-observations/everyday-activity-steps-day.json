@@ -159,8 +159,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "Q2:\nmin: 0\nmax: 7",
-        "acquisition-frequency": "2x pro Jahr",
-        "recommended-monitoring-frequency": "Optimum: täglich",
+        "acquisition-frequency": "2x per year",
+        "recommended-monitoring-frequency": "Optimum: daily",
         "norms": [],
         "sources": [
           {
@@ -193,8 +193,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 0 Schritte/Tag\nmax: n.a.",
-        "acquisition-frequency": "2x Jahr\n7 Tage Tragedauer\nMindestens 4 valide Tage\nEin valider Tag mindestens 8 Stunden Tragezeit pro Tag",
-        "recommended-monitoring-frequency": "Täglich",
+        "acquisition-frequency": "2x per year\n7 days of wear time\nAt least 4 valid days\nA valid day requires at least 8 hours of wear time per day",
+        "recommended-monitoring-frequency": "Daily",
         "norms": [],
         "sources": [],
         "terminology-codes": [

@@ -76,8 +76,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 0\nmax: 120",
-        "acquisition-frequency": "einmalig",
-        "recommended-monitoring-frequency": "einmalig",
+        "acquisition-frequency": "once",
+        "recommended-monitoring-frequency": "once",
         "norms": [],
         "sources": [
           {

@@ -126,8 +126,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": ">=0",
-        "acquisition-frequency": "Die Messung sollte von mindestens 4 von 7 aufeinanderfolgenden Tagen vorhanden sein, damit man gute Aussagen treffen kann.",
-        "recommended-monitoring-frequency": "2x/Jahr",
+        "acquisition-frequency": "Measurements should be available for at least 4 out of 7 consecutive days in order to draw good conclusions.",
+        "recommended-monitoring-frequency": "2x/year",
         "norms": [],
         "sources": [],
         "terminology-codes": [
@@ -152,7 +152,7 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": ">?0",
-        "acquisition-frequency": "2x/Jahr",
+        "acquisition-frequency": "2x/year",
         "recommended-monitoring-frequency": "",
         "norms": [],
         "sources": [

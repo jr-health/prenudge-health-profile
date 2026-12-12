@@ -167,8 +167,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "nicht zutreffend",
-        "acquisition-frequency": "2x pro Jahr",
-        "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+        "acquisition-frequency": "2x per year",
+        "recommended-monitoring-frequency": "Optimum: every 3 months",
         "norms": [],
         "sources": [
           {
@@ -206,8 +206,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 0\nmax: 7",
-        "acquisition-frequency": "2x Jahr\n7 Tage Tragedauer\nMindestens 4 valide Tage",
-        "recommended-monitoring-frequency": "Wöchentlich",
+        "acquisition-frequency": "2x per year\n7 days of wear time\nAt least 4 valid days",
+        "recommended-monitoring-frequency": "Weekly",
         "norms": [],
         "sources": [],
         "terminology-codes": [

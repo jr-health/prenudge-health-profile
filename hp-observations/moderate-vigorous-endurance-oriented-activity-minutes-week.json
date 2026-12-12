@@ -216,8 +216,8 @@
         "data-format": "",
         "data-type": "integer",
         "range-of-vales": "min: 0min/Woche\nmax: 15.120 min/Woche",
-        "acquisition-frequency": "2x Jahr\n7 Tage Tragedauer\nMindestens 4 valide Tage\nEin valider Tag mindestens 8 Stunden Tragezeit pro Tag",
-        "recommended-monitoring-frequency": "wöchentlich",
+        "acquisition-frequency": "2x per year\n7 days of wear time\nAt least 4 valid days\nA valid day requires at least 8 hours of wear time per day",
+        "recommended-monitoring-frequency": "weekly",
         "norms": [],
         "sources": [
           {
@@ -265,8 +265,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "für Q7:\nmin: in Minuten 0\nmax: in Minuten: 15.120/Woche",
-        "acquisition-frequency": "alle 6 Monate",
-        "recommended-monitoring-frequency": "alle 3 Monate",
+        "acquisition-frequency": "every 6 months",
+        "recommended-monitoring-frequency": "every 3 months",
         "norms": [],
         "sources": [
           {

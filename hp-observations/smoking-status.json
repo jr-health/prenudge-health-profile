@@ -243,8 +243,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "F1, F2, F3, F6, F7, F8: nicht zutreffend\nF4:\nmin: 1\nmax: 140\nF5:\nmin: 1\nmax: kann nicht höher als das Alter sein",
-        "acquisition-frequency": "1x pro Jahr",
-        "recommended-monitoring-frequency": "Rohdatenerhebung 2x pro Jahr (kategorische Variablen): Nichtraucher:in, Ex-Raucher:in, Raucher:in\nIn der Folge nur Veränderungen abfragen\nWenn Raucher:in/Ex-Raucher:in zusätzliche Erhebung von Raucherjahren und Anzahl der Zigaretten pro Tag (pack years) (numerische/metrische Variable)",
+        "acquisition-frequency": "1x per year",
+        "recommended-monitoring-frequency": "Raw data collection 2x per year (categorical variables): non-smoker, ex-smoker, smoker\nThereafter only ask about changes\nIf smoker/ex-smoker, additionally collect years of smoking and number of cigarettes per day (pack years) (numeric/metric variable)",
         "norms": [],
         "sources": [
           {

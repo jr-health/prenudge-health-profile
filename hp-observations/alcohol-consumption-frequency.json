@@ -359,8 +359,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "nicht zutreffend",
-        "acquisition-frequency": "alle 6 Monate",
-        "recommended-monitoring-frequency": "2x pro Jahr (kategorisch), in der Folge nur Veränderungen abfragen\nOptional: täglich/wöchentlich (numerische/metrische Variable)",
+        "acquisition-frequency": "every 6 months",
+        "recommended-monitoring-frequency": "2x per year (categorical), thereafter only ask about changes\nOptional: daily/weekly (numeric/metric variable)",
         "norms": [],
         "sources": [
           {

@@ -455,13 +455,13 @@ collections:
             name: acquisition-frequency
             required: false
             widget: text
-            i18n: duplicate
+            i18n: translate
             hint: "Minimum observation frequency required for qualification and meaningful data interpretation."
           - label: "Recommended monitoring frequency (MED)"
             name: recommended-monitoring-frequency
             required: false
             widget: text
-            i18n: duplicate
+            i18n: translate
             hint: "Recommended optimal measurement frequency based on clinical or research guidance to support better data interpretation."
           - label: "Recommendations (MED)"
             name: norms

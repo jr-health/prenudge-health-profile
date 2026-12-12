@@ -93,8 +93,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "nicht zutreffend",
-        "acquisition-frequency": "einmalig",
-        "recommended-monitoring-frequency": "einmalig (oder 1x im Jahr; falls sich noch was ändert)",
+        "acquisition-frequency": "once",
+        "recommended-monitoring-frequency": "once (or 1x per year, in case anything changes)",
         "norms": [],
         "sources": [
           {

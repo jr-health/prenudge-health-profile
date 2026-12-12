@@ -113,8 +113,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "DH1: kategoriell (5 Auswahlmöglichkeiten)\nDH2: 1-99 (bei halben Portionen aufrunden)",
-        "acquisition-frequency": "1x pro Jahr",
-        "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+        "acquisition-frequency": "1x per year",
+        "recommended-monitoring-frequency": "Optimum: every 3 months",
         "norms": [],
         "sources": [
           {

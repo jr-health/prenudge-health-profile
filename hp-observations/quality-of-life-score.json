@@ -135,8 +135,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 4 (Transformiert 0)\nmax: 20 (Transformiert 100)",
-        "acquisition-frequency": "alle 6 Monate",
-        "recommended-monitoring-frequency": "2x pro Jahr",
+        "acquisition-frequency": "every 6 months",
+        "recommended-monitoring-frequency": "2x per year",
         "norms": [],
         "sources": [
           {

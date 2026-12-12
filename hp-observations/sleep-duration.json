@@ -134,8 +134,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 0\nmax: 24",
-        "acquisition-frequency": "1x pro Jahr",
-        "recommended-monitoring-frequency": "Fragebogen: alle 6 Monate",
+        "acquisition-frequency": "1x per year",
+        "recommended-monitoring-frequency": "Questionnaire: every 6 months",
         "norms": [],
         "sources": [
           {
@@ -174,8 +174,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 0\nmax: 24",
-        "acquisition-frequency": "1x pro Jahr",
-        "recommended-monitoring-frequency": "Wöchentlich",
+        "acquisition-frequency": "1x per year",
+        "recommended-monitoring-frequency": "Weekly",
         "norms": [],
         "sources": [],
         "terminology-codes": [

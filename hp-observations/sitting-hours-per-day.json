@@ -170,8 +170,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 0 Stunden\nmax: 24 Stunden",
-        "acquisition-frequency": "alle 6 Monate",
-        "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+        "acquisition-frequency": "every 6 months",
+        "recommended-monitoring-frequency": "Optimum: every 3 months",
         "norms": [],
         "sources": [
           {
@@ -204,8 +204,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "min: 0 Stunden\nmax: 24 Stunden",
-        "acquisition-frequency": "2x/Jahr",
-        "recommended-monitoring-frequency": "Täglich",
+        "acquisition-frequency": "2x/year",
+        "recommended-monitoring-frequency": "Daily",
         "norms": [],
         "sources": [],
         "terminology-codes": [

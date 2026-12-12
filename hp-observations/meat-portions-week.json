@@ -112,8 +112,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "1-99",
-        "acquisition-frequency": "1x pro Jahr",
-        "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
+        "acquisition-frequency": "1x per year",
+        "recommended-monitoring-frequency": "Optimum: every 3 months",
         "norms": [],
         "sources": [
           {

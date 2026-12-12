@@ -110,8 +110,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "3-15",
-        "acquisition-frequency": "jährlich",
-        "recommended-monitoring-frequency": "alle 6 Monate",
+        "acquisition-frequency": "yearly",
+        "recommended-monitoring-frequency": "every 6 months",
         "norms": [],
         "sources": [
           {

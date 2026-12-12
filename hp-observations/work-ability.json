@@ -89,8 +89,8 @@
         "data-format": "",
         "data-type": "",
         "range-of-vales": "WAI:\nmin: 7\nmax: 49",
-        "acquisition-frequency": "alle 6 Monate",
-        "recommended-monitoring-frequency": "2x pro Jahr",
+        "acquisition-frequency": "every 6 months",
+        "recommended-monitoring-frequency": "2x per year",
         "norms": [],
         "sources": [
           {
