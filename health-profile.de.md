@@ -120,10 +120,10 @@ Dieser Gesundheitsindikator zeigt auf, wie häufig die Personen in den vergangen
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
 - **Einheit:** Häufigkeit des Alkoholkonsums (in den letzten 12 Monaten) Konsummenge (pro Tag und/oder Woche)
-- **Datenformat:** Kategoriell (9 Antwortmöglichkeiten)
+- **Datenformat:** AL1: Kategoriell (9 Antwortmöglichkeiten) X: Kategoriell (9 Antwortmöglichkeiten)
 - **Wertebereich:** nicht zutreffend
 - **Erfassungsfrequenz:** alle 6 Monate
-- **Empfohlene Monitoringfrequenz:** 2x pro Jahr (kategorisch), in der Folge nur Veränderungen abfragen
+- **Empfohlene Monitoringfrequenz:** 2x pro Jahr (kategorisch)
 Optional: täglich/wöchentlich (numerische/metrische Variable)
 - **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html
 - **FHIR IG Status:** draft
