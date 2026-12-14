@@ -58,7 +58,7 @@ disagree with the correspondingly scoped `.docx` export.
 |------|----------|
 | `admin/config.yml` | Central CMS schema — collections, fields, relations, i18n |
 | `admin/index.html` | Loads Sveltia CMS + custom widget |
-| `admin/widgets/` | Custom `id_tech_auto` widget (registered but not currently used — see note) |
+| `admin/widgets/` | Custom `id_tech_auto` widget for the `key` fields (see note) |
 | `hp-categories/`, `hp-dimensions/`, `hp-observations/` | Source content (one JSON per entry) |
 | `data-provider/` | Data / app providers in the PreNUDGE ecosystem |
 | `media/` | Images (logos, icons) referenced by content and the CMS media library |
@@ -72,9 +72,10 @@ disagree with the correspondingly scoped `.docx` export.
 
 > **Note on the custom widget:** `admin/widgets/slug-from-title.js` registers an
 > `id_tech_auto` widget (auto-generates a kebab-case ID from the English title). It is loaded
-> by `admin/index.html` but is **not referenced by any active collection** — the current
-> collections use plain `key` string fields. It only applies to the commented-out
-> `subject-areas` / `observation-sources` collections in `config.yml`.
+> by `admin/index.html` and used for the `key` field of categories, dimensions and observations.
+> Despite its name it fills `key`; there is no `id_tech` field any more (HP #26). The file name
+> is set from `key` only when an entry is created, so do not change a `key` afterwards without
+> renaming the file (`validate.py` warns).
 
 ## Editing Content
 

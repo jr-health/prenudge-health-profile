@@ -42,15 +42,14 @@ Three GitHub Actions workflows drive the generated artifacts; see `doc/release.m
 ### Data Model Hierarchy
 
 ```
-Subject Areas (hp-subject-areas/ — currently commented out in config)
-  └── Categories (hp-categories/)
-        └── Indicator Dimensions (hp-dimensions/)
-              └── Observations (hp-observations/)
-                    └── Measurement Instruments (embedded list in observation JSON)
+Categories (hp-categories/)
+  └── Indicator Dimensions (hp-dimensions/)
+        └── Observations (hp-observations/)
+              └── Measurement Instruments (embedded list in observation JSON)
 Data/App Providers (data-provider/)
 ```
 
-All entities are stored as individual JSON files. The filename is derived from the `key` or `id_tech` field of each entry.
+All entities are stored as individual JSON files. The filename is the `key` of each entry (`slug: "{{key}}"`). Sveltia sets it only when an entry is created and does not rename the file when `key` changes later; `validate.py` warns about such mismatches.
 
 Note: the `dimension` field on observations is now optional (`required: false` in `admin/config.yml`) and dimensions are no longer surfaced on the website, in reports, or in the sunburst chart — the hierarchy above still reflects the data model, but dimensions are being phased out as a *display* layer.
 
@@ -71,7 +70,7 @@ Fields marked `i18n: duplicate` share the same value across locales (e.g., `key`
 
 `admin/config.yml` is the central schema file. It defines:
 - **Active collections**: `categories`, `dimensions`, `observations`, `data-provider`
-- **Commented-out collections**: `subject-areas`, `observation-sources` (kept for reference)
+- **No commented-out collections**: `subject-areas` and `observation-sources` were removed (HP #26)
 - Slug patterns, field definitions, relation widgets, and i18n settings
 
 To change what fields appear in the CMS editor or how data is structured, edit `admin/config.yml`.
@@ -134,7 +133,7 @@ leave CDN tags (d3) alone, they are already version-pinned in the URL.
 
 - **Technical IDs / keys**: kebab-case (e.g., `physical-activity`, `body-weight`)
 - **Slug source**: categories, dimensions, and observations all use `{{key}}`
-- **Relations**: `dimension` references `category` via `key`; `observation` references `dimension` and `category` via `key`/`id_tech`
+- **Relations**: `dimension` references `category` via `key`; `observation` references `dimension` and `category` via `key` (the legacy field `id_tech` was removed, HP #26)
 - **Measurement instruments**: embedded as a list within each observation (not a separate collection)
 - **FHIR codes**: stored in `terminology-codes` list with `system`, `code`, and `display` fields
 - **Status fields**: `pn-fhir-ig-status` and `vis-status` use `["published", "planned", "open", "amendment needed"]`

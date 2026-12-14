@@ -25,42 +25,6 @@ i18n:
 
 collections:
 
-#  - name: subject-areas
-#    label: Subject Areas
-#    label_singular: "Subject Area"
-#    folder: hp-subject-areas
-#    create: true                    # Damit der 'Erstellen Button' angezeigt wird.
-#    i18n: true                      # Aktiviert i18n für diese gesamte Collection
-#    extension: json                 # Erzwingt die Endung .json statt .md
-#    format: json                    # Sagt dem CMS, dass es JSON-Daten schreiben soll
-#    slug: "{{id_tech}}"             # Dateiname wird die technische ID
-#
-#    fields:
-#      - label: Template             # Damit in jedem JSON File erkennbar ist, von welchem Typ/Template es ist.
-#        name: template
-#        widget: hidden
-#        default: subject-area
-#        i18n: duplicate             # 'duplicate' kopiert den Wert von 'de' nach 'en',
-#
-#      - label: "Technische ID"
-#        name: id_tech
-#        widget: string
-#        i18n: duplicate
-#        pattern: ['^[a-z0-9\-]+$', "Nur Kleinbuchstaben, Zahlen und Bindestriche erlaubt"]
-#
-#      - label: Title
-#        name: title
-#        widget: string
-#        i18n: translate # falls 'en' noch leer ist (gut für technische Werte).
-#        required: true
-#
-#      - label: Description
-#        name: description
-#        required: false
-#        widget: markdown
-#        i18n: translate # 'translate' Feld muss ueberesetzt werden
-
-
   - name: categories
     label: "Categories"
     label_singular: "Category"
@@ -70,7 +34,6 @@ collections:
     extension: json
     format: json
     slug: "{{key}}"
-    # summary: "{{title}} [{{subject-area}}]"
     summary: "{{title}}"
 
     fields:
@@ -94,26 +57,11 @@ collections:
         i18n: duplicate
         hint: "Whether this category belongs to the PreNUDGE minimal data set or a later extension"
 
-      #      - label: Subject Area
-#        name: subject-area
-#        widget: relation
-#        collection: subject-areas
-#        search_fields: [id_tech, title, description]
-#        value_field: id_tech
-#        display_fields: ["{{title}} - {{key}}"]
-#        i18n: duplicate
-
       - label: "Category Title (MED)"
         name: title
         widget: string
         i18n: translate
         hint: 'Human-readable title of “PreNUDGE category”'
-
-#      - label: "Lucide Icon Name"
-#        name: "icon_lucide"
-#        required: false
-#        widget: "string"
-#        i18n: duplicate
 
       - label: "Icon Upload (TECH)"
         name: "icon_upload"
@@ -575,66 +523,6 @@ collections:
         required: false
         widget: richtext
         i18n: duplicate
-#  - name: observation-sources
-#    label: "Observation Sources"
-#    label_singular: "Observation Source"
-#    folder: hp-observation-sources
-#    create: true
-#    i18n: true
-#    extension: json
-#    format: json
-#    slug: "{{id_tech}}"
-#    summary: "{{title}} [{{observation}}]"
-#    fields:
-#      - label: Template
-#        name: template
-#        widget: hidden
-#        default: observation-source
-#        i18n: duplicate
-#      - label: "Technische ID"
-#        name: id_tech
-#        widget: string
-#        i18n: duplicate
-#      - label: Observation
-#        name: observation
-#        widget: relation
-#        collection: observations
-#        search_fields: [id_tech, title, description]
-#        value_field: id_tech
-#        display_fields: ["{{title}} - {{id_tech}}"]
-#        i18n: duplicate
-#      - label: Title
-#        name: title
-#        widget: string
-#        i18n: translate
-#      - label: Description
-#        name: description
-#        required: false
-#        widget: richtext
-#        i18n: translate
-#      - label: Source Type
-#        name: source-type
-#        widget: select
-#        options: ["device", "questionnaire"]
-#        i18n: duplicate
-#      - label: Frequency
-#        name: frequency
-#        widget: text
-#        i18n: translate
-#      - label: FHIR-IG
-#        name: fhir-ig
-#        required: false
-#        widget: object
-#        i18n: true
-#        fields:
-#          - label: "Display"
-#            name: display
-#            widget: text
-#            i18n: translate
-#          - label: "URL"
-#            name: url
-#            widget: string
-#            i18n: duplicate
 
   - name: data-provider
     label: "Data/App Provider"
