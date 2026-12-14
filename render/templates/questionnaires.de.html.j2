@@ -1,3 +1,4 @@
+{% from "_fhir_links.html.j2" import fhir_links %}
 {% extends "_base.de.html.j2" %}
 {% set name = 'Fragebögen' %}
 {% set profile_name = 'PräNUDGE Gesundheitsprofil' %}
@@ -46,11 +47,7 @@
           <div>{{ description }}</div>
 {% endif %}
 {% endfor %}
-{% for url in questionnaire.fhir_links | sort %}
-{% set resource_name = url.split('/')[-1] | replace('.html', '') %}
-{% if resource_name.startswith('Questionnaire-') %}{% set resource_name = resource_name[14:] %}{% endif %}
-          <div><a href="{{ url }}" target="_blank" rel="noopener">{{ resource_name }}</a></div>
-{% endfor %}
+          {{ fhir_links(questionnaire.fhir_links) }}
 {% if not questionnaire.sources and not questionnaire.fhir_links %}
           {{ unspecified }}
 {% endif %}

@@ -64,10 +64,13 @@ def questionnaire_rows(profile, locale):
 
 
 def add_instrument(rows, name, key_name, instrument, fallback, indicator):
-    fhir_links = set()
+    fhir_links = set()  # questionnaire links: decide whether and how the row is listed
+    all_links = {}      # every IG link (questionnaire, maps, profiles) in metadata order
     for entry in (instrument, fallback):
         for raw in entry.get("pn-fhir-ig-links") or []:
             link = web_url(raw)
+            if link:
+                all_links[link] = None
             if re.search(r"/Questionnaire-[^/]+\.html$", urlsplit(link).path):
                 fhir_links.add(link)
     if not fhir_links and (not name or GENERIC_INSTRUMENT.fullmatch(name)):
@@ -84,7 +87,7 @@ def add_instrument(rows, name, key_name, instrument, fallback, indicator):
         "name": name,
         "indicators": {},
         "sources": {},
-        "fhir_links": set(),
+        "fhir_links": {},
         "licence_statuses": set(),
         "licence_links": set(),
     })
@@ -92,7 +95,7 @@ def add_instrument(rows, name, key_name, instrument, fallback, indicator):
         row["name"] = name
     if any(indicator):
         row["indicators"][indicator] = None
-    row["fhir_links"].update(fhir_links)
+    row["fhir_links"].update(all_links)
     for entry in (instrument, fallback):
         licence = entry.get("licence-required")
         if isinstance(licence, bool):

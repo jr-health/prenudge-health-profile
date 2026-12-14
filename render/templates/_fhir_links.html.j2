@@ -1,0 +1,6 @@
+{# Links to the PreNUDGE FHIR IG, shared by the browse table and the questionnaire table.
+   Shows the resource id without its type prefix; the type (Questionnaire, StructureMap,
+   StructureDefinition) is in the tooltip. Order as in the metadata. #}
+{% macro fhir_links(links) -%}
+{% for url in links %}{% set file = url.split('/')[-1] | replace('.html', '') %}{% set kind = file.split('-')[0] %}<div><a href="{{ url }}" target="_blank" rel="noopener" title="{{ kind }}">{{ file[kind | length + 1:] if kind in ['Questionnaire', 'StructureMap', 'StructureDefinition'] else file }}</a></div>{% endfor %}
+{%- endmacro %}

@@ -1,3 +1,4 @@
+{% from "_fhir_links.html.j2" import fhir_links %}
 {%- macro type_label(st) -%}
 {%- if st.startswith('Questionnaire') -%}Questionnaire{%- elif st.startswith('Wearable') -%}Wearable{%- else -%}{{ st }}{%- endif -%}
 {%- endmacro -%}
@@ -49,7 +50,7 @@
 <div>{% if instr.get('acquisition-frequency') or instr.get('recommended-monitoring-frequency') %}
 {% if instr.get('acquisition-frequency') %}<span class="freq-key">minimum</span>{{ instr['acquisition-frequency'] | e | replace('\n', '<br>') | safe }}{% endif %}
 {% if instr.get('recommended-monitoring-frequency') %}<span class="freq-key">optional</span>{{ instr['recommended-monitoring-frequency'] | e | replace('\n', '<br>') | safe }}{% endif %}{% endif %}</div>
-<div>{% for link in links %}{% set name = link.split('/')[-1] | replace('.html', '') | replace('StructureDefinition-', '') | replace('Questionnaire-', '') | replace('StructureMap-', '') %}{% if not loop.first %}<br>{% endif %}<a href="{{ link }}" target="_blank" rel="noopener">{{ name }}</a>{% endfor %}</div>
+<div>{{ fhir_links(links) }}</div>
 </div>
 {% endif %}{% endfor %}</td>
       <td class="discussion">{{ (o.get('discussion') or obs.de.get('discussion')) | md_html }}</td>
