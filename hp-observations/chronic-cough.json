@@ -4,8 +4,8 @@
     "key": "chronic-cough",
     "dataset-scope": "Minimalset",
     "title": "Husten",
-    "category": "self-management",
-    "dimension": "chronic-cough",
+    "category": "chronic-cough",
+    "dimension": "",
     "description": "",
     "citizen-info": "",
     "verified-health-links": [
@@ -52,8 +52,8 @@
     "key": "chronic-cough",
     "dataset-scope": "Minimalset",
     "title": "Chronic Cough",
-    "category": "self-management",
-    "dimension": "chronic-cough",
+    "category": "chronic-cough",
+    "dimension": "",
     "description": "",
     "citizen-info": "",
     "verified-health-links": [
