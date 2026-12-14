@@ -9,6 +9,7 @@ Checks:
   - de.key == en.key for every entry (i18n:duplicate consistency)
   - file name == key (Sveltia does not rename a file when its key changes)
   - observation.category == category of its dimension (both are set in the editor)
+  - no legacy instrument fields (pn-fhir-ig-link -> pn-fhir-ig-links)
   - Literaturverzeichnis lines (`reference` field): informational notes only, never
     counted as warnings, so a typo there cannot block a release (--strict)
 
@@ -93,6 +94,21 @@ def check_file_name_matches_key(name: str, entries: list[dict]):
         k = key_of(e)
         if k and e["_file"] != f"{k}.json":
             _warn(f"[{name}] {e['_file']}: file name differs from key '{k}' (rename to {k}.json)")
+
+
+# Fields replaced in the schema; an editor session started before the change
+# still writes them (and drops the new field). Old name -> new name.
+LEGACY_INSTRUMENT_FIELDS = {"pn-fhir-ig-link": "pn-fhir-ig-links"}
+
+
+def check_legacy_instrument_fields(observations: list[dict]):
+    for o in observations:
+        for loc in ("de", "en"):
+            for mi in o.get(loc, {}).get("measurement-instrument") or []:
+                for old, new in LEGACY_INSTRUMENT_FIELDS.items():
+                    if old in mi:
+                        _warn(f"[observations] {o['_file']} ({loc}): legacy field '{old}' - use '{new}' "
+                              f"(editor opened before the schema change? reload it)")
 
 
 def check_dimension_category(observations: list[dict], dimensions: list[dict]):
@@ -196,6 +212,7 @@ def main():
     check_references("observations", observations, "dimension", "dimensions",  dim_keys, required=False)  # optional, being phased out
     check_references("observations", observations, "category",  "categories",  cat_keys)
     check_dimension_category(observations, dimensions)
+    check_legacy_instrument_fields(observations)
 
     print("Checking Literaturverzeichnis references (notes only)...")
     check_reference_lines(observations)
