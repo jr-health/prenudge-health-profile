@@ -2,24 +2,16 @@
   "de": {
     "color": "#00a256",
     "icon_upload": "/media/wine_white.png",
-    "subject-area": "risk-and-protective-factors",
-    "icon_lucide": "wine",
     "title": "Alkohol",
-    "icon": "/media/heart-plus.png",
     "template": "category",
-    "id_tech": "alcohol",
     "key": "alcohol",
     "dataset-scope": "Minimalset"
   },
   "en": {
     "color": "#00a256",
     "icon_upload": "/media/wine_white.png",
-    "subject-area": "risk-and-protective-factors",
-    "icon_lucide": "wine",
     "title": "Alcohol",
     "template": "category",
-    "id_tech": "alcohol",
-    "description": "",
     "key": "alcohol",
     "dataset-scope": "Minimalset"
   }

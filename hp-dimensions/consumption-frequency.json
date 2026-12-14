@@ -69,9 +69,7 @@
         "note": ""
       }
     ],
-    "discussion": "",
-    "description": "``",
-    "id_tech": "consumption-frequency"
+    "discussion": ""
   },
   "en": {
     "template": "dimension",
@@ -143,7 +141,6 @@
         "note": ""
       }
     ],
-    "discussion": "",
-    "id_tech": "consumption-frequency"
+    "discussion": ""
   }
 }

@@ -8,10 +8,7 @@
     "color": "#e0d3de",
     "description-professional": "",
     "description-laymen": "",
-    "discussion": "",
-    "icon_lucide": "ruler-dimension-line",
-    "id_tech": "anthropometry",
-    "subject-area": "self-management"
+    "discussion": ""
   },
   "en": {
     "template": "category",
@@ -22,9 +19,6 @@
     "color": "#e0d3de",
     "description-professional": "",
     "description-laymen": "",
-    "discussion": "",
-    "icon_lucide": "ruler-dimension-line",
-    "id_tech": "anthropometry",
-    "subject-area": "self-management"
+    "discussion": ""
   }
 }

@@ -1,0 +1,18 @@
+{
+  "de": {
+    "template": "category",
+    "title": "Soziodemografische Daten",
+    "key": "sociodemographic-data",
+    "dataset-scope": "Minimalset",
+    "color": "#e28913",
+    "icon_upload": "/media/person-standing-white.png"
+  },
+  "en": {
+    "template": "category",
+    "title": "Sociodemographic Data",
+    "key": "sociodemographic-data",
+    "dataset-scope": "Minimalset",
+    "color": "#e28913",
+    "icon_upload": "/media/person-standing-white.png"
+  }
+}

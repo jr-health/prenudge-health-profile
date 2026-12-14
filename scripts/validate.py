@@ -7,6 +7,8 @@ Checks:
   - observation.dimension -> valid dimension key
   - observation.category  -> valid category key
   - de.key == en.key for every entry (i18n:duplicate consistency)
+  - file name == key (Sveltia does not rename a file when its key changes)
+  - observation.category == category of its dimension (both are set in the editor)
   - Literaturverzeichnis lines (`reference` field): informational notes only, never
     counted as warnings, so a typo there cannot block a release (--strict)
 
@@ -82,6 +84,27 @@ def check_locale_key_mismatch(name: str, entries: list[dict]):
         en_key = e.get("en", {}).get("key")
         if de_key and en_key and de_key != en_key:
             _error(f"[{name}] {e['_file']}: de.key '{de_key}' != en.key '{en_key}'")
+
+
+def check_file_name_matches_key(name: str, entries: list[dict]):
+    """Sveltia sets the file name from `key` only when an entry is created; a later key
+    change leaves the old file name behind. Keys are referenced by the FHIR IG and apps."""
+    for e in entries:
+        k = key_of(e)
+        if k and e["_file"] != f"{k}.json":
+            _warn(f"[{name}] {e['_file']}: file name differs from key '{k}' (rename to {k}.json)")
+
+
+def check_dimension_category(observations: list[dict], dimensions: list[dict]):
+    dim_category = {key_of(d): (d.get("de", {}).get("category") or d.get("en", {}).get("category"))
+                    for d in dimensions}
+    for o in observations:
+        for loc in ("de", "en"):
+            dim = o.get(loc, {}).get("dimension")
+            cat = o.get(loc, {}).get("category")
+            if dim in dim_category and cat and dim_category[dim] != cat:
+                _warn(f"[observations] {o['_file']} ({loc}): category '{cat}' differs from "
+                      f"category '{dim_category[dim]}' of its dimension '{dim}'")
 
 
 def check_references(
@@ -162,10 +185,17 @@ def main():
     check_locale_key_mismatch("observations",  observations)
     check_locale_key_mismatch("data_providers", providers)
 
+    print("Checking file name == key...")
+    check_file_name_matches_key("categories",    categories)
+    check_file_name_matches_key("dimensions",    dimensions)
+    check_file_name_matches_key("observations",  observations)
+    check_file_name_matches_key("data_providers", providers)
+
     print("Checking references...")
     check_references("dimensions",   dimensions,   "category",  "categories",  cat_keys)
     check_references("observations", observations, "dimension", "dimensions",  dim_keys, required=False)  # optional, being phased out
     check_references("observations", observations, "category",  "categories",  cat_keys)
+    check_dimension_category(observations, dimensions)
 
     print("Checking Literaturverzeichnis references (notes only)...")
     check_reference_lines(observations)

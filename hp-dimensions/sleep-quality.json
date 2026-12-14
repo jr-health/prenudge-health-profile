@@ -33,8 +33,7 @@
         "note": ""
       }
     ],
-    "discussion": "Schlafqualität wird per Fragebogen (WHOQOL-BREF Q16) erfasst. Gerätespezifische Schlafqualitätsscores werden nicht aufgenommen, da die Ergebnisse zwischen Geräten nicht vergleichbar sind.",
-    "id_tech": "sleep-quality"
+    "discussion": "Schlafqualität wird per Fragebogen (WHOQOL-BREF Q16) erfasst. Gerätespezifische Schlafqualitätsscores werden nicht aufgenommen, da die Ergebnisse zwischen Geräten nicht vergleichbar sind."
   },
   "en": {
     "template": "dimension",
@@ -94,7 +93,6 @@
         "note": ""
       }
     ],
-    "discussion": "Sleep quality is assessed by questionnaire (WHOQOL-BREF Q16). Device-specific sleep quality scores are excluded because results are not comparable across devices.",
-    "id_tech": "sleep-quality"
+    "discussion": "Sleep quality is assessed by questionnaire (WHOQOL-BREF Q16). Device-specific sleep quality scores are excluded because results are not comparable across devices."
   }
 }

@@ -8,10 +8,7 @@
     "color": "#9bc6a0",
     "description-professional": "Dieser Abschnitt behandelt die Kategorie der körperlichen Aktivität.",
     "description-laymen": "Dieser Abschnitt behandelt die Kategorie der körperlichen Aktivität.",
-    "discussion": "",
-    "subject-area": "risk-and-protective-factors",
-    "id_tech": "physical-activity",
-    "icon_lucide": "dumbbell"
+    "discussion": ""
   },
   "en": {
     "template": "category",
@@ -20,9 +17,6 @@
     "title": "Physical Activity",
     "icon_upload": "/media/dumbbell.png",
     "color": "#9bc6a0",
-    "discussion": "",
-    "subject-area": "risk-and-protective-factors",
-    "id_tech": "physical-activity",
-    "icon_lucide": "dumbbell"
+    "discussion": ""
   }
 }

@@ -8,10 +8,7 @@
     "color": "#C5DDC8",
     "description-professional": "",
     "description-laymen": "",
-    "discussion": "",
-    "subject-area": "outcomes",
-    "id_tech": "work",
-    "icon_lucide": "briefcase-business"
+    "discussion": ""
   },
   "en": {
     "template": "category",
@@ -22,9 +19,6 @@
     "color": "#C5DDC8",
     "description-professional": "",
     "description-laymen": "",
-    "discussion": "",
-    "subject-area": "outcomes",
-    "id_tech": "work",
-    "icon_lucide": "briefcase-business"
+    "discussion": ""
   }
 }

@@ -15,8 +15,7 @@
         "note": ""
       }
     ],
-    "discussion": "",
-    "id_tech": "sleep-duration"
+    "discussion": ""
   },
   "en": {
     "template": "dimension",
@@ -31,7 +30,6 @@
         "url": "https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html"
       }
     ],
-    "discussion": "",
-    "id_tech": "sleep-duration"
+    "discussion": ""
   }
 }

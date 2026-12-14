@@ -51,8 +51,7 @@
         "note": ""
       }
     ],
-    "discussion": "",
-    "id_tech": "smoking-status"
+    "discussion": ""
   },
   "en": {
     "template": "dimension",
@@ -106,7 +105,6 @@
         "note": ""
       }
     ],
-    "discussion": "",
-    "id_tech": "smoking-status"
+    "discussion": ""
   }
 }

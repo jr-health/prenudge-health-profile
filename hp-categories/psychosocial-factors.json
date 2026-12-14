@@ -1,0 +1,18 @@
+{
+  "de": {
+    "template": "category",
+    "title": "Psychosoziale Faktoren",
+    "key": "psychosocial-factors",
+    "dataset-scope": "Minimalset",
+    "color": "#6e4e69",
+    "icon_upload": "/media/brain-circuit-white.png"
+  },
+  "en": {
+    "template": "category",
+    "title": "Psychosocial Factors",
+    "key": "psychosocial-factors",
+    "dataset-scope": "Minimalset",
+    "color": "#6e4e69",
+    "icon_upload": "/media/brain-circuit-white.png"
+  }
+}

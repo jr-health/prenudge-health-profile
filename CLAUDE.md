@@ -20,7 +20,7 @@ The production CMS backend is GitHub: repo `jr-health/prenudge-health-profile`, 
 
 There is no `package.json`/`requirements.txt`/`Makefile` — Python dependencies are installed ad hoc (`pip install jinja2 python-docx`). Common scripts, run from the repo root:
 
-- `python scripts/validate.py --strict` — checks reference integrity (dangling `key`/`id_tech` relations, duplicate keys); run before consolidating
+- `python scripts/validate.py --strict` — checks reference integrity (dangling `key` relations, duplicate keys, file name = key, observation category = dimension category); run before consolidating
 - `python scripts/consolidate.py --version <ver> [--scope combined|minimalset|extended]` — merges all entity JSON into `health-profile.json`
 - `python scripts/render_doc.py --version <ver> --latest` — renders the Markdown reports (`health-profile.{de,en}.md`)
 - `python scripts/render_adoc.py --generated <date>` — renders the AsciiDoc reports (input to the Word export)
