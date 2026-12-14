@@ -1,8 +1,8 @@
 {
-  "version": "0.1.32-test",
-  "generated": "2026-12-14T21:25:09.143967+00:00",
+  "version": "0.1.33-test",
+  "generated": "2026-12-14T21:27:00.672950+00:00",
   "scope": "combined",
-  "commit": "a925d1475fb07fd7d665605235f25a2ec2766ff5",
+  "commit": "06ec4ee212b04726d40918bab6d6ef06795d47ee",
   "activity": {
     "since": "v0.1.32-test",
     "entries": [
