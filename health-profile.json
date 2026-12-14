@@ -1,8 +1,8 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-14T13:49:08.209229+00:00",
+  "generated": "2026-12-14T14:16:01.290549+00:00",
   "scope": "combined",
-  "commit": "069a12a5f1c58baeb775f6e2b53844fcb1eea0f4",
+  "commit": "f0a9abb256fde54a6ca473c06892ee026daebe9b",
   "activity": {
     "since": "v0.1.30-test",
     "entries": [
@@ -769,7 +769,9 @@
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
                     "device": "Selbstangaben",
-                    "specific-questions": "Frage (Selbstangaben)\n**Wie groß sind Sie in cm?** _(eine Kommastelle!)_\n**Welches Gewicht in kg haben Sie zurzeit?** _(eine Kommastelle!)_",
+                    "licence-required": false,
+                    "licence-link": "",
+                    "specific-questions": "Fragen (selbst-gemessene Werte)\n**Wie groß sind Sie in cm?** _(eine Kommastelle!)_\n**Welches Gewicht in kg haben Sie zurzeit?** _(eine Kommastelle!)_",
                     "unit": "Body-Mass-Index (kg/m²)",
                     "data-format": "BMI (ordinale Maßzahl)",
                     "data-type": "",
@@ -873,6 +875,8 @@
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "",
                     "unit": "",
                     "data-format": "",
