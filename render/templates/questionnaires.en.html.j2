@@ -47,7 +47,7 @@
           <div>{{ description }}</div>
 {% endif %}
 {% endfor %}
-          {{ fhir_links(questionnaire.fhir_links) }}
+          {{ fhir_links(questionnaire.fhir_links, 'en') }}
 {% if not questionnaire.sources and not questionnaire.fhir_links %}
           {{ unspecified }}
 {% endif %}

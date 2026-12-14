@@ -1,6 +1,14 @@
 {# Links to the PreNUDGE FHIR IG, shared by the browse table and the questionnaire table.
-   Shows the resource id without its type prefix; the type (Questionnaire, StructureMap,
-   StructureDefinition) is in the tooltip. Order as in the metadata. #}
-{% macro fhir_links(links) -%}
-{% for url in links %}{% set file = url.split('/')[-1] | replace('.html', '') %}{% set kind = file.split('-')[0] %}<div><a href="{{ url }}" target="_blank" rel="noopener" title="{{ kind }}">{{ file[kind | length + 1:] if kind in ['Questionnaire', 'StructureMap', 'StructureDefinition'] else file }}</a></div>{% endfor %}
+   Each link is labelled with its kind (questionnaire, map, mapped observation profile) and
+   shows the resource id without its type prefix. Order as in the metadata. #}
+{% set FHIR_KIND_LABELS = {
+  'de': {'Questionnaire': 'Fragebogen', 'StructureMap': 'Map', 'StructureDefinition': 'Profil'},
+  'en': {'Questionnaire': 'Questionnaire', 'StructureMap': 'Map', 'StructureDefinition': 'Profile'},
+} %}
+{% set FHIR_KIND_TITLES = {
+  'de': {'Questionnaire': 'Fragebogen (Questionnaire)', 'StructureMap': 'Map: wandelt die Antworten in Observations um (StructureMap)', 'StructureDefinition': 'Profil der gemappten Observation (StructureDefinition)'},
+  'en': {'Questionnaire': 'Questionnaire', 'StructureMap': 'Map: turns the answers into observations (StructureMap)', 'StructureDefinition': 'Profile of the mapped observation (StructureDefinition)'},
+} %}
+{% macro fhir_links(links, locale='de') -%}
+{% for url in links %}{% set file = url.split('/')[-1] | replace('.html', '') %}{% set kind = file.split('-')[0] %}{% set known = kind in FHIR_KIND_LABELS[locale] %}<div>{% if known %}<span title="{{ FHIR_KIND_TITLES[locale][kind] }}" style="display:inline-block;min-width:5.5em;font-size:0.8em;opacity:0.7">{{ FHIR_KIND_LABELS[locale][kind] }}</span> {% endif %}<a href="{{ url }}" target="_blank" rel="noopener">{{ file[kind | length + 1:] if known else file }}</a></div>{% endfor %}
 {%- endmacro %}
