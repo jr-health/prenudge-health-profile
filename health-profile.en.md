@@ -90,8 +90,8 @@ _Version: 0.1.30-test | Generated: 2026-12-14_
 **Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Verified Health Information:**
-- [https://alkoholleitlinie.de/](https://alkoholleitlinie.de/) _(Audience: Healthcare professionals)_
 - [https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf](https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf) _(Audience: Healthcare professionals)_
+- [https://alkoholleitlinie.de/](https://alkoholleitlinie.de/) _(Audience: Healthcare professionals)_
 - [https://www.dhs.de/](https://www.dhs.de/) _(Audience: Healthcare professionals)_
 - [https://www.dg-sucht.de/](https://www.dg-sucht.de/) _(Audience: Healthcare professionals)_
 - [Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)]() _(Audience: Laymen / citizens)_
@@ -101,6 +101,7 @@ _Version: 0.1.30-test | Generated: 2026-12-14_
 - [https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html](https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html) _(Audience: Laymen / citizens)_
 - [https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html](https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html) _(Audience: Laymen / citizens)_
 - [https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html](https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html) _(Audience: Laymen / citizens)_
+- [https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health) _(Audience: Healthcare professionals)_
 
 #### Measurement Instruments
 

@@ -100,13 +100,11 @@ Dieser Gesundheitsindikator zeigt auf, wie häufig die Personen in den vergangen
 
 **Information für Bevölkerung:**
 
-„Gesundheitliche Vorteile hat Alkohol nicht. Je mehr Alkohol man trinkt, desto schädlicher ist er“ (IQWiG, 2023a). 
-
-„Alkohol gelangt über die Blutbahn bis in die Organe und das Gewebe. Dort erhöht er das Risiko für verschiedene Erkrankungen. Dazu gehören unter anderem Krebserkrankungen, Herz-Kreislauf-Erkrankungen und Erkrankungen des Stoffwechsels und der Verdauung, wie zum Beispiel Gicht und Entzündungen der Magenschleimhaut, Bauchspeicheldrüse und Leber“ (IQWiG, 2023b).
+„Gesundheitliche Vorteile hat Alkohol nicht. Je mehr Alkohol man trinkt, desto schädlicher ist er“ (IQWiG, 2023a). „Alkohol gelangt über die Blutbahn bis in die Organe und das Gewebe. Dort erhöht er das Risiko für verschiedene Erkrankungen. Dazu gehören unter anderem Krebserkrankungen, Herz-Kreislauf-Erkrankungen und Erkrankungen des Stoffwechsels und der Verdauung, wie zum Beispiel Gicht und Entzündungen der Magenschleimhaut, Bauchspeicheldrüse und Leber“ (IQWiG, 2023b).
 
 **Verifizierte Gesundheitsinformation:**
-- [Alkoholleitlinie](https://alkoholleitlinie.de/) _(Zielgruppe: Healthcare professionals)_
 - [S3-Leitlinie alkoholbezogene Störungen](https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf) _(Zielgruppe: Healthcare professionals)_
+- [Alkoholleitlinie](https://alkoholleitlinie.de/) _(Zielgruppe: Healthcare professionals)_
 - [Deutsche Hauptstelle für Suchtfragen](https://www.dhs.de/) _(Zielgruppe: Healthcare professionals)_
 - [Deutsche Gesellschaft für Suchtforschung](https://www.dg-sucht.de/) _(Zielgruppe: Healthcare professionals)_
 - [Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)]() _(Zielgruppe: Laymen / citizens)_
@@ -116,6 +114,7 @@ Dieser Gesundheitsindikator zeigt auf, wie häufig die Personen in den vergangen
 - [gesundheitsinformation.de: Ab wann ist Alkohol schädlich?](https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html) _(Zielgruppe: Laymen / citizens)_
 - [gesundheitsinformation.de: Wie wirkt Alkohol?](https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html) _(Zielgruppe: Laymen / citizens)_
 - [Sozialministerium: Alkohol](https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html) _(Zielgruppe: Laymen / citizens)_
+- [WHO Empfehlungen](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health) _(Zielgruppe: Healthcare professionals)_
 
 #### Messinstrumente
 
