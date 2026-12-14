@@ -1,13 +1,13 @@
 # PreNUDGE Gesundheitsprofil — Metadaten
 
-_Version: 0.1.30-test | Generiert: 2026-12-12_
+_Version: 0.1.30-test | Generiert: 2026-12-14_
 
 ---
 
 ## Inhaltsverzeichnis
 
 - [Alkohol](#alkohol)
-  - [Alkohol (Tage/Woche oder Getränke/Tag)](#alkohol-tagewoche-oder-getranketag)
+  - [Alkohol (Tage/Woche und Getränke/Tag)](#alkohol-tagewoche-und-getranketag)
 - [Anthropometrie](#anthropometrie)
   - [Body-Mass-Index (kg/m²)](#body-mass-index-kgm2)
   - [Taillen-/Bauchumfang (cm)](#taillen-bauchumfang-cm)
@@ -77,6 +77,7 @@ _Version: 0.1.30-test | Generiert: 2026-12-12_
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
 - [Literaturverzeichnis](#literaturverzeichnis)
+- [Bearbeitungshistorie](#bearbeitungshistorie)
 
 ---
 
@@ -84,7 +85,7 @@ _Version: 0.1.30-test | Generiert: 2026-12-12_
 
 <img src="media/wine_white.png" alt="Alkohol" width="48" style="background-color: #00a256; padding: 6px; border-radius: 6px;">
 
-### Alkohol (Tage/Woche oder Getränke/Tag)
+### Alkohol (Tage/Woche und Getränke/Tag)
 
 **Beschreibung für Fachpersonal:**
 
@@ -3346,3 +3347,11 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Bearbeitungshistorie
+
+_Änderungen seit Version v0.1.30-test:_
+
+| Datum | Bearbeiter |
+|---|---|
+| 2026-12-14 | M13na |

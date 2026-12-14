@@ -1,11 +1,16 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-12T00:59:15.008488+00:00",
+  "generated": "2026-12-14T10:54:47.857115+00:00",
   "scope": "combined",
-  "commit": "fa4146991af81887ec12168ba39fb8d759bae739",
+  "commit": "6fda417b6f9dacc1de13b486bb6a2d433c5cecc5",
   "activity": {
     "since": "v0.1.30-test",
-    "entries": []
+    "entries": [
+      {
+        "date": "2026-12-14",
+        "author": "M13na"
+      }
+    ]
   },
   "categories": [
     {
@@ -188,7 +193,7 @@
                 "template": "observation",
                 "key": "alcohol-consumption-frequency-and-amount",
                 "dataset-scope": "Minimalset",
-                "title": "Alkohol (Tage/Woche oder Getränke/Tag)",
+                "title": "Alkohol (Tage/Woche und Getränke/Tag)",
                 "category": "alcohol",
                 "dimension": "consumption-frequency",
                 "description": "Dieser Gesundheitsindikator zeigt auf, wie häufig die Personen in den vergangenen 12 Monaten Alkohol konsumiert haben und in welcher Menge.\n\n**Empfehlung:** 0 Getränke pro Tag:\n“Um ein “sicheres” Maß an Alkoholkonsum zu bestimmen, müssten stichhaltige wissenschaftliche Belege zeigen, dass bis zu einem bestimmten Niveau und darunter kein Risiko für Erkrankungen oder Verletzungen im Zusammenhang mit dem Alkoholkonsum besteht. Die neue Stellungnahme der WHO stellt klar: Die derzeit verfügbaren Erkenntnisse lassen nicht auf die Existenz eines Schwellenwerts schließen, ab dem die krebserregenden Wirkungen von Alkohol „einsetzen“ und sich im menschlichen Körper bemerkbar machen“ (World Health Organization, 2023).",
@@ -304,6 +309,8 @@
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
                     "device": "Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "ATHIS (AL1): **Wie oft haben Sie in den letzten zwölf Monaten Alkohol getrunken?**\n_Antwortmöglichkeit:_ 1) Täglich oder fast jeden Tag im letzten Jahr; 2) An 5 bis 6 Tagen pro Woche; 3) An 3 bis 4 Tagen pro Woche; 4) An 1 bis 2 Tagen pro Woche; 5) An 2 bis 3 Tagen pro Monat; 6) Einmal pro Monat; 7) Weniger als einmal pro Monat; 8) Nicht in den letzten 12 Monaten, da ich keinen Alkohol mehr trinke; 9) Nie oder lediglich einige wenige Schlucke in meinem Leben\n\n**Wie viele Getränke trinken Sie im Durchschnitt an einem solchen Tag, wenn Sie Alkohol trinken? 1 Glas = 0,3 l Bier, 1/8 l Wein, 4 cl Spirituosen**\n\n_Antwortmöglichkeit:_ 16 oder mehr Getränke/Gläser pro Tag; 10-15 Getränke/Gläser pro Tag; 6 - 9 Getränke/Gläser pro Tag; 4 - 5 Getränke/Gläser pro Tag; 3 Getränke/Gläser pro Tag; 2 Getränke/Gläser pro Tag; 1 Getränk/Glas pro Tag;0 Getränk/Glas pro Tag",
                     "unit": "Häufigkeit des Alkoholkonsums (in den letzten 12 Monaten)\nKonsummenge (pro Tag und/oder Woche)",
                     "data-format": "Kategoriell (9 Antwortmöglichkeiten)",
@@ -539,6 +546,8 @@
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "",
                     "unit": "",
                     "data-format": "",
