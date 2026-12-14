@@ -110,7 +110,7 @@ _Version: 0.1.30-test | Generated: 2026-12-14_
 - **Acquisition Frequency:** every 6 months
 - **Recommended Monitoring Frequency:** 2x per year (categorical), thereafter only ask about changes
 Optional: daily/weekly (numeric/metric variable)
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-AlcoholUseQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-AlcoholQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -159,7 +159,7 @@ max: ≥ 40
 - **Acquisition Frequency:** every 6 months
 - **Recommended Monitoring Frequency:** Minimum: 2x per year
 Optional: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BmiQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BmiQuestionnaireResponseToObservations.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyheight-observation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyweight-observation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -373,7 +373,7 @@ Homepage geht grad nicht soll von dem kopiert werden.
 DH2: 1-99 (bei halben Portionen aufrunden)
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionFruitPortionsQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -516,7 +516,7 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 - **Range of Values:** nicht zutreffend
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 6 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionSugarSaltyQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionSugarSaltyFrequencyQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -555,7 +555,7 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 DH4: 1-99 (bei halben Portionen aufrunden)
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionVegetablePortionsQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -606,7 +606,7 @@ max: 15.120 min/Woche
 At least 4 valid days
 A valid day requires at least 8 hours of wear time per day
 - **Recommended Monitoring Frequency:** weekly
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html
 - **FHIR IG Status:** planned
 - **Sunburst Chart Status:** published
 
@@ -628,7 +628,7 @@ min: in Minuten 0
 max: in Minuten: 15.120/Woche
 - **Acquisition Frequency:** every 6 months
 - **Recommended Monitoring Frequency:** every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-PhysicalActivityMinutesQtoO.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html
 - **FHIR IG Status:** amendment needed
 - **Sunburst Chart Status:** published
 
@@ -659,7 +659,7 @@ min: 0
 max: 7
 - **Acquisition Frequency:** 2x per year
 - **Recommended Monitoring Frequency:** Optimum: daily
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountQuantityQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-StepCountQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -680,7 +680,7 @@ max: n.a.
 At least 4 valid days
 A valid day requires at least 8 hours of wear time per day
 - **Recommended Monitoring Frequency:** Daily
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -750,7 +750,7 @@ Optional: every 3 months
 - **Range of Values:** nicht zutreffend
 - **Acquisition Frequency:** 2x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-MuscleStrengtheningQuantityQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-MuscleStrengtheningEhisPaqQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-MuscleStrengtheningQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -771,7 +771,7 @@ max: 7
 7 days of wear time
 At least 4 valid days
 - **Recommended Monitoring Frequency:** Weekly
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -798,7 +798,7 @@ At least 4 valid days
 max: 24 Stunden
 - **Acquisition Frequency:** every 6 months
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SittingHoursQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -816,7 +816,7 @@ max: 24 Stunden
 max: 24 Stunden
 - **Acquisition Frequency:** 2x/year
 - **Recommended Monitoring Frequency:** Daily
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -874,7 +874,7 @@ Minimalwert: 0 Punkte
 Maximalwert: 40 Punkte
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -937,7 +937,7 @@ Maximalwert: 40 Punkte
 - **Range of Values:** nicht zutreffend
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** 2x per year
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhooleyQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WhooleyQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1081,7 +1081,7 @@ Maximalwert: 40 Punkte
 max: 20 (Transformiert 100)
 - **Acquisition Frequency:** every 6 months
 - **Recommended Monitoring Frequency:** 2x per year
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WHOQOLBrefQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1205,6 +1205,7 @@ Uhrzeit: 00:00-24:00
 nüchtern: 0-24
 - **Acquisition Frequency:** depends, to be discussed with the health service provider
 - **Recommended Monitoring Frequency:** depends, to be discussed with the health service provider
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BloodGlucoseQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BloodGlucoseQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1229,6 +1230,7 @@ nüchtern: 0-24
 - **Range of Values:** 0-1000
 - **Acquisition Frequency:** to be agreed individually with the health service provider
 - **Recommended Monitoring Frequency:** to be agreed individually with the health service provider
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1416,7 +1418,7 @@ Diastolisch: 0-500
 max: 24
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Questionnaire: every 6 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SleepDurationQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1435,7 +1437,7 @@ max: 24
 max: 24
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Weekly
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1461,7 +1463,7 @@ max: 24
 - **Range of Values:** nicht zutreffend
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** every 6 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SleepQualityQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WhoQolBrefSleepQualityQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-quality-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1552,7 +1554,7 @@ max: kann nicht höher als das Alter sein
 - **Recommended Monitoring Frequency:** Raw data collection 2x per year (categorical variables): non-smoker, ex-smoker, smoker
 Thereafter only ask about changes
 If smoker/ex-smoker, additionally collect years of smoking and number of cigarettes per day (pack years) (numeric/metric variable)
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SmokingStatusQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SmokingStatusQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1649,7 +1651,7 @@ If smoker/ex-smoker, additionally collect years of smoking and number of cigaret
 max: 120
 - **Acquisition Frequency:** once
 - **Recommended Monitoring Frequency:** once
-- **FHIR IG Link:** https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html
+- **FHIR IG Links:** https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1666,7 +1668,7 @@ max: 120
 - **Range of Values:** nicht zutreffend
 - **Acquisition Frequency:** once
 - **Recommended Monitoring Frequency:** once (or 1x per year, in case anything changes)
-- **FHIR IG Link:** https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html
+- **FHIR IG Links:** https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1784,7 +1786,7 @@ max: 120
 - **Range of Values:** nicht zutreffend
 - **Acquisition Frequency:** once
 - **Recommended Monitoring Frequency:** once (or 1x per year, in case anything changes)
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EducationQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-EducationQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1898,7 +1900,7 @@ min: 7
 max: 49
 - **Acquisition Frequency:** every 6 months
 - **Recommended Monitoring Frequency:** 2x per year
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1955,6 +1957,6 @@ _Changes since version v0.1.30-test:_
 
 | Date | Author |
 |---|---|
-| 2026-12-14 | M13na |
 | 2026-12-14 | Thomas Truskaller |
+| 2026-12-14 | M13na |
 | 2026-12-14 | Theresa Weitlaner |

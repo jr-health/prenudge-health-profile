@@ -1,18 +1,18 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-14T14:48:36.896511+00:00",
+  "generated": "2026-12-14T15:45:32.797785+00:00",
   "scope": "combined",
-  "commit": "263a7783742ba6694715cf9fb1aa528f833b8996",
+  "commit": "9157fcec4b20fc09fbe8c85b8c97610be5f98f1b",
   "activity": {
     "since": "v0.1.30-test",
     "entries": [
       {
         "date": "2026-12-14",
-        "author": "M13na"
+        "author": "Thomas Truskaller"
       },
       {
         "date": "2026-12-14",
-        "author": "Thomas Truskaller"
+        "author": "M13na"
       },
       {
         "date": "2026-12-14",
@@ -419,7 +419,11 @@
                         "display": "Total score [AUDIT-C]"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-AlcoholUseQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-AlcoholQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -660,7 +664,11 @@
                         "display": "Total score [AUDIT-C]"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-AlcoholUseQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-AlcoholQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -833,7 +841,13 @@
                         "display": "Obesity"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BmiQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BmiQuestionnaireResponseToObservations.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyheight-observation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyweight-observation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -934,7 +948,13 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BmiQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BmiQuestionnaireResponseToObservations.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyheight-observation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyweight-observation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1007,7 +1027,7 @@
                         "display": "Measurement of circumference of waist"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1068,7 +1088,7 @@
                         "display": "Measurement of circumference of waist"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1136,7 +1156,7 @@
                         "display": "Waist circumference at midpoint between lowest rib and iliac crest"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1196,7 +1216,7 @@
                         "display": "Waist circumference at midpoint between lowest rib and iliac crest"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1298,7 +1318,7 @@
                     "scoring-algorithm": "",
                     "sources": [],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "open",
                     "qualification": "",
@@ -1344,7 +1364,7 @@
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "open",
                     "qualification": "",
@@ -1548,7 +1568,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1621,7 +1641,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1699,7 +1719,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1769,7 +1789,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1836,7 +1856,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1895,7 +1915,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -1976,7 +1996,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2049,7 +2069,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2130,7 +2150,11 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionFruitPortionsQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2206,7 +2230,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionFruitPortionsQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2277,7 +2305,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2337,7 +2365,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2419,7 +2447,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2493,7 +2521,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2576,7 +2604,7 @@
                         "display": "Fluid intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2651,7 +2679,7 @@
                         "display": "Fluid intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2739,7 +2767,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2819,7 +2847,7 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -2957,7 +2985,11 @@
                         "display": "Table salt intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionSugarSaltyQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionSugarSaltyFrequencyQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -3090,7 +3122,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionSugarSaltyQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionSugarSaltyFrequencyQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-sugarsalty-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -3223,7 +3259,11 @@
                         "display": "Dietary intake"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionVegetablePortionsQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -3348,7 +3388,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionVegetablePortionsQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -3577,7 +3621,9 @@
                         "display": "Duration of vigorous activity"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+                    ],
                     "pn-fhir-ig-status": "planned",
                     "vis-status": "published",
                     "qualification": "",
@@ -3622,7 +3668,11 @@
                         "display": "Physical activity (observable entity)"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-PhysicalActivityMinutesQtoO.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+                    ],
                     "pn-fhir-ig-status": "amendment needed",
                     "vis-status": "published",
                     "qualification": "",
@@ -3730,7 +3780,9 @@
                         "display": "Duration of vigorous activity"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+                    ],
                     "pn-fhir-ig-status": "planned",
                     "vis-status": "published",
                     "qualification": "",
@@ -3769,7 +3821,11 @@
                         "display": "Physical activity (observable entity)"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-PhysicalActivityMinutesQtoO.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+                    ],
                     "pn-fhir-ig-status": "amendment needed",
                     "vis-status": "published",
                     "qualification": "",
@@ -3918,7 +3974,12 @@
                         "display": "Number of steps in 24 hour, Measured"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountQuantityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-StepCountQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -3954,7 +4015,9 @@
                         "display": "Number of steps in 24 hour, Measured"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4031,7 +4094,12 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountQuantityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-StepCountQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-StepCountEhisPaqQuestionnaire.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4061,7 +4129,9 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-stepcount-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4149,7 +4219,7 @@
                         "display": "Balance exercises"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4199,7 +4269,7 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4257,7 +4327,7 @@
                         "display": "Stretching exercises"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4307,7 +4377,7 @@
                         "display": "Stretching exercises"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4457,7 +4527,13 @@
                         "display": "Muscle strength exercise (procedure)"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-MuscleStrengtheningQuantityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-MuscleStrengtheningEhisPaqQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-MuscleStrengtheningQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4491,7 +4567,9 @@
                         "display": "Frequency of muscle-strengthening physical activity"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4572,7 +4650,13 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqMuscleStrengtheningQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-MuscleStrengtheningQuantityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-MuscleStrengtheningEhisPaqQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-MuscleStrengtheningQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4600,7 +4684,9 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-muscle-strengthening-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4764,7 +4850,11 @@
                         "display": "Sedentary activity 24 hour"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SittingHoursQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4798,7 +4888,9 @@
                         "display": "Sedentary activity 24 hour"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4878,7 +4970,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SittingHoursQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -4906,7 +5002,9 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5029,7 +5127,7 @@
                         "display": "Political discrimination"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5099,7 +5197,7 @@
                         "display": "Political discrimination"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5119,7 +5217,7 @@
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5208,7 +5306,11 @@
                         "display": "Increased stress"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5267,7 +5369,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5395,7 +5501,7 @@
                         "display": "Lack of psychological resilience"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5485,7 +5591,7 @@
                         "display": "Lack of psychological resilience"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5767,7 +5873,11 @@
                         "display": "No"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhooleyQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WhooleyQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5909,7 +6019,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhooleyQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WhooleyQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whooley-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6024,7 +6138,7 @@
                         "display": "Tired"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6105,7 +6219,7 @@
                         "display": "Tired"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6257,7 +6371,7 @@
                         "display": "Change of residence status"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6375,7 +6489,7 @@
                         "display": "Change of residence status"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6480,7 +6594,7 @@
                         "display": "Increased susceptibility to infections"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6530,7 +6644,7 @@
                         "display": "Increased susceptibility to infections"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6642,7 +6756,7 @@
                         "display": "No"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6720,7 +6834,7 @@
                         "display": "No"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6876,7 +6990,11 @@
                         "display": "WHOQOL-BREF panel"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WHOQOLBrefQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -6971,7 +7089,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WHOQOLBrefQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7116,7 +7238,7 @@
                         "display": "Unable to demonstrate health literacy"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7201,7 +7323,7 @@
                         "display": "Unable to demonstrate health literacy"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7243,7 +7365,7 @@
                     "scoring-algorithm": "",
                     "sources": [],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7281,7 +7403,7 @@
                     "norms": [],
                     "sources": [],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7491,7 +7613,7 @@
                         "display": "Mood swings"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7671,7 +7793,7 @@
                         "display": "Mood swings"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7795,7 +7917,11 @@
                         "display": "Glucometer"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BloodGlucoseQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BloodGlucoseQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7838,7 +7964,9 @@
                         "display": "Ambulatory continuous glucose monitoring of interstitial tissue fluid"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7928,7 +8056,11 @@
                         "display": "Glucometer"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BloodGlucoseQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BloodGlucoseQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -7965,7 +8097,9 @@
                         "display": "Ambulatory continuous glucose monitoring of interstitial tissue fluid"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8061,7 +8195,7 @@
                         "display": "Heart rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8132,7 +8266,7 @@
                         "display": "Heart rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8224,7 +8358,7 @@
                         "display": "Heart rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8289,7 +8423,7 @@
                         "display": "Heart rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8349,7 +8483,7 @@
                         "display": "Pulse rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8385,7 +8519,7 @@
                         "display": "Pulse rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8437,7 +8571,7 @@
                         "display": "Pulse rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8471,7 +8605,7 @@
                         "display": "Pulse rate"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8546,7 +8680,7 @@
                         "display": "No"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8609,7 +8743,7 @@
                         "display": "No"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8701,7 +8835,7 @@
                         "display": "Do you consider yourself to be a morning person - early bird, an evening person - night owl, or neither [PhenX]"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8743,7 +8877,7 @@
                         "display": "Do you consider yourself to be a morning person - early bird, an evening person - night owl, or neither [PhenX]"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8828,7 +8962,7 @@
                         "display": "Inadequate sleep hygiene"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8879,7 +9013,7 @@
                         "display": "Inadequate sleep hygiene"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -8985,7 +9119,11 @@
                         "display": "Duration of sleep"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SleepDurationQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9020,7 +9158,9 @@
                         "display": "Sleep duration"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9084,7 +9224,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepDurationQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SleepDurationQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9113,7 +9257,9 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-duration-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9341,7 +9487,13 @@
                         "display": "Good quality of sleep"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SleepQualityQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WhoQolBrefSleepQualityQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-quality-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9463,7 +9615,13 @@
                         "display": "Good quality of sleep"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SleepQualityQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SleepQualityQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WhoQolBrefSleepQualityQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sleep-quality-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9531,7 +9689,7 @@
                         "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9565,7 +9723,7 @@
                         "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9617,7 +9775,7 @@
                         "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9649,7 +9807,7 @@
                         "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -9934,7 +10092,11 @@
                         "display": "Never smoked any substance"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SmokingStatusQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SmokingStatusQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10083,7 +10245,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SmokingStatusQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SmokingStatusQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10166,7 +10332,7 @@
                         "display": "Trying to give up smoking"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10215,7 +10381,7 @@
                         "display": "Trying to give up smoking"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10276,7 +10442,7 @@
                         "display": "Nicotine dependence"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10333,7 +10499,7 @@
                         "display": "Nicotine dependence"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10399,7 +10565,7 @@
                         "display": "Cigarette consumption"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10461,7 +10627,7 @@
                         "display": "Cigarette consumption"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10558,7 +10724,9 @@
                       }
                     ],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html",
+                    "pn-fhir-ig-links": [
+                      "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10606,7 +10774,9 @@
                       }
                     ],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html",
+                    "pn-fhir-ig-links": [
+                      "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10694,7 +10864,9 @@
                         "display": "Identifies as nonbinary gender"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html",
+                    "pn-fhir-ig-links": [
+                      "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10748,7 +10920,9 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html",
+                    "pn-fhir-ig-links": [
+                      "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10867,7 +11041,7 @@
                         "display": "Home owned by family member"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -10951,7 +11125,7 @@
                         "display": "Home owned by family member"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11027,7 +11201,7 @@
                         "display": "Country dweller"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11099,7 +11273,7 @@
                         "display": "Country dweller"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11201,7 +11375,7 @@
                         "display": "Single person"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11269,7 +11443,7 @@
                         "display": "Single person"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11358,7 +11532,7 @@
                         "display": "Main spoken language German"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11417,7 +11591,7 @@
                         "display": "Main spoken language German"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11512,7 +11686,11 @@
                         "display": "Educated to high school level"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EducationQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-EducationQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11575,7 +11753,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EducationQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-EducationQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-education-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11639,7 +11821,7 @@
                         "display": "Financial circumstances"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11697,7 +11879,7 @@
                         "display": "Financial circumstances"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11802,7 +11984,7 @@
                         "display": "Sexual orientation unknown"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -11903,7 +12085,7 @@
                         "display": "Sexual orientation unknown"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -12073,7 +12255,7 @@
                         "display": "Part-time employment"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -12176,7 +12358,7 @@
                         "display": "Part-time employment"
                       }
                     ],
-                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-links": [],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -12235,7 +12417,9 @@
                       }
                     ],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -12288,7 +12472,9 @@
                       }
                     ],
                     "terminology-codes": [],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WorkAbilityIndexQuestionnaire.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
