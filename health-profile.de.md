@@ -77,6 +77,7 @@ _Version: 0.1.32-test | Generiert: 2026-12-14_
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
 - [Literaturverzeichnis](#literaturverzeichnis)
+- [Bearbeitungshistorie](#bearbeitungshistorie)
 
 ---
 
@@ -3349,3 +3350,11 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Bearbeitungshistorie
+
+_Änderungen seit Version v0.1.32-test:_
+
+| Datum | Bearbeiter |
+|---|---|
+| 2026-12-14 | Thomas Truskaller |
