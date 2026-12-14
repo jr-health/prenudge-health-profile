@@ -34,9 +34,9 @@
         "scoring-algorithm": "Einzel-Values zusammenzählen",
         "sources": [
           {
-            "source-description": "Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health.",
+            "source-description": "The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health. (Scholten et al., 2020)",
             "system": "https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool",
-            "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+            "reference": "Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The brief daily stressors screening tool: An introduction and evaluation. Stress and Health. https://doi.org/10.1002/smi.2965"
           }
         ],
         "terminology-codes": [
@@ -51,11 +51,7 @@
             "display": "Increased stress"
           }
         ],
-        "pn-fhir-ig-links": [
-          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
-          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
-          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
-        ],
+        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -99,7 +95,7 @@
           {
             "source-description": "",
             "system": "https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool",
-            "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+            "reference": "Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The brief daily stressors screening tool: An introduction and evaluation. Stress and Health. https://doi.org/10.1002/smi.2965"
           }
         ],
         "terminology-codes": [
@@ -114,11 +110,7 @@
             "display": ""
           }
         ],
-        "pn-fhir-ig-links": [
-          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
-          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
-          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
-        ],
+        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
