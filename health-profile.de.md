@@ -1280,7 +1280,7 @@ max: in Minuten: 15.120/Woche
 
 **Beschreibung für Fachpersonal:**
 
-Dieser Gesundheitsindikator zeigt auf, wie viel Alltagsaktivität pro Woche bei den Personen integriert ist.
+Dieser Gesundheitsindikator zeigt auf, wie viel die Personen pro Woche gehen.
 **Definition:** „Mit den Kindern spielen, im Garten arbeiten, das Auto etwas weiter weg vom Parkplatz parken. All das sind Beispiele für Alltagsbewegung. Die Möglichkeiten dafür sind unendlich groß. Und auch die positive Wirkung für unsere Gesundheit. 30 Minuten Gehen am Tag senkt das Risiko kardialer Erkrankungen um 19 Prozent. Und ein aktiver Alltag führt auch dazu, dass wir uns wohler fühlen“ (Die Bewegungsrevolution, 2026).
 
 **Empfehlung:** Kein wissenschaftlicher Zielwert vorhanden
