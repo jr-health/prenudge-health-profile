@@ -1,8 +1,8 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-14T12:37:27.886276+00:00",
+  "generated": "2026-12-14T12:41:39.597673+00:00",
   "scope": "combined",
-  "commit": "095f8b48387ca3aec33f701e27de7c1f55b8da7e",
+  "commit": "c61dc5cd334d41ed1ad56458cb0ca22c14ed5eb5",
   "activity": {
     "since": "v0.1.30-test",
     "entries": [
@@ -1266,7 +1266,104 @@
             "verified-health-links": [],
             "discussion": ""
           },
-          "observations": []
+          "observations": [
+            {
+              "de": {
+                "template": "observation",
+                "key": "chronic-cough",
+                "dataset-scope": "Minimalset",
+                "title": "Husten",
+                "category": "chronic-cough",
+                "dimension": "chronic-cough",
+                "description": "",
+                "citizen-info": "",
+                "verified-health-links": [
+                  {
+                    "title": "68154008",
+                    "url": "http://snomed.info/sct",
+                    "audience": [],
+                    "note": "",
+                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                  }
+                ],
+                "population": "erwachsene Allgemeinbevölkerung",
+                "disease-association": [
+                  "COPD"
+                ],
+                "measurement-instrument": [
+                  {
+                    "source-type": "Questionnaire · manual (self-reported)",
+                    "device": "",
+                    "licence-required": false,
+                    "licence-link": "",
+                    "specific-questions": "**Husten Sie an den meisten Tagen seit mindestens 8 Wochen, ohne verkühlt zu sein?** \n\n_Antwortmöglichkeit:_ Ja/Nein (Frage von Tobias) hab nach Literatur gefragt, noch keine Antwort bekommen",
+                    "unit": "dichotom",
+                    "data-format": "Kategoriell",
+                    "data-type": "",
+                    "range-of-vales": "",
+                    "acquisition-frequency": "",
+                    "recommended-monitoring-frequency": "",
+                    "norms": [],
+                    "scoring-algorithm": "",
+                    "sources": [],
+                    "terminology-codes": [],
+                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-status": "draft",
+                    "vis-status": "open",
+                    "qualification": "",
+                    "app-providers": []
+                  }
+                ],
+                "discussion": "nach Rücksprache mit Dr Breyer aus dem LEAD-Team, habe ich die Bestätigung erhalten, dass diese Frage tatsächlich so in LEAD verwendet wurde. Die einzige Änderung betrifft die zeitliche Komponente, da es in der Zwischenzeit eine Änderung der Leitlinien von 12 auf 8 Wochen bei der Definition gegeben hat.\n\nFinde gerne anbei dazu noch eine Publikation aus LEAD zu _chronic cough_ zur Referenzierung.\n\nLiebe Grüße,\n\nTobias"
+              },
+              "en": {
+                "template": "observation",
+                "key": "chronic-cough",
+                "dataset-scope": "Minimalset",
+                "title": "Chronic Cough",
+                "category": "chronic-cough",
+                "dimension": "chronic-cough",
+                "description": "",
+                "citizen-info": "",
+                "verified-health-links": [
+                  {
+                    "title": "",
+                    "url": "http://snomed.info/sct",
+                    "audience": [],
+                    "note": "",
+                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                  }
+                ],
+                "population": "",
+                "disease-association": [
+                  "COPD"
+                ],
+                "measurement-instrument": [
+                  {
+                    "source-type": "Questionnaire · manual (self-reported)",
+                    "licence-required": false,
+                    "licence-link": "",
+                    "specific-questions": "",
+                    "unit": "",
+                    "data-format": "",
+                    "data-type": "",
+                    "range-of-vales": "",
+                    "acquisition-frequency": "",
+                    "recommended-monitoring-frequency": "",
+                    "norms": [],
+                    "sources": [],
+                    "terminology-codes": [],
+                    "pn-fhir-ig-link": "",
+                    "pn-fhir-ig-status": "draft",
+                    "vis-status": "open",
+                    "qualification": "",
+                    "app-providers": []
+                  }
+                ],
+                "discussion": "nach Rücksprache mit Dr Breyer aus dem LEAD-Team, habe ich die Bestätigung erhalten, dass diese Frage tatsächlich so in LEAD verwendet wurde. Die einzige Änderung betrifft die zeitliche Komponente, da es in der Zwischenzeit eine Änderung der Leitlinien von 12 auf 8 Wochen bei der Definition gegeben hat.\n\nFinde gerne anbei dazu noch eine Publikation aus LEAD zu _chronic cough_ zur Referenzierung.\n\nLiebe Grüße,\n\nTobias"
+              }
+            }
+          ]
         }
       ]
     },
@@ -12354,104 +12451,6 @@
         "key": "telbiomed",
         "name": "TELBIOMED",
         "app-name": "Digitale Präventionsambulanz"
-      }
-    }
-  ],
-  "orphaned_observations": [
-    {
-      "de": {
-        "template": "observation",
-        "key": "chronic-cough",
-        "dataset-scope": "Minimalset",
-        "title": "Husten",
-        "category": "chronic-cough",
-        "dimension": "",
-        "description": "",
-        "citizen-info": "",
-        "verified-health-links": [
-          {
-            "title": "68154008",
-            "url": "http://snomed.info/sct",
-            "audience": [],
-            "note": "",
-            "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
-          }
-        ],
-        "population": "erwachsene Allgemeinbevölkerung",
-        "disease-association": [
-          "COPD"
-        ],
-        "measurement-instrument": [
-          {
-            "source-type": "Questionnaire · manual (self-reported)",
-            "device": "",
-            "licence-required": false,
-            "licence-link": "",
-            "specific-questions": "**Husten Sie an den meisten Tagen seit mindestens 8 Wochen, ohne verkühlt zu sein?** \n\n_Antwortmöglichkeit:_ Ja/Nein (Frage von Tobias) hab nach Literatur gefragt, noch keine Antwort bekommen",
-            "unit": "dichotom",
-            "data-format": "Kategoriell",
-            "data-type": "",
-            "range-of-vales": "",
-            "acquisition-frequency": "",
-            "recommended-monitoring-frequency": "",
-            "norms": [],
-            "scoring-algorithm": "",
-            "sources": [],
-            "terminology-codes": [],
-            "pn-fhir-ig-link": "",
-            "pn-fhir-ig-status": "draft",
-            "vis-status": "open",
-            "qualification": "",
-            "app-providers": []
-          }
-        ],
-        "discussion": "nach Rücksprache mit Dr Breyer aus dem LEAD-Team, habe ich die Bestätigung erhalten, dass diese Frage tatsächlich so in LEAD verwendet wurde. Die einzige Änderung betrifft die zeitliche Komponente, da es in der Zwischenzeit eine Änderung der Leitlinien von 12 auf 8 Wochen bei der Definition gegeben hat.\n\nFinde gerne anbei dazu noch eine Publikation aus LEAD zu _chronic cough_ zur Referenzierung.\n\nLiebe Grüße,\n\nTobias"
-      },
-      "en": {
-        "template": "observation",
-        "key": "chronic-cough",
-        "dataset-scope": "Minimalset",
-        "title": "Chronic Cough",
-        "category": "chronic-cough",
-        "dimension": "",
-        "description": "",
-        "citizen-info": "",
-        "verified-health-links": [
-          {
-            "title": "",
-            "url": "http://snomed.info/sct",
-            "audience": [],
-            "note": "",
-            "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
-          }
-        ],
-        "population": "",
-        "disease-association": [
-          "COPD"
-        ],
-        "measurement-instrument": [
-          {
-            "source-type": "Questionnaire · manual (self-reported)",
-            "licence-required": false,
-            "licence-link": "",
-            "specific-questions": "",
-            "unit": "",
-            "data-format": "",
-            "data-type": "",
-            "range-of-vales": "",
-            "acquisition-frequency": "",
-            "recommended-monitoring-frequency": "",
-            "norms": [],
-            "sources": [],
-            "terminology-codes": [],
-            "pn-fhir-ig-link": "",
-            "pn-fhir-ig-status": "draft",
-            "vis-status": "open",
-            "qualification": "",
-            "app-providers": []
-          }
-        ],
-        "discussion": "nach Rücksprache mit Dr Breyer aus dem LEAD-Team, habe ich die Bestätigung erhalten, dass diese Frage tatsächlich so in LEAD verwendet wurde. Die einzige Änderung betrifft die zeitliche Komponente, da es in der Zwischenzeit eine Änderung der Leitlinien von 12 auf 8 Wochen bei der Definition gegeben hat.\n\nFinde gerne anbei dazu noch eine Publikation aus LEAD zu _chronic cough_ zur Referenzierung.\n\nLiebe Grüße,\n\nTobias"
       }
     }
   ]

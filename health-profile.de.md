@@ -13,6 +13,7 @@ _Version: 0.1.30-test | Generiert: 2026-12-14_
   - [Taillen-/Bauchumfang (cm)](#taillen-bauchumfang-cm)
   - [Hüft-Taillen-Verhältnis](#huft-taillen-verhaltnis)
 - [Husten](#husten)
+  - [Husten](#husten)
 - [Ernährung](#ernahrung)
   - [Getreide/Erdäpfel (Portionen/Tag)](#getreideerdapfel-portionentag)
   - [Milchprodukte (Portionen/Tag)](#milchprodukte-portionentag)
@@ -325,7 +326,22 @@ Männer: ideal >0,90; moderates Risiko 0,90-0,99; erhöhtes Risiko >1,00
 
 ## Husten
 
-_Keine Beobachtungen erfasst._
+### Husten
+
+**Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** COPD
+
+**Verifizierte Gesundheitsinformation:**
+- [68154008](http://snomed.info/sct)
+
+#### Messinstrumente
+
+**Messinstrument 1** — Questionnaire · manual (self-reported)
+- **Einheit:** dichotom
+- **Datenformat:** Kategoriell
+- **FHIR IG Status:** draft
+- **Sunburst-Chart Status:** open
 
 ---
 
