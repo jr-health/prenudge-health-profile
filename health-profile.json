@@ -1,11 +1,15 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-14T13:27:52.878109+00:00",
+  "generated": "2026-12-14T13:48:12.203324+00:00",
   "scope": "combined",
-  "commit": "751aa6aebb2515a25383920e50fa41a1bf2e6f01",
+  "commit": "6e5375a920c2363c0d6b3742d0a8c9399bd48cf4",
   "activity": {
     "since": "v0.1.30-test",
     "entries": [
+      {
+        "date": "2026-12-14",
+        "author": "M13na"
+      },
       {
         "date": "2026-12-14",
         "author": "Thomas Truskaller"
@@ -13,10 +17,6 @@
       {
         "date": "2026-12-14",
         "author": "Theresa Weitlaner"
-      },
-      {
-        "date": "2026-12-14",
-        "author": "M13na"
       }
     ]
   },
@@ -317,7 +317,7 @@
                     "device": "Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)",
                     "licence-required": false,
                     "licence-link": "",
-                    "specific-questions": "ATHIS (AL1): **Wie oft haben Sie in den letzten zwölf Monaten Alkohol getrunken?**\n_Antwortmöglichkeit:_ 1) Täglich oder fast jeden Tag im letzten Jahr; 2) An 5 bis 6 Tagen pro Woche; 3) An 3 bis 4 Tagen pro Woche; 4) An 1 bis 2 Tagen pro Woche; 5) An 2 bis 3 Tagen pro Monat; 6) Einmal pro Monat; 7) Weniger als einmal pro Monat; 8) Nicht in den letzten 12 Monaten, da ich keinen Alkohol mehr trinke; 9) Nie oder lediglich einige wenige Schlucke in meinem Leben\n\n**Wie viele Getränke trinken Sie im Durchschnitt an einem solchen Tag, wenn Sie Alkohol trinken? 1 Glas = 0,3 l Bier, 1/8 l Wein, 4 cl Spirituosen**\n\n_Antwortmöglichkeit:_ 16 oder mehr Getränke/Gläser pro Tag; 10-15 Getränke/Gläser pro Tag; 6 - 9 Getränke/Gläser pro Tag; 4 - 5 Getränke/Gläser pro Tag; 3 Getränke/Gläser pro Tag; 2 Getränke/Gläser pro Tag; 1 Getränk/Glas pro Tag; 0 Getränke/Gläser pro Tag",
+                    "specific-questions": "ATHIS (AL1): **Wie oft haben Sie in den letzten zwölf Monaten Alkohol getrunken?**\n_Antwortmöglichkeiten:_ 1) Täglich oder fast jeden Tag im letzten Jahr; 2) An 5 bis 6 Tagen pro Woche; 3) An 3 bis 4 Tagen pro Woche; 4) An 1 bis 2 Tagen pro Woche; 5) An 2 bis 3 Tagen pro Monat; 6) Einmal pro Monat; 7) Weniger als einmal pro Monat; 8) Nicht in den letzten 12 Monaten, da ich keinen Alkohol mehr trinke; 9) Nie oder lediglich einige wenige Schlucke in meinem Leben\n\n**Wie viele Getränke trinken Sie im Durchschnitt an einem solchen Tag, wenn Sie Alkohol trinken? 1 Glas = 0,3 l Bier, 1/8 l Wein, 4 cl Spirituosen**\n\n_Antwortmöglichkeiten:_ 16 oder mehr Getränke/Gläser pro Tag; 10-15 Getränke/Gläser pro Tag; 6 - 9 Getränke/Gläser pro Tag; 4 - 5 Getränke/Gläser pro Tag; 3 Getränke/Gläser pro Tag; 2 Getränke/Gläser pro Tag; 1 Getränk/Glas pro Tag; 0 Getränke/Gläser pro Tag",
                     "unit": "Häufigkeit des Alkoholkonsums (in den letzten 12 Monaten)\nKonsummenge (pro Tag und/oder Woche)",
                     "data-format": "AL1: Kategoriell (9 Antwortmöglichkeiten)\nX: Kategoriell (9 Antwortmöglichkeiten)",
                     "data-type": "",
