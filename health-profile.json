@@ -1,20 +1,11 @@
 {
   "version": "0.1.32-test",
-  "generated": "2026-12-14T16:01:37.652378+00:00",
+  "generated": "2026-12-14T16:02:07.686115+00:00",
   "scope": "combined",
-  "commit": "f038d60464f840ba06cddabf585b297ca19330be",
+  "commit": "4214942e009709e10b1f9f7c830d6cfe2efa6e85",
   "activity": {
-    "since": "v0.1.31-test",
-    "entries": [
-      {
-        "date": "2026-12-14",
-        "author": "Thomas Truskaller"
-      },
-      {
-        "date": "2026-12-14",
-        "author": "Theresa Weitlaner"
-      }
-    ]
+    "since": "v0.1.32-test",
+    "entries": []
   },
   "categories": [
     {
