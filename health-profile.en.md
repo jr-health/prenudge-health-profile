@@ -47,7 +47,7 @@ _Version: 0.1.30-test | Generated: 2026-12-14_
 - [Self-management](#self-management)
   - [Health literacy](#health-literacy)
   - [Reporting symptoms or changes to healthcare professionals](#reporting-symptoms-or-changes-to-healthcare-professionals)
-  - [Independent monitoring of medication and vaccination status](#independent-monitoring-of-medication-and-vaccination-status)
+  - [Patient-reported medication side effects (adverse drug events)](#patient-reported-medication-side-effects-adverse-drug-events)
   - [Blood glucose level (mmol/l)](#blood-glucose-level-mmoll)
   - [Blood pressure (mmHg?)](#blood-pressure-mmhg)
   - [Heart rate (bpm?)](#heart-rate-bpm)
@@ -1146,7 +1146,7 @@ max: 20 (Transformiert 100)
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
-### Independent monitoring of medication and vaccination status
+### Patient-reported medication side effects (adverse drug events)
 
 **Disease Association:** Diabetes Mellitus Type 2
 

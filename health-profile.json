@@ -1,8 +1,8 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-14T13:00:00.349005+00:00",
+  "generated": "2026-12-14T13:25:26.795714+00:00",
   "scope": "combined",
-  "commit": "cebdf9ef4b6ee0907d190543f5170a1dcd8bf581",
+  "commit": "81ae0bd10e9ec565184c1f6dc5ca2910018844dc",
   "activity": {
     "since": "v0.1.30-test",
     "entries": [
@@ -7310,7 +7310,7 @@
                 "template": "observation",
                 "key": "medication-side-effects",
                 "dataset-scope": "Extension",
-                "title": "Nebenwirkungen von Medikamenten",
+                "title": "Nebenwirkungen von Medikamenten (Selbstangabe)",
                 "category": "self-management",
                 "dimension": "medication-management",
                 "description": "",
@@ -7492,7 +7492,7 @@
                 "template": "observation",
                 "key": "medication-side-effects",
                 "dataset-scope": "Extension",
-                "title": "Independent monitoring of medication and vaccination status",
+                "title": "Patient-reported medication side effects (adverse drug events)",
                 "category": "self-management",
                 "dimension": "medication-management",
                 "description": "",

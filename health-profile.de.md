@@ -47,7 +47,7 @@ _Version: 0.1.30-test | Generiert: 2026-12-14_
 - [Selbstmanagement](#selbstmanagement)
   - [Verständnis von gesundheitsbezogener Information](#verstandnis-von-gesundheitsbezogener-information)
   - [Meldung von Symptomen oder Veränderungen an Fachkräfte](#meldung-von-symptomen-oder-veranderungen-an-fachkrafte)
-  - [Nebenwirkungen von Medikamenten](#nebenwirkungen-von-medikamenten)
+  - [Nebenwirkungen von Medikamenten (Selbstangabe)](#nebenwirkungen-von-medikamenten-selbstangabe)
   - [Blutzuckerwert (mg/dl)](#blutzuckerwert-mgdl)
   - [Blutdruck (mmHg)](#blutdruck-mmhg)
   - [Herzfrequenz (bpm)](#herzfrequenz-bpm)
@@ -2037,7 +2037,7 @@ The second transformation method converts domain scores to a 0-100 scale.
 - **FHIR IG Status:** draft
 - **Sunburst-Chart Status:** draft
 
-### Nebenwirkungen von Medikamenten
+### Nebenwirkungen von Medikamenten (Selbstangabe)
 
 **Krankheitsbild(er):** Diabetes Mellitus Type 2
 
