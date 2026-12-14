@@ -1,8 +1,8 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-14T14:16:01.290549+00:00",
+  "generated": "2026-12-14T14:19:30.751195+00:00",
   "scope": "combined",
-  "commit": "f0a9abb256fde54a6ca473c06892ee026daebe9b",
+  "commit": "ab75731408407b57df395fe6d56308f14c1aba2b",
   "activity": {
     "since": "v0.1.30-test",
     "entries": [
@@ -768,7 +768,7 @@
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
-                    "device": "Selbstangaben",
+                    "device": "Selbst-gemessene Werte",
                     "licence-required": false,
                     "licence-link": "",
                     "specific-questions": "Fragen (selbst-gemessene Werte)\n**Wie groß sind Sie in cm?** _(eine Kommastelle!)_\n**Welches Gewicht in kg haben Sie zurzeit?** _(eine Kommastelle!)_",
@@ -786,7 +786,7 @@
                     "scoring-algorithm": "BMI = Gewicht in Kilogramm / (Körpergröße in Metern x Körpergröße in Metern)",
                     "sources": [
                       {
-                        "source-description": "Subjektiv – Fragen (Selbstangaben)",
+                        "source-description": "Subjektiv – Fragen (selbst-gemessene Werte)",
                         "system": "nicht zutreffend",
                         "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
                       }

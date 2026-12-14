@@ -222,7 +222,7 @@ Adipositas Grad III: ≥ 40 kg/m² (Purnell, 2000)
 **Scoring-Algorithmus:** BMI = Gewicht in Kilogramm / (Körpergröße in Metern x Körpergröße in Metern)
 
 **Quellen:**
-- [Subjektiv – Fragen (Selbstangaben)](nicht zutreffend)
+- [Subjektiv – Fragen (selbst-gemessene Werte)](nicht zutreffend)
 
 **Terminologiecodes:**
 
