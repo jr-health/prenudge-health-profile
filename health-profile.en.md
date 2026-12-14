@@ -13,7 +13,6 @@ _Version: 0.1.30-test | Generated: 2026-12-14_
   - [Waist circumference (cm)](#waist-circumference-cm)
   - [Waist-to-hip ratio (WHR)](#waist-to-hip-ratio-whr)
 - [Chronic Cough](#chronic-cough)
-  - [Chronic Cough](#chronic-cough)
 - [Nutrition](#nutrition)
   - [Cereals, potatoes (portions/day)](#cereals-potatoes-portionsday)
   - [Dairy products (portions/day)](#dairy-products-portionsday)
@@ -229,18 +228,7 @@ Optional: every 3 months
 
 ## Chronic Cough
 
-### Chronic Cough
-
-**Disease Association:** COPD
-
-**Verified Health Information:**
-- [http://snomed.info/sct](http://snomed.info/sct)
-
-#### Measurement Instruments
-
-**Measurement Instrument 1** — Questionnaire · manual (self-reported)
-- **FHIR IG Status:** draft
-- **Sunburst Chart Status:** open
+_No observations recorded._
 
 ---
 
@@ -1955,4 +1943,5 @@ _Changes since version v0.1.30-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-14 | Theresa Weitlaner |
 | 2026-12-14 | M13na |
