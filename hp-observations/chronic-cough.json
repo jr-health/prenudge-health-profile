@@ -5,7 +5,7 @@
     "dataset-scope": "Minimalset",
     "title": "Husten",
     "category": "chronic-cough",
-    "dimension": "",
+    "dimension": "chronic-cough",
     "description": "",
     "citizen-info": "",
     "verified-health-links": [
@@ -53,7 +53,7 @@
     "dataset-scope": "Minimalset",
     "title": "Chronic Cough",
     "category": "chronic-cough",
-    "dimension": "",
+    "dimension": "chronic-cough",
     "description": "",
     "citizen-info": "",
     "verified-health-links": [
