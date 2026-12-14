@@ -1,13 +1,13 @@
 {
   "de": {
-    "template": "category",
+    "template": "data-provider",
     "description": "",
     "key": "kurvenkratzer",
     "name": "Kurvenkratzer GmbH",
     "app-name": "OnkoBuddy"
   },
   "en": {
-    "template": "category",
+    "template": "data-provider",
     "description": "",
     "key": "kurvenkratzer",
     "name": "Kurvenkratzer GmbH",

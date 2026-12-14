@@ -1,6 +1,6 @@
 {
   "de": {
-    "template": "category",
+    "template": "data-provider",
     "key": "lethe-at",
     "name": "FH JOANNEUM",
     "app-name": "LETHE-AT",
@@ -9,7 +9,7 @@
     "app-logo": ""
   },
   "en": {
-    "template": "category",
+    "template": "data-provider",
     "key": "lethe-at",
     "name": "FH JOANNEUM",
     "app-name": "LETHE-AT",

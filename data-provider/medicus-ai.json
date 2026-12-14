@@ -1,13 +1,13 @@
 {
   "de": {
-    "template": "category",
+    "template": "data-provider",
     "description": "",
     "key": "medicus-ai",
     "name": "medicus.ai",
     "app-name": "medicus.ai"
   },
   "en": {
-    "template": "category",
+    "template": "data-provider",
     "description": "",
     "key": "medicus-ai",
     "name": "medicus.ai",

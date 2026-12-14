@@ -1,13 +1,13 @@
 {
   "de": {
-    "template": "category",
+    "template": "data-provider",
     "description": "",
     "key": "telbiomed",
     "name": "TELBIOMED",
     "app-name": "Digitale Präventionsambulanz"
   },
   "en": {
-    "template": "category",
+    "template": "data-provider",
     "description": "",
     "key": "telbiomed",
     "name": "TELBIOMED",

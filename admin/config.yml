@@ -539,7 +539,7 @@ collections:
       - label: Template
         name: template
         widget: hidden
-        default: category
+        default: data-provider
         i18n: duplicate
 
       - label: "Data/App Provider Key"
