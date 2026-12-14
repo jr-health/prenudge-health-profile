@@ -95,7 +95,9 @@
             "display": "Duration of vigorous activity"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+        ],
         "pn-fhir-ig-status": "planned",
         "vis-status": "published",
         "qualification": "",
@@ -140,7 +142,11 @@
             "display": "Physical activity (observable entity)"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-PhysicalActivityMinutesQtoO.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+        ],
         "pn-fhir-ig-status": "amendment needed",
         "vis-status": "published",
         "qualification": "",
@@ -248,7 +254,9 @@
             "display": "Duration of vigorous activity"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+        ],
         "pn-fhir-ig-status": "planned",
         "vis-status": "published",
         "qualification": "",
@@ -287,7 +295,11 @@
             "display": "Physical activity (observable entity)"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqPhysicalActivityQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-PhysicalActivityMinutesQtoO.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-physical-activity-minutes-observation.html"
+        ],
         "pn-fhir-ig-status": "amendment needed",
         "vis-status": "published",
         "qualification": "",

@@ -93,7 +93,13 @@
             "display": "Obesity"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BmiQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BmiQuestionnaireResponseToObservations.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyheight-observation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyweight-observation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -194,7 +200,13 @@
             "display": ""
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BmiQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BmiQuestionnaireResponseToObservations.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyheight-observation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bodyweight-observation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bmi-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

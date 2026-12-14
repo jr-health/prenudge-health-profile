@@ -34,7 +34,7 @@
             "display": "Do you consider yourself to be a morning person - early bird, an evening person - night owl, or neither [PhenX]"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -76,7 +76,7 @@
             "display": "Do you consider yourself to be a morning person - early bird, an evening person - night owl, or neither [PhenX]"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

@@ -76,7 +76,7 @@
             "display": "Home owned by family member"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -160,7 +160,7 @@
             "display": "Home owned by family member"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

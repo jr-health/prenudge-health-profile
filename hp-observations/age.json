@@ -39,7 +39,9 @@
           }
         ],
         "terminology-codes": [],
-        "pn-fhir-ig-link": "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html",
+        "pn-fhir-ig-links": [
+          "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -87,7 +89,9 @@
           }
         ],
         "terminology-codes": [],
-        "pn-fhir-ig-link": "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html",
+        "pn-fhir-ig-links": [
+          "https://build.fhir.org/ig/HL7Austria/ELGA-AustrianPatientSummary-R4/StructureDefinition-at-aps-patient.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

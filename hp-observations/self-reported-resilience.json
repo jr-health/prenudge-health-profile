@@ -86,7 +86,7 @@
             "display": "Lack of psychological resilience"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -176,7 +176,7 @@
             "display": "Lack of psychological resilience"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

@@ -66,9 +66,10 @@ def questionnaire_rows(profile, locale):
 def add_instrument(rows, name, key_name, instrument, fallback, indicator):
     fhir_links = set()
     for entry in (instrument, fallback):
-        link = web_url(entry.get("pn-fhir-ig-link"))
-        if re.search(r"/Questionnaire-[^/]+\.html$", urlsplit(link).path):
-            fhir_links.add(link)
+        for raw in entry.get("pn-fhir-ig-links") or []:
+            link = web_url(raw)
+            if re.search(r"/Questionnaire-[^/]+\.html$", urlsplit(link).path):
+                fhir_links.add(link)
     if not fhir_links and (not name or GENERIC_INSTRUMENT.fullmatch(name)):
         return
 

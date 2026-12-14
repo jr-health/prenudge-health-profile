@@ -62,7 +62,7 @@
             "display": "Political discrimination"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -132,7 +132,7 @@
             "display": "Political discrimination"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -152,7 +152,7 @@
         "norms": [],
         "sources": [],
         "terminology-codes": [],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

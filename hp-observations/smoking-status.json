@@ -141,7 +141,11 @@
             "display": "Never smoked any substance"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SmokingStatusQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SmokingStatusQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -290,7 +294,11 @@
             "display": ""
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-SmokingStatusQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SmokingStatusQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-smokingstatus-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

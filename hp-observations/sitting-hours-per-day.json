@@ -73,7 +73,11 @@
             "display": "Sedentary activity 24 hour"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SittingHoursQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -107,7 +111,9 @@
             "display": "Sedentary activity 24 hour"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -187,7 +193,11 @@
             "display": ""
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-EhisPaqSittingHoursQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-SittingHoursQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -215,7 +225,9 @@
             "display": ""
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-sitting-hours-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

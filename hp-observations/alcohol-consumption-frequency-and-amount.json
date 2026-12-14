@@ -232,7 +232,11 @@
             "display": "Total score [AUDIT-C]"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-AlcoholUseQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-AlcoholQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -473,7 +477,11 @@
             "display": "Total score [AUDIT-C]"
           }
         ],
-        "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-AlcoholUseQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-AlcoholQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-alcoholuse-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

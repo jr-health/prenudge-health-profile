@@ -77,7 +77,7 @@
             "display": "Unable to demonstrate health literacy"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -162,7 +162,7 @@
             "display": "Unable to demonstrate health literacy"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

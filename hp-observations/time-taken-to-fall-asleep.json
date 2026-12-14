@@ -51,7 +51,7 @@
             "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -85,7 +85,7 @@
             "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -137,7 +137,7 @@
             "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -169,7 +169,7 @@
             "display": "About how many minutes does it usually take for you to fall asleep [PhenX]"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

@@ -479,12 +479,16 @@ collections:
                 widget: "string"
                 required: false
                 hint: "Human-readable label (optional but recommended)"
-          - label: "Link to PreNUDGE FHIR Implementation Guide (TECH)"
-            name: pn-fhir-ig-link
-            widget: string
+          - label: "Links to PreNUDGE FHIR Implementation Guide (TECH)"
+            name: pn-fhir-ig-links
+            widget: list
             required: false
             i18n: duplicate
-            hint: "URL linking to corresponding PreNUDGE FHIR IG profile, if available"
+            hint: "URLs of the IG pages for this instrument: Questionnaire, StructureMap(s) and the observation profile(s) they produce. Checked against the IG by scripts/health_profile_mapping.py in the IG repository."
+            field:
+              label: URL
+              name: url
+              widget: string
           - label: "PreNUDGE FHIR Implementation Guide Status (MED+TECH)"
             name: pn-fhir-ig-status
             widget: select

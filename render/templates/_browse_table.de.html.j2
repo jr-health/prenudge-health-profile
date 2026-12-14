@@ -33,9 +33,7 @@
 {% if instr.get('pn-fhir-ig-status') and instr['pn-fhir-ig-status'] not in ns.fhir_statuses %}
 {% set ns.fhir_statuses = ns.fhir_statuses + [instr['pn-fhir-ig-status']] %}
 {% endif %}
-{% if instr.get('pn-fhir-ig-link') and instr['pn-fhir-ig-link'] not in ns.fhir_links %}
-{% set ns.fhir_links = ns.fhir_links + [instr['pn-fhir-ig-link']] %}
-{% endif %}
+{% for l in instr.get('pn-fhir-ig-links') or [] %}{% if l not in ns.fhir_links %}{% set ns.fhir_links = ns.fhir_links + [l] %}{% endif %}{% endfor %}
 {% if instr.get('vis-status') and instr['vis-status'] not in ns.vis_statuses %}
 {% set ns.vis_statuses = ns.vis_statuses + [instr['vis-status']] %}
 {% endif %}
@@ -45,13 +43,13 @@
       <td>{{ o.title | default(obs.en.title) }}</td>
       {#- One cell spanning the instrument, frequency and FHIR IG columns: each instrument is a
           three-column grid row, so name, frequency and FHIR resource line up at the same height. -#}
-      <td class="instr-cell" colspan="3">{% set de_instruments = obs.de.get('measurement-instrument', []) or [] %}{% for instr in instruments %}{% set de_instr = de_instruments[loop.index0] if de_instruments | length > loop.index0 else {} %}{% set device = instr.get('device') or de_instr.get('device') or '' %}{% set link = instr.get('pn-fhir-ig-link') or de_instr.get('pn-fhir-ig-link') or '' %}{% if instr.get('source-type') or device or link or instr.get('acquisition-frequency') or instr.get('recommended-monitoring-frequency') %}
+      <td class="instr-cell" colspan="3">{% set de_instruments = obs.de.get('measurement-instrument', []) or [] %}{% for instr in instruments %}{% set de_instr = de_instruments[loop.index0] if de_instruments | length > loop.index0 else {} %}{% set device = instr.get('device') or de_instr.get('device') or '' %}{% set links = instr.get('pn-fhir-ig-links') or de_instr.get('pn-fhir-ig-links') or [] %}{% if instr.get('source-type') or device or links or instr.get('acquisition-frequency') or instr.get('recommended-monitoring-frequency') %}
 <div class="instr-row">
 <div>{% if instr.get('source-type') %}{{ type_chip(instr['source-type']) }}{% endif %}{% if (device | lower | trim) not in ['wearable', 'wearables'] %}{{ device }}{% endif %}</div>
 <div>{% if instr.get('acquisition-frequency') or instr.get('recommended-monitoring-frequency') %}
 {% if instr.get('acquisition-frequency') %}<span class="freq-key">mindestens</span>{{ instr['acquisition-frequency'] | e | replace('\n', '<br>') | safe }}{% endif %}
 {% if instr.get('recommended-monitoring-frequency') %}<span class="freq-key">optional</span>{{ instr['recommended-monitoring-frequency'] | e | replace('\n', '<br>') | safe }}{% endif %}{% endif %}</div>
-<div>{% if link %}{% set name = link.split('/')[-1] | replace('.html', '') %}{% if name.startswith('StructureDefinition-') %}{% set name = name[20:] %}{% endif %}{% if name.startswith('Questionnaire-') %}{% set name = name[14:] %}{% endif %}<a href="{{ link }}" target="_blank" rel="noopener">{{ name }}</a>{% endif %}</div>
+<div>{% for link in links %}{% set name = link.split('/')[-1] | replace('.html', '') | replace('StructureDefinition-', '') | replace('Questionnaire-', '') | replace('StructureMap-', '') %}{% if not loop.first %}<br>{% endif %}<a href="{{ link }}" target="_blank" rel="noopener">{{ name }}</a>{% endfor %}</div>
 </div>
 {% endif %}{% endfor %}</td>
       <td class="discussion">{{ (o.get('discussion') or obs.en.get('discussion')) | md_html }}</td>

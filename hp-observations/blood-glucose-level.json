@@ -86,7 +86,11 @@
             "display": "Glucometer"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BloodGlucoseQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BloodGlucoseQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -129,7 +133,9 @@
             "display": "Ambulatory continuous glucose monitoring of interstitial tissue fluid"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -219,7 +225,11 @@
             "display": "Glucometer"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BloodGlucoseQuestionnaire.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BloodGlucoseQuestionnaireResponseToObservation.html",
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",
@@ -256,7 +266,9 @@
             "display": "Ambulatory continuous glucose monitoring of interstitial tissue fluid"
           }
         ],
-        "pn-fhir-ig-link": "",
+        "pn-fhir-ig-links": [
+          "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bloodglucose-observation.html"
+        ],
         "pn-fhir-ig-status": "draft",
         "vis-status": "draft",
         "qualification": "",

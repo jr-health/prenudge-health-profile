@@ -143,8 +143,10 @@ a| {% if codes %}{% for tc in codes %}* {% if tc.get('system', '').startswith('h
 {% endfor %}{% else %}-
 {% endif %}
 
-| *FHIR IG Link*
-| {{ instr.get('pn-fhir-ig-link') or '-' }}
+| *FHIR IG Links*
+a| {% for l in instr.get('pn-fhir-ig-links') or [] %}* {{ l }}
+{% else %}-
+{% endfor %}
 
 | *FHIR IG Status*
 | {{ instr.get('pn-fhir-ig-status') or '-' }}

@@ -113,8 +113,8 @@ _Keine Beobachtungen erfasst._
 {% if instr.get('recommended-monitoring-frequency') %}
 - **Empfohlene Monitoringfrequenz:** {{ instr['recommended-monitoring-frequency'] }}
 {% endif %}
-{% if instr.get('pn-fhir-ig-link') %}
-- **FHIR IG Link:** {{ instr['pn-fhir-ig-link'] }}
+{% if instr.get('pn-fhir-ig-links') %}
+- **FHIR IG Links:** {{ instr['pn-fhir-ig-links'] | join(', ') }}
 {% endif %}
 {% if instr.get('pn-fhir-ig-status') %}
 - **FHIR IG Status:** {{ instr['pn-fhir-ig-status'] }}
