@@ -1,11 +1,15 @@
 {
   "version": "0.1.31-test",
-  "generated": "2026-12-14T15:48:22.167742+00:00",
+  "generated": "2026-12-14T15:50:37.994886+00:00",
   "scope": "combined",
-  "commit": "e8d4d8aac5623fe6bf84a8da8e3c8413d3b1725e",
+  "commit": "9d7de8123bf077911fc0dbfc1ef6a19459ef4c30",
   "activity": {
     "since": "v0.1.31-test",
     "entries": [
+      {
+        "date": "2026-12-14",
+        "author": "Thomas Truskaller"
+      },
       {
         "date": "2026-12-14",
         "author": "Theresa Weitlaner"
@@ -5298,7 +5302,11 @@
                         "display": "Increased stress"
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5357,7 +5365,11 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
+                    "pn-fhir-ig-links": [
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
+                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
+                    ],
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",

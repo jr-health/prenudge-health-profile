@@ -874,6 +874,7 @@ Minimalwert: 0 Punkte
 Maximalwert: 40 Punkte
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
+- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -1958,4 +1959,5 @@ _Changes since version v0.1.31-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-14 | Thomas Truskaller |
 | 2026-12-14 | Theresa Weitlaner |
