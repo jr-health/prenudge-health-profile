@@ -1,8 +1,8 @@
 {
   "version": "0.1.30-test",
-  "generated": "2026-12-14T13:25:26.795714+00:00",
+  "generated": "2026-12-14T13:27:52.878109+00:00",
   "scope": "combined",
-  "commit": "81ae0bd10e9ec565184c1f6dc5ca2910018844dc",
+  "commit": "751aa6aebb2515a25383920e50fa41a1bf2e6f01",
   "activity": {
     "since": "v0.1.30-test",
     "entries": [
@@ -12296,14 +12296,14 @@
   "data_providers": [
     {
       "de": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "kurvenkratzer",
         "name": "Kurvenkratzer GmbH",
         "app-name": "OnkoBuddy"
       },
       "en": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "kurvenkratzer",
         "name": "Kurvenkratzer GmbH",
@@ -12312,7 +12312,7 @@
     },
     {
       "de": {
-        "template": "category",
+        "template": "data-provider",
         "key": "lethe-at",
         "name": "FH JOANNEUM",
         "app-name": "LETHE-AT",
@@ -12321,7 +12321,7 @@
         "app-logo": ""
       },
       "en": {
-        "template": "category",
+        "template": "data-provider",
         "key": "lethe-at",
         "name": "FH JOANNEUM",
         "app-name": "LETHE-AT",
@@ -12332,14 +12332,14 @@
     },
     {
       "de": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "medicus-ai",
         "name": "medicus.ai",
         "app-name": "medicus.ai"
       },
       "en": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "medicus-ai",
         "name": "medicus.ai",
@@ -12348,14 +12348,14 @@
     },
     {
       "de": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "pandocs",
         "name": "dccx",
         "app-name": "pandocs"
       },
       "en": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "pandocs",
         "name": "dccx",
@@ -12364,14 +12364,14 @@
     },
     {
       "de": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "telbiomed",
         "name": "TELBIOMED",
         "app-name": "Digitale Präventionsambulanz"
       },
       "en": {
-        "template": "category",
+        "template": "data-provider",
         "description": "",
         "key": "telbiomed",
         "name": "TELBIOMED",
