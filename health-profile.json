@@ -1,19 +1,11 @@
 {
   "version": "0.1.31-test",
-  "generated": "2026-12-14T15:47:53.354902+00:00",
+  "generated": "2026-12-14T15:48:22.167742+00:00",
   "scope": "combined",
-  "commit": "b6d7366246b30523094eac824ac01bc53d61da56",
+  "commit": "e8d4d8aac5623fe6bf84a8da8e3c8413d3b1725e",
   "activity": {
-    "since": "v0.1.30-test",
+    "since": "v0.1.31-test",
     "entries": [
-      {
-        "date": "2026-12-14",
-        "author": "Thomas Truskaller"
-      },
-      {
-        "date": "2026-12-14",
-        "author": "M13na"
-      },
       {
         "date": "2026-12-14",
         "author": "Theresa Weitlaner"
@@ -5289,9 +5281,9 @@
                     "scoring-algorithm": "Einzel-Values zusammenzählen",
                     "sources": [
                       {
-                        "source-description": "Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health.",
+                        "source-description": "The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health. (Scholten et al., 2020)",
                         "system": "https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool",
-                        "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                        "reference": "Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The brief daily stressors screening tool: An introduction and evaluation. Stress and Health. https://doi.org/10.1002/smi.2965"
                       }
                     ],
                     "terminology-codes": [
@@ -5306,11 +5298,7 @@
                         "display": "Increased stress"
                       }
                     ],
-                    "pn-fhir-ig-links": [
-                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
-                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
-                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
-                    ],
+                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",
@@ -5354,7 +5342,7 @@
                       {
                         "source-description": "",
                         "system": "https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool",
-                        "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                        "reference": "Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The brief daily stressors screening tool: An introduction and evaluation. Stress and Health. https://doi.org/10.1002/smi.2965"
                       }
                     ],
                     "terminology-codes": [
@@ -5369,11 +5357,7 @@
                         "display": ""
                       }
                     ],
-                    "pn-fhir-ig-links": [
-                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html",
-                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html",
-                      "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html"
-                    ],
+                    "pn-fhir-ig-link": "https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html",
                     "pn-fhir-ig-status": "draft",
                     "vis-status": "draft",
                     "qualification": "",

@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Metadaten
 
-_Version: 0.1.30-test | Generiert: 2026-12-14_
+_Version: 0.1.31-test | Generiert: 2026-12-14_
 
 ---
 
@@ -1668,7 +1668,6 @@ Minimalwert: 0 Punkte
 Maximalwert: 40 Punkte
 - **Erfassungsfrequenz:** 1x pro Jahr
 - **Empfohlene Monitoringfrequenz:** Optimum: alle 3 Monate
-- **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-BdsstQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-BdsstQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-bdsst-score-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst-Chart Status:** draft
 
@@ -1678,7 +1677,7 @@ Maximalwert: 40 Punkte
 **Scoring-Algorithmus:** Einzel-Values zusammenzählen
 
 **Quellen:**
-- [Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health.](https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool)
+- [The Brief Daily Stressors Screening Tool: An introduction and evaluation, Stress & Health. (Scholten et al., 2020)](https://fbz-bochum.de/bdsst-brief-daily-stressors-screening-tool)
 
 **Terminologiecodes:**
 
@@ -3335,6 +3334,8 @@ IQWIG. 2024. Was ist "normaler" Schlaf? [Online]. Available: <https://www.gesund
 
 RKI 2009. Gesundheitsfragebogen 19 bis 64 Jahre, Studie zur Gesundheit Erwachsener in Deutschland (DEGS). Berlin: Robert Koch Institut.
 
+Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The brief daily stressors screening tool: An introduction and evaluation. Stress and Health. <https://doi.org/10.1002/smi.2965>
+
 STATISTIK AUSTRIA 2025. Gesundheit und Lebensstil, Fragebogen (Version 31.03.2025), ATHIS 2025 Wien: Statistik Austria.
 
 UNESCO INSTITUTE FOR STATISTICS 2012. International Standard Classification of Education: ISCED 2011. Montreal: UNESCO Institute for Statistics.
@@ -3351,10 +3352,8 @@ WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.i
 
 ## Bearbeitungshistorie
 
-_Änderungen seit Version v0.1.30-test:_
+_Änderungen seit Version v0.1.31-test:_
 
 | Datum | Bearbeiter |
 |---|---|
-| 2026-12-14 | Thomas Truskaller |
-| 2026-12-14 | M13na |
 | 2026-12-14 | Theresa Weitlaner |
