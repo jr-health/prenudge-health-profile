@@ -449,7 +449,7 @@
   <main>
 <h1 class="page-title">Tabelle — PräNUDGE Gesundheitsprofil</h1>    <div class="meta-bar">
       <p class="meta-text">Version 0.1.30-test · Generiert: 2026-12-14 ·
-        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/c61dc5cd334d41ed1ad56458cb0ca22c14ed5eb5">c61dc5c</a> ·
+        Commit <a href="https://github.com/jr-health/prenudge-health-profile/commit/cebdf9ef4b6ee0907d190543f5170a1dcd8bf581">cebdf9e</a> ·
         <a class="consortium-link" href="https://prenudge.at/#konsortium">© 2026+ PräNUDGE Konsortium</a></p>
       <div class="lang-switch"><a data-keep-scope href="browse.en.html">EN</a><a data-keep-scope href="browse.de.html" class="active">DE</a></div>
     </div>
@@ -580,15 +580,15 @@
 </td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="vegetable-consumption" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+    <tr data-category="nutrition" data-observation="fruit-consumption" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Gemüse (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
-<div><span class="inst-label inst-q">Fragebogen</span>Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)</div>
+      <td>Obst (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span></div>
 <div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
-<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-vegetableportions-observation</a></div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-fruitportions-observation</a></div>
 </div>
 </td>
-      <td class="discussion"><p>Bei allen Ernährungsfragen von der letzten Woche.</p><p>Bild das beim GDA und in der Citizen-App entstehen soll, soll der Ernährungspyramide entsprechen.</p></td>
+      <td class="discussion"><p>ich finde es fehlt noch die Spezifische erklärung</p></td>
     </tr>
     <tr data-category="nutrition" data-observation="legumes-portions-week" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
@@ -620,16 +620,6 @@
 </td>
       <td class="discussion"></td>
     </tr>
-    <tr data-category="nutrition" data-observation="fruit-consumption" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
-      <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
-      <td>Obst (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
-<div><span class="inst-label inst-q">Fragebogen</span></div>
-<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
-<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-fruitportions-observation</a></div>
-</div>
-</td>
-      <td class="discussion"><p>ich finde es fehlt noch die Spezifische erklärung</p></td>
-    </tr>
     <tr data-category="nutrition" data-observation="oils-fats-nuts-seeds-portions-day" data-scope="extended" data-diseases='["Diabetes Mellitus Type 2"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
       <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
       <td>Öle/Fette/Nüsse/Samen (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
@@ -649,6 +639,16 @@
 </div>
 </td>
       <td class="discussion"><p>Bei allen Ernährungsfragen von der letzten Woche.</p><p>Bild das beim GDA und in der Citizen-App entstehen soll, soll der Ernährungspyramide entsprechen.</p><p>Von FHIR IG Review: Von medicus.ai kam die Frage, warum die ursprünglich angedachte Frage DH6 vom ATHIS nach zuckerhaltigen Erfrischungsgetränken auf "Konsumhäufigkeit fett-, zucker- und salzreicher Lebensmittel" geändert wurde? Macht es Sinn eine abgeänderte Frage statt der DH6 ATHIS Frage zu verwenden?</p></td>
+    </tr>
+    <tr data-category="nutrition" data-observation="vegetable-consumption" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "Colorectal Cancer", "Depression"]' data-source-type="Questionnaire · manual (self-reported)" data-fhir-status="draft" data-vis-status="draft">
+      <td><span class="swatch" style="background-color: #f2c57c;"></span>Ernährung</td>
+      <td>Gemüse (Portionen/Tag)</td><td class="instr-cell" colspan="3"><div class="instr-row">
+<div><span class="inst-label inst-q">Fragebogen</span>Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)</div>
+<div><span class="freq-key">mindestens</span>1x pro Jahr<span class="freq-key">optional</span>Optimum: alle 3 Monate</div>
+<div><a href="https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html" target="_blank" rel="noopener">at-prenudge-nutrition-vegetableportions-observation</a></div>
+</div>
+</td>
+      <td class="discussion"><p>Bei allen Ernährungsfragen von der letzten Woche.</p><p>Bild das beim GDA und in der Citizen-App entstehen soll, soll der Ernährungspyramide entsprechen.</p></td>
     </tr>
     <tr data-category="physical-activity" data-observation="moderate-vigorous-endurance-oriented-activity-minutes-week" data-scope="minimalset" data-diseases='["Diabetes Mellitus Type 2", "COPD", "Colorectal Cancer", "Depression"]' data-source-type="Wearable device / sensor · automated Questionnaire · manual (self-reported)" data-fhir-status="planned amendment needed" data-vis-status="published">
       <td><span class="swatch" style="background-color: #9bc6a0;"></span>Körperliche Aktivität</td>

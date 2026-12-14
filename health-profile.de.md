@@ -19,13 +19,13 @@ _Version: 0.1.30-test | Generiert: 2026-12-14_
   - [Milchprodukte (Portionen/Tag)](#milchprodukte-portionentag)
   - [Eier (Portionen/Woche)](#eier-portionenwoche)
   - [Fisch (Portionen/Woche)](#fisch-portionenwoche)
-  - [Gemüse (Portionen/Tag)](#gemuse-portionentag)
+  - [Obst (Portionen/Tag)](#obst-portionentag)
   - [Hülsenfrüchte (Portionen/Woche)](#hulsenfruchte-portionenwoche)
   - [Fleisch (Portionen/Woche)](#fleisch-portionenwoche)
   - [Alkoholfreie, ungesüßte Getränke (Gläser/Tag) - österreichische Ernährungsempfehlungen](#alkoholfreie-ungesusste-getranke-glasertag---osterreichische-ernahrungsempfehlungen)
-  - [Obst (Portionen/Tag)](#obst-portionentag)
   - [Öle/Fette/Nüsse/Samen (Portionen/Tag)](#olefettenussesamen-portionentag)
   - [Zucker- fettes und salzreiche Lebensmittel (Portionen/Woche)](#zucker--fettes-und-salzreiche-lebensmittel-portionenwoche)
+  - [Gemüse (Portionen/Tag)](#gemuse-portionentag)
 - [Körperliche Aktivität](#korperliche-aktivitat)
   - [Moderate und intensive ausdauerorientierte Aktivität (Minuten/Woche)](#moderate-und-intensive-ausdauerorientierte-aktivitat-minutenwoche)
   - [Gehen (Schritte/Tag)](#gehen-schrittetag)
@@ -596,17 +596,11 @@ Nach den Vorgaben der österreichischen Ernährungspyramide sollte einmal pro Wo
 | http://snomed.info/sct | 226441002 | Fish intake |
 | http://snomed.info/sct | 364395008 | Dietary intake |
 
-### Gemüse (Portionen/Tag)
+### Obst (Portionen/Tag)
 
 **Beschreibung für Fachpersonal:**
 
-Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Gemüse abgefragt.
-
-
-**Definition:** „Bei den österreichischen Ernährungsempfehlungen handelt es sich um sogenannte lebensmittelbasierte Ernährungsempfehlungen (Food-Based Dietary Guidelines, FBDG), die anhand von Lebensmittelgruppen die optimale Zusammenstellung einer gesunden Ernährung darstellen. Die aktuelle Version, dargestellt in Form einer Ernährungspyramide, berücksichtigt evidenzbasierte Empfehlungen zur Nährstoffzufuhr und Erkenntnisse zur Prävention ernährungsbedingter Krankheiten“ (BMASGPK, 2026b).
- 
-
-[![](/media/Ern%C3%A4hrungspyramide%20mit%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (mit Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)[![](/media/Ern%C3%A4hungspyramide%20ohne%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (ohne Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)
+„Bei den österreichischen Ernährungsempfehlungen handelt es sich um sogenannte lebensmittelbasierte Ernährungsempfehlungen (Food-Based Dietary Guidelines, FBDG), die anhand von Lebensmittelgruppen die optimale Zusammenstellung einer gesunden Ernährung darstellen. Die aktuelle Version, dargestellt in Form einer Ernährungspyramide, berücksichtigt evidenzbasierte Empfehlungen zur Nährstoffzufuhr und Erkenntnisse zur Prävention ernährungsbedingter Krankheiten“ (BMASGPK, 2026b).
 
 **Population:** erwachsene Allgemeinbevölkerung
 
@@ -616,9 +610,7 @@ Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Gemüse abg
 
 „Eine ausgewogene und bedarfsgerechte Ernährung trägt entscheidend zu Ihrer Gesundheit und Ihrem Wohlbefinden bei. Dabei kommt es vor allem auf die Verhältnisse von Lebensmitteln an. Die österreichischen Ernährungspyramiden veranschaulichen die aktuellen Empfehlungen mit Fisch und Fleisch sowie ohne Fisch und Fleisch.“ (AGES, n.d.)
 
-**Empfehlung:** Essen Sie täglich 5 Portionen Gemüse und Obst. Eine Portion entspricht dabei einer geballten Faust. Essen Sie viele unterschiedliche Sorten Obst und Gemüse und möglichst bunt. Das Gemüse soll zum Teil roh sein (z. B. Salat). Ideal sind 3 Portionen Gemüse und 2 Portionen Obst.
-
-Gemüse: Wie oft: täglich; wie viel: 3 Portionen; 1 Portion = Eine geballte Faust 
+Obst: Wie oft: täglich; wie viel: 2 Portionen; 1 Portion = Eine geballte Faust 
 
 In Gemüse und Obst sind sehr viele Vitamine, Mineralstoffe und sekundäre Pflanzenstoffe. Essen Sie täglich 5 Portionen Gemüse und Obst. Am besten ist es, wenn Sie 3 Portionen Gemüse und 2 Portionen Obst essen.
 
@@ -635,47 +627,37 @@ Man soll zum Beispiel im Winter keine Erdbeeren essen, weil Erdbeeren im Winter 
 
 Wenn Sie viele unterschiedliche Sorten Obst und Gemüse und möglichst bunt essen, ist das gut. Bunt essen bedeutet, dass Sie Obst und Gemüse in den unterschiedlichsten Farben essen (BMASGPK, 2026b).
 
-**Tipp** Im Winter, wenn das Angebot an Frischgemüse eingeschränkt ist, stellt Tiefkühlgemüse eine gute Alternative dar. Achten Sie beim Kauf von tiefgekühltem Gemüse darauf, dass in dem Produkt keine fettreichen Saucen enthalten sind. Essen Sie das Gemüse zum Teil roh (z. B. in Form von Salaten). Kochen Sie Gemüse nur kurz und halten Sie gekochtes Gemüse nur kurz warm, so bleiben Nährstoffe und der natürliche Geschmack erhalten. Gemüse und Obst idealerweise in jede Hauptmahlzeit einbauen und als Zwischenmahlzeit genießen. Beachten Sie bei der Auswahl der Gemüse- und Obstsorten das saisonale und regionale Angebot. Je bunter und vielfältiger die Auswahl, desto besser." (empfehlung.at, n.d.)
-
 **Verifizierte Gesundheitsinformation:**
-- [Ernährungsempfehlungen: Obst und Gemüse](https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/)
-- [DGEM-Leitlinien](https://www.dgem.de/leitlinien)
-- [AWMF-Leitlinien Ernährungsmedizin](https://register.awmf.org/de/leitlinien/aktuelle-leitlinien/fachgesellschaft/073)
-- [Österreichische Ernährungspyramide](https://ernaehrungsempfehlung.at/empfehlungen/#mit-fisch-und-fleisch)
-- [Rezepte zum Nachkochen](https://ernaehrungsempfehlung.at/rezepte-zum-nachkochen/)
-- [Fragen und Antworten rund um die Ernährungsempfehlungen](https://ernaehrungsempfehlung.at/wichtig-zu-wissen/)
-- [FGÖ-Ernährungsbroschüre 2025](https://fgoe.org/sites/fgoe.org/files/2025-01/fgoe_ernaehrungsbroschuere_2025_bfrei.pdf)
-- [Gesunde Ernährung (Gesundheitsfonds Steiermark)](https://gesundheitsfonds-steiermark.at/gesunde-ernaehrung/)
+- [•	DGEM-Leitlinien •	AWMF-Leitlinien Ernährungsmedizin •	Österreichische Ernährungspyramide •	Rezepte zum Nachkochen •	Fragen und Antworten rund um die Ernährungsempfehlungen •	FGÖ-Ernährungsbroschüre 2025 •	Gesunde Ernährung (Gesundheitsfonds Steiermark)]()
 
 #### Messinstrumente
 
 **Messinstrument 1** — Questionnaire · manual (self-reported)
-- **Einheit:** Portionen Gemüse pro Tag
-- **Datenformat:** DH1 und DH3: Kategoriell DH2 und DH4: Angabe Protionen (ganze Zahl)
-- **Wertebereich:** DH3: kategoriell (5 Auswahlmöglichkeiten)
-DH4: 1-99 (bei halben Portionen aufrunden)
+- **Datenformat:** DH1: Kategoriell DH2: Angabe Protionen (ganze Zahl)
+- **Wertebereich:** DH1: kategoriell (5 Auswahlmöglichkeiten)
+DH2: 1-99 (bei halben Portionen aufrunden)
 - **Erfassungsfrequenz:** 1x pro Jahr
 - **Empfohlene Monitoringfrequenz:** Optimum: alle 3 Monate
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
+- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst-Chart Status:** draft
 
 **Spezifische Normen:**
-- ≥ 3 Portionen Gemüse/Tag (AGES, n.d.)
+- 2 Portionen Obst Tag (AGES, n.d.)
 Man könnte die durchschnittlichen Portionen pro Tag berechnen.
 
 **Scoring-Algorithmus:** nicht zutreffend
 
 **Quellen:**
-- [Subjektiv – ATHIS: Gemüse](https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html)
+- [Subjektiv – ATHIS: Gemüse und Obst](https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html)
 
 **Terminologiecodes:**
 
 | System | Code | Bezeichnung |
 |---|---|---|
-| http://loinc.org | 80459-1 | Vegetable servings 24 hour Estimated |
-| http://snomed.info/sct | 789334009 | Estimated intake of vegetable servings in 24 hours |
-| http://snomed.info/sct | 226448008 | Vegetable intake |
+| http://loinc.org | 80457-5 | Fruit servings 24 hour Estimated |
+| http://snomed.info/sct | 787758000 | Estimated intake of fruit servings in 24 hours |
+| http://snomed.info/sct | 226452008 | Fruit intake |
 | http://snomed.info/sct | 364395008 | Dietary intake |
 
 ### Hülsenfrüchte (Portionen/Woche)
@@ -950,70 +932,6 @@ Obst und Gemüse essen, denn diese enthalten ebenfalls Flüssigkeit. Dennoch sol
 | http://snomed.info/sct | 226354008 | Water intake |
 | http://snomed.info/sct | 251992000 | Fluid intake |
 
-### Obst (Portionen/Tag)
-
-**Beschreibung für Fachpersonal:**
-
-„Bei den österreichischen Ernährungsempfehlungen handelt es sich um sogenannte lebensmittelbasierte Ernährungsempfehlungen (Food-Based Dietary Guidelines, FBDG), die anhand von Lebensmittelgruppen die optimale Zusammenstellung einer gesunden Ernährung darstellen. Die aktuelle Version, dargestellt in Form einer Ernährungspyramide, berücksichtigt evidenzbasierte Empfehlungen zur Nährstoffzufuhr und Erkenntnisse zur Prävention ernährungsbedingter Krankheiten“ (BMASGPK, 2026b).
-
-**Population:** erwachsene Allgemeinbevölkerung
-
-**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
-
-**Information für Bevölkerung:**
-
-„Eine ausgewogene und bedarfsgerechte Ernährung trägt entscheidend zu Ihrer Gesundheit und Ihrem Wohlbefinden bei. Dabei kommt es vor allem auf die Verhältnisse von Lebensmitteln an. Die österreichischen Ernährungspyramiden veranschaulichen die aktuellen Empfehlungen mit Fisch und Fleisch sowie ohne Fisch und Fleisch.“ (AGES, n.d.)
-
-Obst: Wie oft: täglich; wie viel: 2 Portionen; 1 Portion = Eine geballte Faust 
-
-In Gemüse und Obst sind sehr viele Vitamine, Mineralstoffe und sekundäre Pflanzenstoffe. Essen Sie täglich 5 Portionen Gemüse und Obst. Am besten ist es, wenn Sie 3 Portionen Gemüse und 2 Portionen Obst essen.
-
-Dafür gibt es eine Regel: Eine geballte Faust ist 1 Portion Gemüse oder Obst. Das Gemüse soll zum Teil roh sein (z.B. Salat).
-
-Wenn Sie Gemüse oder Obst kaufen, achten Sie darauf:
-
-- Was gibt es in Ihrer Region? 
-Also in der Nähe Ihres Wohnortes.
-- Was passt zur Saison?
-Kaufen Sie Produkte, die zum Kaufzeitpunkt in der Region wachsen.
-
-Man soll zum Beispiel im Winter keine Erdbeeren essen, weil Erdbeeren im Winter nicht bei uns wachsen.
-
-Wenn Sie viele unterschiedliche Sorten Obst und Gemüse und möglichst bunt essen, ist das gut. Bunt essen bedeutet, dass Sie Obst und Gemüse in den unterschiedlichsten Farben essen (BMASGPK, 2026b).
-
-**Verifizierte Gesundheitsinformation:**
-- [•	DGEM-Leitlinien •	AWMF-Leitlinien Ernährungsmedizin •	Österreichische Ernährungspyramide •	Rezepte zum Nachkochen •	Fragen und Antworten rund um die Ernährungsempfehlungen •	FGÖ-Ernährungsbroschüre 2025 •	Gesunde Ernährung (Gesundheitsfonds Steiermark)]()
-
-#### Messinstrumente
-
-**Messinstrument 1** — Questionnaire · manual (self-reported)
-- **Datenformat:** DH1: Kategoriell DH2: Angabe Protionen (ganze Zahl)
-- **Wertebereich:** DH1: kategoriell (5 Auswahlmöglichkeiten)
-DH2: 1-99 (bei halben Portionen aufrunden)
-- **Erfassungsfrequenz:** 1x pro Jahr
-- **Empfohlene Monitoringfrequenz:** Optimum: alle 3 Monate
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
-- **FHIR IG Status:** draft
-- **Sunburst-Chart Status:** draft
-
-**Spezifische Normen:**
-- 2 Portionen Obst Tag (AGES, n.d.)
-Man könnte die durchschnittlichen Portionen pro Tag berechnen.
-
-**Scoring-Algorithmus:** nicht zutreffend
-
-**Quellen:**
-- [Subjektiv – ATHIS: Gemüse und Obst](https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html)
-
-**Terminologiecodes:**
-
-| System | Code | Bezeichnung |
-|---|---|---|
-| http://loinc.org | 80457-5 | Fruit servings 24 hour Estimated |
-| http://snomed.info/sct | 787758000 | Estimated intake of fruit servings in 24 hours |
-| http://snomed.info/sct | 226452008 | Fruit intake |
-| http://snomed.info/sct | 364395008 | Dietary intake |
-
 ### Öle/Fette/Nüsse/Samen (Portionen/Tag)
 
 **Beschreibung für Fachpersonal:**
@@ -1172,6 +1090,88 @@ Essen Sie Lebensmittel wie Süßigkeiten, Mehlspeisen und Knabbereien wie Chips 
 | http://snomed.info/sct | 230079003 | Savory snack intake |
 | http://snomed.info/sct | 818990008 | Estimated oral intake of sugar sweetened drinks in 24 hours |
 | http://snomed.info/sct | 230084009 | Table salt intake |
+
+### Gemüse (Portionen/Tag)
+
+**Beschreibung für Fachpersonal:**
+
+Bei diesem Gesundheitsindikator werden die konsumierten Portionen an Gemüse abgefragt.
+
+
+**Definition:** „Bei den österreichischen Ernährungsempfehlungen handelt es sich um sogenannte lebensmittelbasierte Ernährungsempfehlungen (Food-Based Dietary Guidelines, FBDG), die anhand von Lebensmittelgruppen die optimale Zusammenstellung einer gesunden Ernährung darstellen. Die aktuelle Version, dargestellt in Form einer Ernährungspyramide, berücksichtigt evidenzbasierte Empfehlungen zur Nährstoffzufuhr und Erkenntnisse zur Prävention ernährungsbedingter Krankheiten“ (BMASGPK, 2026b).
+ 
+
+[![](/media/Ern%C3%A4hrungspyramide%20mit%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (mit Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)[![](/media/Ern%C3%A4hungspyramide%20ohne%20Fisch%20und%20Fleisch.png "Die Österreichische Ernährungspyramide (ohne Fisch und Fleisch)")](https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html)
+
+**Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
+
+**Information für Bevölkerung:**
+
+„Eine ausgewogene und bedarfsgerechte Ernährung trägt entscheidend zu Ihrer Gesundheit und Ihrem Wohlbefinden bei. Dabei kommt es vor allem auf die Verhältnisse von Lebensmitteln an. Die österreichischen Ernährungspyramiden veranschaulichen die aktuellen Empfehlungen mit Fisch und Fleisch sowie ohne Fisch und Fleisch.“ (AGES, n.d.)
+
+**Empfehlung:** Essen Sie täglich 5 Portionen Gemüse und Obst. Eine Portion entspricht dabei einer geballten Faust. Essen Sie viele unterschiedliche Sorten Obst und Gemüse und möglichst bunt. Das Gemüse soll zum Teil roh sein (z. B. Salat). Ideal sind 3 Portionen Gemüse und 2 Portionen Obst.
+
+Gemüse: Wie oft: täglich; wie viel: 3 Portionen; 1 Portion = Eine geballte Faust 
+
+In Gemüse und Obst sind sehr viele Vitamine, Mineralstoffe und sekundäre Pflanzenstoffe. Essen Sie täglich 5 Portionen Gemüse und Obst. Am besten ist es, wenn Sie 3 Portionen Gemüse und 2 Portionen Obst essen.
+
+Dafür gibt es eine Regel: Eine geballte Faust ist 1 Portion Gemüse oder Obst. Das Gemüse soll zum Teil roh sein (z.B. Salat).
+
+Wenn Sie Gemüse oder Obst kaufen, achten Sie darauf:
+
+- Was gibt es in Ihrer Region? 
+Also in der Nähe Ihres Wohnortes.
+- Was passt zur Saison?
+Kaufen Sie Produkte, die zum Kaufzeitpunkt in der Region wachsen.
+
+Man soll zum Beispiel im Winter keine Erdbeeren essen, weil Erdbeeren im Winter nicht bei uns wachsen.
+
+Wenn Sie viele unterschiedliche Sorten Obst und Gemüse und möglichst bunt essen, ist das gut. Bunt essen bedeutet, dass Sie Obst und Gemüse in den unterschiedlichsten Farben essen (BMASGPK, 2026b).
+
+**Tipp** Im Winter, wenn das Angebot an Frischgemüse eingeschränkt ist, stellt Tiefkühlgemüse eine gute Alternative dar. Achten Sie beim Kauf von tiefgekühltem Gemüse darauf, dass in dem Produkt keine fettreichen Saucen enthalten sind. Essen Sie das Gemüse zum Teil roh (z. B. in Form von Salaten). Kochen Sie Gemüse nur kurz und halten Sie gekochtes Gemüse nur kurz warm, so bleiben Nährstoffe und der natürliche Geschmack erhalten. Gemüse und Obst idealerweise in jede Hauptmahlzeit einbauen und als Zwischenmahlzeit genießen. Beachten Sie bei der Auswahl der Gemüse- und Obstsorten das saisonale und regionale Angebot. Je bunter und vielfältiger die Auswahl, desto besser." (empfehlung.at, n.d.)
+
+**Verifizierte Gesundheitsinformation:**
+- [Ernährungsempfehlungen: Obst und Gemüse](https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/)
+- [DGEM-Leitlinien](https://www.dgem.de/leitlinien)
+- [AWMF-Leitlinien Ernährungsmedizin](https://register.awmf.org/de/leitlinien/aktuelle-leitlinien/fachgesellschaft/073)
+- [Österreichische Ernährungspyramide](https://ernaehrungsempfehlung.at/empfehlungen/#mit-fisch-und-fleisch)
+- [Rezepte zum Nachkochen](https://ernaehrungsempfehlung.at/rezepte-zum-nachkochen/)
+- [Fragen und Antworten rund um die Ernährungsempfehlungen](https://ernaehrungsempfehlung.at/wichtig-zu-wissen/)
+- [FGÖ-Ernährungsbroschüre 2025](https://fgoe.org/sites/fgoe.org/files/2025-01/fgoe_ernaehrungsbroschuere_2025_bfrei.pdf)
+- [Gesunde Ernährung (Gesundheitsfonds Steiermark)](https://gesundheitsfonds-steiermark.at/gesunde-ernaehrung/)
+
+#### Messinstrumente
+
+**Messinstrument 1** — Questionnaire · manual (self-reported)
+- **Einheit:** Portionen Gemüse pro Tag
+- **Datenformat:** DH1 und DH3: Kategoriell DH2 und DH4: Angabe Protionen (ganze Zahl)
+- **Wertebereich:** DH3: kategoriell (5 Auswahlmöglichkeiten)
+DH4: 1-99 (bei halben Portionen aufrunden)
+- **Erfassungsfrequenz:** 1x pro Jahr
+- **Empfohlene Monitoringfrequenz:** Optimum: alle 3 Monate
+- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
+- **FHIR IG Status:** draft
+- **Sunburst-Chart Status:** draft
+
+**Spezifische Normen:**
+- ≥ 3 Portionen Gemüse/Tag (AGES, n.d.)
+Man könnte die durchschnittlichen Portionen pro Tag berechnen.
+
+**Scoring-Algorithmus:** nicht zutreffend
+
+**Quellen:**
+- [Subjektiv – ATHIS: Gemüse](https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html)
+
+**Terminologiecodes:**
+
+| System | Code | Bezeichnung |
+|---|---|---|
+| http://loinc.org | 80459-1 | Vegetable servings 24 hour Estimated |
+| http://snomed.info/sct | 789334009 | Estimated intake of vegetable servings in 24 hours |
+| http://snomed.info/sct | 226448008 | Vegetable intake |
+| http://snomed.info/sct | 364395008 | Dietary intake |
 
 ---
 
@@ -3353,5 +3353,6 @@ _Änderungen seit Version v0.1.30-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-12-14 | Thomas Truskaller |
 | 2026-12-14 | Theresa Weitlaner |
 | 2026-12-14 | M13na |

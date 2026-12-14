@@ -19,13 +19,13 @@ _Version: 0.1.30-test | Generated: 2026-12-14_
   - [Dairy products (portions/day)](#dairy-products-portionsday)
   - [eggs](#eggs)
   - [Fish (portions/week)](#fish-portionsweek)
-  - [Vegetable consumption (portions/day)](#vegetable-consumption-portionsday)
+  - [Fruit consumption (portions/day)](#fruit-consumption-portionsday)
   - [Legumes (portions/week)](#legumes-portionsweek)
   - [Meat (portions/week)](#meat-portionsweek)
   - [Non-alcoholic, unsweetened drinks (glasses/day)](#non-alcoholic-unsweetened-drinks-glassesday)
-  - [Fruit consumption (portions/day)](#fruit-consumption-portionsday)
   - [Oils, fats, nuts, and seeds (portions/day)](#oils-fats-nuts-and-seeds-portionsday)
   - [Consumption of sugary and salty foods (portions/week)](#consumption-of-sugary-and-salty-foods-portionsweek)
+  - [Vegetable consumption (portions/day)](#vegetable-consumption-portionsday)
 - [Physical Activity](#physical-activity)
   - [Moderate and vigorous endurance-oriented activity (minutes/week)](#moderate-and-vigorous-endurance-oriented-activity-minutesweek)
   - [Walking (steps/day)](#walking-stepsday)
@@ -359,28 +359,21 @@ Homepage geht grad nicht soll von dem kopiert werden.
 | http://snomed.info/sct | 226441002 | Fish intake |
 | http://snomed.info/sct | 364395008 | Dietary intake |
 
-### Vegetable consumption (portions/day)
+### Fruit consumption (portions/day)
 
 **Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Verified Health Information:**
-- [https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/](https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/)
-- [https://www.dgem.de/leitlinien](https://www.dgem.de/leitlinien)
-- [https://register.awmf.org/de/leitlinien/aktuelle-leitlinien/fachgesellschaft/073](https://register.awmf.org/de/leitlinien/aktuelle-leitlinien/fachgesellschaft/073)
-- [https://ernaehrungsempfehlung.at/empfehlungen/#mit-fisch-und-fleisch](https://ernaehrungsempfehlung.at/empfehlungen/#mit-fisch-und-fleisch)
-- [https://ernaehrungsempfehlung.at/rezepte-zum-nachkochen/](https://ernaehrungsempfehlung.at/rezepte-zum-nachkochen/)
-- [https://ernaehrungsempfehlung.at/wichtig-zu-wissen/](https://ernaehrungsempfehlung.at/wichtig-zu-wissen/)
-- [https://fgoe.org/sites/fgoe.org/files/2025-01/fgoe_ernaehrungsbroschuere_2025_bfrei.pdf](https://fgoe.org/sites/fgoe.org/files/2025-01/fgoe_ernaehrungsbroschuere_2025_bfrei.pdf)
-- [https://gesundheitsfonds-steiermark.at/gesunde-ernaehrung/](https://gesundheitsfonds-steiermark.at/gesunde-ernaehrung/)
+- []()
 
 #### Measurement Instruments
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
-- **Range of Values:** DH3: kategoriell (5 Auswahlmöglichkeiten)
-DH4: 1-99 (bei halben Portionen aufrunden)
+- **Range of Values:** DH1: kategoriell (5 Auswahlmöglichkeiten)
+DH2: 1-99 (bei halben Portionen aufrunden)
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
+- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
@@ -391,9 +384,9 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 
 | System | Code | Display |
 |---|---|---|
-| http://loinc.org | 80459-1 |  |
-| http://snomed.info/sct | 789334009 |  |
-| http://snomed.info/sct | 226448008 |  |
+| http://loinc.org | 80457-5 |  |
+| http://snomed.info/sct | 787758000 |  |
+| http://snomed.info/sct | 226452008 |  |
 | http://snomed.info/sct | 364395008 |  |
 
 ### Legumes (portions/week)
@@ -475,36 +468,6 @@ DH4: 1-99 (bei halben Portionen aufrunden)
 | http://snomed.info/sct | 226354008 | Water intake |
 | http://snomed.info/sct | 251992000 | Fluid intake |
 
-### Fruit consumption (portions/day)
-
-**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
-
-**Verified Health Information:**
-- []()
-
-#### Measurement Instruments
-
-**Measurement Instrument 1** — Questionnaire · manual (self-reported)
-- **Range of Values:** DH1: kategoriell (5 Auswahlmöglichkeiten)
-DH2: 1-99 (bei halben Portionen aufrunden)
-- **Acquisition Frequency:** 1x per year
-- **Recommended Monitoring Frequency:** Optimum: every 3 months
-- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
-- **FHIR IG Status:** draft
-- **Sunburst Chart Status:** draft
-
-**Sources:**
-- https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html
-
-**Terminology Codes:**
-
-| System | Code | Display |
-|---|---|---|
-| http://loinc.org | 80457-5 |  |
-| http://snomed.info/sct | 787758000 |  |
-| http://snomed.info/sct | 226452008 |  |
-| http://snomed.info/sct | 364395008 |  |
-
 ### Oils, fats, nuts, and seeds (portions/day)
 
 **Disease Association:** Diabetes Mellitus Type 2
@@ -570,6 +533,43 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 | http://snomed.info/sct | 230079003 |  |
 | http://snomed.info/sct | 818990008 |  |
 | http://snomed.info/sct | 230084009 |  |
+
+### Vegetable consumption (portions/day)
+
+**Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
+
+**Verified Health Information:**
+- [https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/](https://ernaehrungsempfehlung.at/empfehlungen/obst-und-gemuese/)
+- [https://www.dgem.de/leitlinien](https://www.dgem.de/leitlinien)
+- [https://register.awmf.org/de/leitlinien/aktuelle-leitlinien/fachgesellschaft/073](https://register.awmf.org/de/leitlinien/aktuelle-leitlinien/fachgesellschaft/073)
+- [https://ernaehrungsempfehlung.at/empfehlungen/#mit-fisch-und-fleisch](https://ernaehrungsempfehlung.at/empfehlungen/#mit-fisch-und-fleisch)
+- [https://ernaehrungsempfehlung.at/rezepte-zum-nachkochen/](https://ernaehrungsempfehlung.at/rezepte-zum-nachkochen/)
+- [https://ernaehrungsempfehlung.at/wichtig-zu-wissen/](https://ernaehrungsempfehlung.at/wichtig-zu-wissen/)
+- [https://fgoe.org/sites/fgoe.org/files/2025-01/fgoe_ernaehrungsbroschuere_2025_bfrei.pdf](https://fgoe.org/sites/fgoe.org/files/2025-01/fgoe_ernaehrungsbroschuere_2025_bfrei.pdf)
+- [https://gesundheitsfonds-steiermark.at/gesunde-ernaehrung/](https://gesundheitsfonds-steiermark.at/gesunde-ernaehrung/)
+
+#### Measurement Instruments
+
+**Measurement Instrument 1** — Questionnaire · manual (self-reported)
+- **Range of Values:** DH3: kategoriell (5 Auswahlmöglichkeiten)
+DH4: 1-99 (bei halben Portionen aufrunden)
+- **Acquisition Frequency:** 1x per year
+- **Recommended Monitoring Frequency:** Optimum: every 3 months
+- **FHIR IG Link:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
+- **FHIR IG Status:** draft
+- **Sunburst Chart Status:** draft
+
+**Sources:**
+- https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html
+
+**Terminology Codes:**
+
+| System | Code | Display |
+|---|---|---|
+| http://loinc.org | 80459-1 |  |
+| http://snomed.info/sct | 789334009 |  |
+| http://snomed.info/sct | 226448008 |  |
+| http://snomed.info/sct | 364395008 |  |
 
 ---
 
@@ -1955,5 +1955,6 @@ _Changes since version v0.1.30-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-14 | Thomas Truskaller |
 | 2026-12-14 | Theresa Weitlaner |
 | 2026-12-14 | M13na |
