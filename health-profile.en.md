@@ -117,6 +117,12 @@ Optional: daily/weekly (numeric/metric variable)
 - **FHIR IG Status:** draft
 - **Sunburst Chart Status:** draft
 
+**Scoring Algorithm:** The FHIR Observation (LOINC 74013-4) estimates the average number of alcoholic drinks per calendar day over the past 12 months. Multiply the proportion of drinking days by the number of drinks on a typical drinking day and round to two decimal places.
+
+- **Drinking frequency:** daily/almost daily → 6.5/7. 5–6, 3–4 and 1–2 days per week → 5.5/7, 3.5/7 and 1.5/7, respectively. 2–3 days per month, once per month and less often → 30/365, 12/365 and 6/365, respectively.
+- **Drinks per drinking day:** use 1, 2 or 3 as reported. Use 4.5 for 4–5, 7.5 for 6–9, 12.5 for 10–15 and 16 for 16+.
+- **Special cases:** either non-drinker response gives 0. Missing or unknown frequency, or reported drinking with a missing, unknown or zero quantity, gives no numeric result.
+
 **Sources:**
 - https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html
 

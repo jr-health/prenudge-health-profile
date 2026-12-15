@@ -135,7 +135,11 @@ Optional: täglich/wöchentlich (numerische/metrische Variable)
 **Spezifische Normen:**
 - 0 Getränke pro Tag (World Health Organization, 2023)
 
-**Scoring-Algorithmus:** nicht zutreffend
+**Scoring-Algorithmus:** Die FHIR-Observation (LOINC 74013-4) schätzt die durchschnittliche Zahl alkoholischer Getränke pro Kalendertag in den letzten zwölf Monaten. Dazu wird der Anteil der Trinktage mit der Menge pro typischem Trinktag multipliziert und auf zwei Dezimalstellen gerundet.
+
+- **Trinkhäufigkeit:** täglich/fast täglich → 6,5/7. 5–6, 3–4 und 1–2 Tage pro Woche → 5,5/7, 3,5/7 bzw. 1,5/7. 2–3 Tage pro Monat, einmal pro Monat und seltener → 30/365, 12/365 bzw. 6/365.
+- **Menge pro Trinktag:** 1, 2 und 3 werden direkt übernommen. 4–5 → 4,5, 6–9 → 7,5, 10–15 → 12,5 und 16+ → 16.
+- **Sonderfälle:** Beide Nichttrinker-Antworten ergeben 0. Bei fehlender oder unbekannter Häufigkeit oder bei einer Trinkhäufigkeit mit fehlender, unbekannter oder als 0 angegebener Menge wird kein Zahlenwert ausgegeben.
 
 **Quellen:**
 - [Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)](https://www.sozialministerium.gv.at/Themen/Gesundheit/Gesundheitssystem/Gesundheitsberichte/%C3%96sterreichische-Gesundheitsbefragung-2014-(ATHIS).html)

@@ -1,8 +1,8 @@
 {
   "version": "0.1.35-test",
-  "generated": "2026-12-15T14:56:10.491128+00:00",
+  "generated": "2026-12-15T15:29:27.334663+00:00",
   "scope": "combined",
-  "commit": "3a1b96e9d18a192b68c435e8745e951da0120ca6",
+  "commit": "e3b8b4cc94fef1f8ecbd14c5591a4c3e528e2b44",
   "activity": {
     "since": "v0.1.35-test",
     "entries": [
@@ -348,7 +348,7 @@
                         "specific-norm": "0 Getränke pro Tag (World Health Organization, 2023)"
                       }
                     ],
-                    "scoring-algorithm": "nicht zutreffend",
+                    "scoring-algorithm": "Die FHIR-Observation (LOINC 74013-4) schätzt die durchschnittliche Zahl alkoholischer Getränke pro Kalendertag in den letzten zwölf Monaten. Dazu wird der Anteil der Trinktage mit der Menge pro typischem Trinktag multipliziert und auf zwei Dezimalstellen gerundet.\n\n- **Trinkhäufigkeit:** täglich/fast täglich → 6,5/7. 5–6, 3–4 und 1–2 Tage pro Woche → 5,5/7, 3,5/7 bzw. 1,5/7. 2–3 Tage pro Monat, einmal pro Monat und seltener → 30/365, 12/365 bzw. 6/365.\n- **Menge pro Trinktag:** 1, 2 und 3 werden direkt übernommen. 4–5 → 4,5, 6–9 → 7,5, 10–15 → 12,5 und 16+ → 16.\n- **Sonderfälle:** Beide Nichttrinker-Antworten ergeben 0. Bei fehlender oder unbekannter Häufigkeit oder bei einer Trinkhäufigkeit mit fehlender, unbekannter oder als 0 angegebener Menge wird kein Zahlenwert ausgegeben.",
                     "sources": [
                       {
                         "source-description": "Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)",
@@ -613,6 +613,7 @@
                     "acquisition-frequency": "every 6 months",
                     "recommended-monitoring-frequency": "2x per year (categorical), thereafter only ask about changes\nOptional: daily/weekly (numeric/metric variable)",
                     "norms": [],
+                    "scoring-algorithm": "The FHIR Observation (LOINC 74013-4) estimates the average number of alcoholic drinks per calendar day over the past 12 months. Multiply the proportion of drinking days by the number of drinks on a typical drinking day and round to two decimal places.\n\n- **Drinking frequency:** daily/almost daily → 6.5/7. 5–6, 3–4 and 1–2 days per week → 5.5/7, 3.5/7 and 1.5/7, respectively. 2–3 days per month, once per month and less often → 30/365, 12/365 and 6/365, respectively.\n- **Drinks per drinking day:** use 1, 2 or 3 as reported. Use 4.5 for 4–5, 7.5 for 6–9, 12.5 for 10–15 and 16 for 16+.\n- **Special cases:** either non-drinker response gives 0. Missing or unknown frequency, or reported drinking with a missing, unknown or zero quantity, gives no numeric result.",
                     "sources": [
                       {
                         "source-description": "",
