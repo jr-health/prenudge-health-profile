@@ -77,6 +77,7 @@ _Version: 0.1.35-test | Generiert: 2026-12-15_
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
 - [Literaturverzeichnis](#literaturverzeichnis)
+- [Bearbeitungshistorie](#bearbeitungshistorie)
 
 ---
 
@@ -197,7 +198,10 @@ Dieser Gesundheitsindikator zeigt den Body-Mass-Index, welcher auf Basis der sel
 „Der Body-Mass-Index (BMI) wird benutzt, um das Körpergewicht eines Menschen einzuordnen. Der BMI errechnet sich aus der Körpergröße im Verhältnis zum Körpergewicht (IQWiG, 2022b): Gewicht in Kilogramm / (Körpergröße in Metern x Körpergröße in Metern)
 
 **Verifizierte Gesundheitsinformation:**
-- [Was sagt der Body-Mass-Index über die Gesundheit aus?](https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html) _(Zielgruppe: Laymen / citizens)_
+- [Was sagt der Body-Mass-Index über die Gesundheit aus? (gesundheitsinformation.de)](https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html) _(Zielgruppe: Laymen / citizens)_
+- [Body-Mass-Index (gesundheitsinformation.de)](https://www.gesundheitsinformation.de/glossar/body-mass-index.html)
+- [Definitions, Classification, and Epidemiology of Obesity](https://pubmed.ncbi.nlm.nih.gov/25905390/)
+- [Was sagt der Body-Mass-Index über die Gesundheit aus? (gesundheitsinformation.de)](https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html)
 
 #### Messinstrumente
 
@@ -3333,7 +3337,11 @@ IQWIG. 2023b. Wie wirkt Alkohol - und wie schnell wird er abgebaut? [Online]. Av
 
 IQWIG. 2024. Was ist "normaler" Schlaf? [Online]. Available: <https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html> [Accessed 11.06.2026].
 
+IQWIG. n.d. Body-Mass-Index [Online]. Available: <https://www.gesundheitsinformation.de/glossar/body-mass-index.html> [Accessed 11.06.2026].
+
 ÖGK 2025. Wie geht es mir? Psychische Gesundheit. Wien: Österreichische Gesundheitskasse.
+
+PURNELL, J. Q. 2000. Definitions, Classification, and Epidemiology of Obesity. In: FEINGOLD, K. R., ADLER, R. A., AHMED, S. F., ANAWALT, B., BLACKMAN, M. R., CHROUSOS, G., CORPAS, E., DE HERDER, W. W., DHATARIYA, K., DUNGAN, K., HAMILTON, E., HOFLAND, J., JAN DE BEUR, S., KALRA, S., KALTSAS, G., KAPOOR, N., KIM, M., KOCH, C., KOPP, P., KORBONITS, M., KOVACS, C. S., KUOHUNG, W., LAFERRÈRE, B., LEVY, M., MCGEE, E. A., MCLACHLAN, R., MUZUMDAR, R., PURNELL, J., REY, R., SAHAY, R., SHAH, A. S., SPERLING, M. A., STRATAKIS, C. A., TRENCE, D. L. & WILSON, D. P. (eds.) Endotext. South Dartmouth (MA): MDText.com, Inc.
 
 RKI 2009. Gesundheitsfragebogen 19 bis 64 Jahre, Studie zur Gesundheit Erwachsener in Deutschland (DEGS). Berlin: Robert Koch Institut.
 
@@ -3354,3 +3362,11 @@ WORLD HEALTH ORGANIZATION. 2023. No level of alcohol consumption is safe for our
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Bearbeitungshistorie
+
+_Änderungen seit Version v0.1.35-test:_
+
+| Datum | Bearbeiter |
+|---|---|
+| 2026-12-15 | M13na |

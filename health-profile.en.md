@@ -77,6 +77,7 @@ _Version: 0.1.35-test | Generated: 2026-12-15_
   - [Impairment of employment](#impairment-of-employment)
   - [Work ability (Score)](#work-ability-score)
 - [References](#references)
+- [Edit History](#edit-history)
 
 ---
 
@@ -152,6 +153,9 @@ Optional: daily/weekly (numeric/metric variable)
 
 **Verified Health Information:**
 - [https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html](https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html) _(Audience: Laymen / citizens)_
+- [https://www.gesundheitsinformation.de/glossar/body-mass-index.html](https://www.gesundheitsinformation.de/glossar/body-mass-index.html)
+- [https://pubmed.ncbi.nlm.nih.gov/25905390/](https://pubmed.ncbi.nlm.nih.gov/25905390/)
+- [https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html](https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html)
 
 #### Measurement Instruments
 
@@ -1935,7 +1939,11 @@ IQWIG. 2023b. Wie wirkt Alkohol - und wie schnell wird er abgebaut? [Online]. Av
 
 IQWIG. 2024. Was ist "normaler" Schlaf? [Online]. Available: <https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html> [Accessed 11.06.2026].
 
+IQWIG. n.d. Body-Mass-Index [Online]. Available: <https://www.gesundheitsinformation.de/glossar/body-mass-index.html> [Accessed 11.06.2026].
+
 ÖGK 2025. Wie geht es mir? Psychische Gesundheit. Wien: Österreichische Gesundheitskasse.
+
+PURNELL, J. Q. 2000. Definitions, Classification, and Epidemiology of Obesity. In: FEINGOLD, K. R., ADLER, R. A., AHMED, S. F., ANAWALT, B., BLACKMAN, M. R., CHROUSOS, G., CORPAS, E., DE HERDER, W. W., DHATARIYA, K., DUNGAN, K., HAMILTON, E., HOFLAND, J., JAN DE BEUR, S., KALRA, S., KALTSAS, G., KAPOOR, N., KIM, M., KOCH, C., KOPP, P., KORBONITS, M., KOVACS, C. S., KUOHUNG, W., LAFERRÈRE, B., LEVY, M., MCGEE, E. A., MCLACHLAN, R., MUZUMDAR, R., PURNELL, J., REY, R., SAHAY, R., SHAH, A. S., SPERLING, M. A., STRATAKIS, C. A., TRENCE, D. L. & WILSON, D. P. (eds.) Endotext. South Dartmouth (MA): MDText.com, Inc.
 
 RKI 2009. Gesundheitsfragebogen 19 bis 64 Jahre, Studie zur Gesundheit Erwachsener in Deutschland (DEGS). Berlin: Robert Koch Institut.
 
@@ -1956,3 +1964,11 @@ WORLD HEALTH ORGANIZATION. 2023. No level of alcohol consumption is safe for our
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Edit History
+
+_Changes since version v0.1.35-test:_
+
+| Date | Author |
+|---|---|
+| 2026-12-15 | M13na |
