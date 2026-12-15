@@ -3388,6 +3388,6 @@ _Änderungen seit Version v0.1.35-test:_
 
 | Datum | Bearbeiter |
 |---|---|
-| 2026-12-15 | Thomas Truskaller |
 | 2026-12-15 | Philip Stampfer |
+| 2026-12-15 | Thomas Truskaller |
 | 2026-12-15 | M13na |

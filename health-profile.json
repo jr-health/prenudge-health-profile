@@ -1,18 +1,18 @@
 {
   "version": "0.1.35-test",
-  "generated": "2026-12-15T14:42:46.978218+00:00",
+  "generated": "2026-12-15T14:56:10.491128+00:00",
   "scope": "combined",
-  "commit": "99e33b681f8c8f50a8111dd4bcfb4111787c7747",
+  "commit": "3a1b96e9d18a192b68c435e8745e951da0120ca6",
   "activity": {
     "since": "v0.1.35-test",
     "entries": [
       {
         "date": "2026-12-15",
-        "author": "Thomas Truskaller"
+        "author": "Philip Stampfer"
       },
       {
         "date": "2026-12-15",
-        "author": "Philip Stampfer"
+        "author": "Thomas Truskaller"
       },
       {
         "date": "2026-12-15",
@@ -6047,7 +6047,7 @@
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
-                    "device": "Athis; 2026",
+                    "device": "Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)",
                     "licence-required": false,
                     "licence-link": "",
                     "specific-questions": "**Wie oft fühlten Sie sich im Verlauf der letzten 2 Wochen durch folgende Beschwerden beeinträchtigt? Müdigkeit oder das Gefühl, wenig Energie**\n\n_Antwortmöglichkeit:_ 1) Nie; 2) An manchen Tagen; 3) An mehr als der Hälfte der Tage; 4) Beinahe jeden Tag",
@@ -12339,7 +12339,7 @@
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
-                    "device": "Statistik Austria. ATHIS 2025.",
+                    "device": "Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)",
                     "specific-questions": "**Welche Beschreibung passt am besten:**\n\nAntwortmöglichkeit: 1) In Ausbildung (Schüler:in, Student:in, Lehrling); 2) Erwerbstätig (selbstständig oder unselbstständig); 3) In Pension / Ruhestand; 4) Dauerhaft erwerbsunfähig; 5) Arbeitslos; 6) Haushaltsführend (z. B. in Elternkarenz oder Hausfrau/-mann)\n\nFalls sie erwerbstätig sind: Arbeiten Sie vollzeit oder teilzeit?\n\n1\\) vollzeit; 2) teilzeit",
                     "unit": "",
                     "data-format": "Frage 1) kategoriell\nFrage 2) dichotom",
