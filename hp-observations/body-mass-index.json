@@ -10,13 +10,34 @@
     "citizen-info": "„Der Body-Mass-Index (BMI) wird benutzt, um das Körpergewicht eines Menschen einzuordnen. Der BMI errechnet sich aus der Körpergröße im Verhältnis zum Körpergewicht (IQWiG, 2022b): Gewicht in Kilogramm / (Körpergröße in Metern x Körpergröße in Metern)",
     "verified-health-links": [
       {
-        "title": "Was sagt der Body-Mass-Index über die Gesundheit aus?",
+        "title": "Was sagt der Body-Mass-Index über die Gesundheit aus? (gesundheitsinformation.de)",
         "url": "https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html",
         "audience": [
           "Laymen / citizens"
         ],
         "note": "",
-        "reference": "IQWIG. 2022b. Was sagt der Body-Mass-Index über die Gesundheit aus? [Online]. Available: [URL] [Accessed 11.06.2026]."
+        "reference": ""
+      },
+      {
+        "title": "Body-Mass-Index (gesundheitsinformation.de)",
+        "url": "https://www.gesundheitsinformation.de/glossar/body-mass-index.html",
+        "audience": [],
+        "note": "",
+        "reference": "IQWIG. n.d. Body-Mass-Index [Online]. Available: https://www.gesundheitsinformation.de/glossar/body-mass-index.html [Accessed 11.06.2026]."
+      },
+      {
+        "title": "Definitions, Classification, and Epidemiology of Obesity",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25905390/",
+        "audience": [],
+        "note": "",
+        "reference": "PURNELL, J. Q. 2000. Definitions, Classification, and Epidemiology of Obesity. In: FEINGOLD, K. R., ADLER, R. A., AHMED, S. F., ANAWALT, B., BLACKMAN, M. R., CHROUSOS, G., CORPAS, E., DE HERDER, W. W., DHATARIYA, K., DUNGAN, K., HAMILTON, E., HOFLAND, J., JAN DE BEUR, S., KALRA, S., KALTSAS, G., KAPOOR, N., KIM, M., KOCH, C., KOPP, P., KORBONITS, M., KOVACS, C. S., KUOHUNG, W., LAFERRÈRE, B., LEVY, M., MCGEE, E. A., MCLACHLAN, R., MUZUMDAR, R., PURNELL, J., REY, R., SAHAY, R., SHAH, A. S., SPERLING, M. A., STRATAKIS, C. A., TRENCE, D. L. & WILSON, D. P. (eds.) Endotext. South Dartmouth (MA): MDText.com, Inc."
+      },
+      {
+        "title": "Was sagt der Body-Mass-Index über die Gesundheit aus? (gesundheitsinformation.de)",
+        "url": "https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html",
+        "audience": [],
+        "note": "",
+        "reference": "IQWIG. 2022b. Was sagt der Body-Mass-Index über die Gesundheit aus? [Online]. Available: https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html [Accessed 11.06.2026]."
       }
     ],
     "population": "erwachsene Allgemeinbevölkerung",
@@ -129,7 +150,28 @@
           "Laymen / citizens"
         ],
         "note": "",
-        "reference": "IQWIG. 2022b. Was sagt der Body-Mass-Index über die Gesundheit aus? [Online]. Available: [URL] [Accessed 11.06.2026]."
+        "reference": ""
+      },
+      {
+        "title": "",
+        "url": "https://www.gesundheitsinformation.de/glossar/body-mass-index.html",
+        "audience": [],
+        "note": "",
+        "reference": "IQWIG. n.d. Body-Mass-Index [Online]. Available: https://www.gesundheitsinformation.de/glossar/body-mass-index.html [Accessed 11.06.2026]."
+      },
+      {
+        "title": "",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25905390/",
+        "audience": [],
+        "note": "",
+        "reference": "PURNELL, J. Q. 2000. Definitions, Classification, and Epidemiology of Obesity. In: FEINGOLD, K. R., ADLER, R. A., AHMED, S. F., ANAWALT, B., BLACKMAN, M. R., CHROUSOS, G., CORPAS, E., DE HERDER, W. W., DHATARIYA, K., DUNGAN, K., HAMILTON, E., HOFLAND, J., JAN DE BEUR, S., KALRA, S., KALTSAS, G., KAPOOR, N., KIM, M., KOCH, C., KOPP, P., KORBONITS, M., KOVACS, C. S., KUOHUNG, W., LAFERRÈRE, B., LEVY, M., MCGEE, E. A., MCLACHLAN, R., MUZUMDAR, R., PURNELL, J., REY, R., SAHAY, R., SHAH, A. S., SPERLING, M. A., STRATAKIS, C. A., TRENCE, D. L. & WILSON, D. P. (eds.) Endotext. South Dartmouth (MA): MDText.com, Inc."
+      },
+      {
+        "title": "",
+        "url": "https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html",
+        "audience": [],
+        "note": "",
+        "reference": "IQWIG. 2022b. Was sagt der Body-Mass-Index über die Gesundheit aus? [Online]. Available: https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html [Accessed 11.06.2026]."
       }
     ],
     "population": "",
