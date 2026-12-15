@@ -18,7 +18,7 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
-        "device": "Athis; 2026",
+        "device": "Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)",
         "licence-required": false,
         "licence-link": "",
         "specific-questions": "**Wie oft fühlten Sie sich im Verlauf der letzten 2 Wochen durch folgende Beschwerden beeinträchtigt? Müdigkeit oder das Gefühl, wenig Energie**\n\n_Antwortmöglichkeit:_ 1) Nie; 2) An manchen Tagen; 3) An mehr als der Hälfte der Tage; 4) Beinahe jeden Tag",

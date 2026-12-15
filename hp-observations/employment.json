@@ -17,7 +17,7 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
-        "device": "Statistik Austria. ATHIS 2025.",
+        "device": "Austrian Health Interview Survey (ATHIS) (Statistik Austria, 2025)",
         "specific-questions": "**Welche Beschreibung passt am besten:**\n\nAntwortmöglichkeit: 1) In Ausbildung (Schüler:in, Student:in, Lehrling); 2) Erwerbstätig (selbstständig oder unselbstständig); 3) In Pension / Ruhestand; 4) Dauerhaft erwerbsunfähig; 5) Arbeitslos; 6) Haushaltsführend (z. B. in Elternkarenz oder Hausfrau/-mann)\n\nFalls sie erwerbstätig sind: Arbeiten Sie vollzeit oder teilzeit?\n\n1\\) vollzeit; 2) teilzeit",
         "unit": "",
         "data-format": "Frage 1) kategoriell\nFrage 2) dichotom",
