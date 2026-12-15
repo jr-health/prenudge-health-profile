@@ -77,6 +77,7 @@ _Version: 0.1.34-test | Generated: 2026-12-15_
   - [Impairment of employment](#impairment-of-employment)
   - [Work ability (Score)](#work-ability-score)
 - [References](#references)
+- [Edit History](#edit-history)
 
 ---
 
@@ -1956,3 +1957,11 @@ WORLD HEALTH ORGANIZATION. 2023. No level of alcohol consumption is safe for our
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Edit History
+
+_Changes since version v0.1.34-test:_
+
+| Date | Author |
+|---|---|
+| 2026-12-15 | Thomas Truskaller |
