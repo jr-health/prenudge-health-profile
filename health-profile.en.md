@@ -101,6 +101,10 @@ _Version: 0.1.33-test | Generated: 2026-12-15_
 - [https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html](https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html) _(Audience: Laymen / citizens)_
 - [https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html](https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html) _(Audience: Laymen / citizens)_
 - [https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health) _(Audience: Healthcare professionals)_
+- []()
+- []()
+- []()
+- []()
 
 #### Measurement Instruments
 
@@ -1926,6 +1930,10 @@ IQWIG. 2022a. Rauchen [Online]. Available: <https://www.gesundheitsinformation.d
 
 IQWIG. 2022b. Was sagt der Body-Mass-Index über die Gesundheit aus? [Online]. Available: <https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html> [Accessed 11.06.2026].
 
+IQWIG. 2023a. Alkohol [Online]. Available: <https://www.gesundheitsinformation.de/alkohol.html> [Accessed 11.06.2026].
+
+IQWIG. 2023b. Wie wirkt Alkohol - und wie schnell wird er abgebaut? [Online]. Available: <https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html> [Accessed 11.06.2026].
+
 IQWIG. 2024. Was ist "normaler" Schlaf? [Online]. Available: <https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html> [Accessed 11.06.2026].
 
 ÖGK 2025. Wie geht es mir? Psychische Gesundheit. Wien: Österreichische Gesundheitskasse.
@@ -1943,6 +1951,8 @@ WHO 1996. WHOQOL-BREF: Introduction, administration, scoring and generic version
 WORLD HEALTH ORGANIZATION 1998. WHOQOL User Manual. Geneva: World Health Organization.
 
 WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentary behaviour, Licence: CC BY-NC-SA 3.0 IGO. Geneva: World Health Organization.
+
+WORLD HEALTH ORGANIZATION. 2023. No level of alcohol consumption is safe for our health [Online]. Available: <https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health> [Accessed 11.06.2026].
 
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
