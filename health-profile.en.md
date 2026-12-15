@@ -1,6 +1,6 @@
 # PreNUDGE Health Profile — Metadata
 
-_Version: 0.1.33-test | Generated: 2026-12-14_
+_Version: 0.1.33-test | Generated: 2026-12-15_
 
 ---
 
@@ -77,6 +77,7 @@ _Version: 0.1.33-test | Generated: 2026-12-14_
   - [Impairment of employment](#impairment-of-employment)
   - [Work ability (Score)](#work-ability-score)
 - [References](#references)
+- [Edit History](#edit-history)
 
 ---
 
@@ -89,17 +90,16 @@ _Version: 0.1.33-test | Generated: 2026-12-14_
 **Disease Association:** Diabetes Mellitus Type 2, Colorectal Cancer, Depression
 
 **Verified Health Information:**
-- [https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf](https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf) _(Audience: Healthcare professionals)_
 - [https://alkoholleitlinie.de/](https://alkoholleitlinie.de/) _(Audience: Healthcare professionals)_
+- [https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf](https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf) _(Audience: Healthcare professionals)_
 - [https://www.dhs.de/](https://www.dhs.de/) _(Audience: Healthcare professionals)_
 - [https://www.dg-sucht.de/](https://www.dg-sucht.de/) _(Audience: Healthcare professionals)_
-- [Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)]() _(Audience: Laymen / citizens)_
+- [Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)](https://broschuerenservice.sozialministerium.gv.at/Home/Download?publicationId=481) _(Audience: Laymen / citizens)_
 - [https://gesundheitsfonds-steiermark.at/alkoholpraevention/](https://gesundheitsfonds-steiermark.at/alkoholpraevention/) _(Audience: Laymen / citizens)_
 - [https://www.gesundheitsinformation.de/alkohol.html](https://www.gesundheitsinformation.de/alkohol.html) _(Audience: Laymen / citizens)_
 - [https://www.gesundheitsinformation.de/acht-fakten-ueber-alkohol.html](https://www.gesundheitsinformation.de/acht-fakten-ueber-alkohol.html) _(Audience: Laymen / citizens)_
 - [https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html](https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html) _(Audience: Laymen / citizens)_
 - [https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html](https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html) _(Audience: Laymen / citizens)_
-- [https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html](https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html) _(Audience: Laymen / citizens)_
 - [https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health) _(Audience: Healthcare professionals)_
 
 #### Measurement Instruments
@@ -1926,10 +1926,6 @@ IQWIG. 2022a. Rauchen [Online]. Available: <https://www.gesundheitsinformation.d
 
 IQWIG. 2022b. Was sagt der Body-Mass-Index über die Gesundheit aus? [Online]. Available: <https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html> [Accessed 11.06.2026].
 
-IQWIG. 2023a. Alkohol [Online]. Available: <https://www.gesundheitsinformation.de/alkohol.html> [Accessed 11.06.2026].
-
-IQWIG. 2023b. Wie wirkt Alkohol - und wie schnell wird er abgebaut? [Online]. Available: <https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html> [Accessed 11.06.2026].
-
 IQWIG. 2024. Was ist "normaler" Schlaf? [Online]. Available: <https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html> [Accessed 11.06.2026].
 
 ÖGK 2025. Wie geht es mir? Psychische Gesundheit. Wien: Österreichische Gesundheitskasse.
@@ -1951,3 +1947,11 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Edit History
+
+_Changes since version v0.1.33-test:_
+
+| Date | Author |
+|---|---|
+| 2026-12-15 | M13na |

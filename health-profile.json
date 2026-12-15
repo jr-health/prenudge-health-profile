@@ -1,11 +1,16 @@
 {
   "version": "0.1.33-test",
-  "generated": "2026-12-14T21:27:30.212886+00:00",
+  "generated": "2026-12-15T09:17:37.553607+00:00",
   "scope": "combined",
-  "commit": "73c0430ceecc8349d138a25ee7bd7ae39c5417c6",
+  "commit": "2a7c8de0a32b6aa43d135d5fb198639b4558d71b",
   "activity": {
     "since": "v0.1.33-test",
-    "entries": []
+    "entries": [
+      {
+        "date": "2026-12-15",
+        "author": "M13na"
+      }
+    ]
   },
   "categories": [
     {
@@ -184,16 +189,7 @@
                 "citizen-info": "„Gesundheitliche Vorteile hat Alkohol nicht. Je mehr Alkohol man trinkt, desto schädlicher ist er“ (IQWiG, 2023a). „Alkohol gelangt über die Blutbahn bis in die Organe und das Gewebe. Dort erhöht er das Risiko für verschiedene Erkrankungen. Dazu gehören unter anderem Krebserkrankungen, Herz-Kreislauf-Erkrankungen und Erkrankungen des Stoffwechsels und der Verdauung, wie zum Beispiel Gicht und Entzündungen der Magenschleimhaut, Bauchspeicheldrüse und Leber“ (IQWiG, 2023b).",
                 "verified-health-links": [
                   {
-                    "title": "S3-Leitlinie alkoholbezogene Störungen",
-                    "url": "https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf",
-                    "audience": [
-                      "Healthcare professionals"
-                    ],
-                    "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
-                  },
-                  {
-                    "title": "Alkoholleitlinie",
+                    "title": "Alkoholleitlinie.de: Empfehlungen und Umsetzungstipps zu Screening, Diagnostik und Behandlung von alkoholbezogenen Störungen",
                     "url": "https://alkoholleitlinie.de/",
                     "audience": [
                       "Healthcare professionals"
@@ -202,7 +198,16 @@
                     "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
                   },
                   {
-                    "title": "Deutsche Hauptstelle für Suchtfragen",
+                    "title": "S3-Leitlinie: \"Screening, Diagnose und Behandlung alkoholbezogener Störungen\"",
+                    "url": "https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf",
+                    "audience": [
+                      "Healthcare professionals"
+                    ],
+                    "note": "",
+                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                  },
+                  {
+                    "title": "Deutsche Hauptstelle für Suchtfragen e.V.",
                     "url": "https://www.dhs.de/",
                     "audience": [
                       "Healthcare professionals"
@@ -211,7 +216,7 @@
                     "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
                   },
                   {
-                    "title": "Deutsche Gesellschaft für Suchtforschung",
+                    "title": "Deutsche Gesellschaft für Suchtforschung und Suchttherapie e.V.",
                     "url": "https://www.dg-sucht.de/",
                     "audience": [
                       "Healthcare professionals"
@@ -220,8 +225,8 @@
                     "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
                   },
                   {
-                    "title": "Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)",
-                    "url": "",
+                    "title": "Handbuch: Alkoholkonsum und mögliche Folgen",
+                    "url": "https://broschuerenservice.sozialministerium.gv.at/Home/Download?publicationId=481",
                     "audience": [
                       "Laymen / citizens"
                     ],
@@ -229,7 +234,7 @@
                     "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
                   },
                   {
-                    "title": "Alkoholprävention (Gesundheitsfonds Steiermark)",
+                    "title": "Steirischer Aktionsplan: Alkoholprävention (Gesundheitsfonds Steiermark)",
                     "url": "https://gesundheitsfonds-steiermark.at/alkoholpraevention/",
                     "audience": [
                       "Laymen / citizens"
@@ -238,16 +243,16 @@
                     "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
                   },
                   {
-                    "title": "gesundheitsinformation.de: Alkohol",
+                    "title": "Alkohol (gesundheitsinformation.de)",
                     "url": "https://www.gesundheitsinformation.de/alkohol.html",
                     "audience": [
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "IQWIG. 2023a. Alkohol [Online]. Available: [URL] [Accessed 11.06.2026]."
+                    "reference": ""
                   },
                   {
-                    "title": "gesundheitsinformation.de: Acht Fakten über Alkohol",
+                    "title": "Acht Fakten über Alkohol (gesundheitsinformation.de)",
                     "url": "https://www.gesundheitsinformation.de/acht-fakten-ueber-alkohol.html",
                     "audience": [
                       "Laymen / citizens"
@@ -256,40 +261,31 @@
                     "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
                   },
                   {
-                    "title": "gesundheitsinformation.de: Ab wann ist Alkohol schädlich?",
+                    "title": "Ab wann ist Alkohol schädlich? (gesundheitsinformation.de)",
                     "url": "https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html",
                     "audience": [
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
-                    "title": "gesundheitsinformation.de: Wie wirkt Alkohol?",
+                    "title": "Wie wirkt Alkohol - und wie schnell wird er abgebaut? (gesundheitsinformation.de)",
                     "url": "https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html",
                     "audience": [
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "IQWIG. 2023b. Wie wirkt Alkohol - und wie schnell wird er abgebaut? [Online]. Available: [URL] [Accessed 11.06.2026]."
+                    "reference": ""
                   },
                   {
-                    "title": "Sozialministerium: Alkohol",
-                    "url": "https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html",
-                    "audience": [
-                      "Laymen / citizens"
-                    ],
-                    "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
-                  },
-                  {
-                    "title": "WHO Empfehlungen",
+                    "title": "WHO Empfehlungen: \"No level of alcohol consumption is safe for our health\"",
                     "url": "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health",
                     "audience": [
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   }
                 ],
                 "population": "erwachsene Allgemeinbevölkerung",
@@ -436,7 +432,7 @@
                 "verified-health-links": [
                   {
                     "title": "",
-                    "url": "https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf",
+                    "url": "https://alkoholleitlinie.de/",
                     "audience": [
                       "Healthcare professionals"
                     ],
@@ -445,7 +441,7 @@
                   },
                   {
                     "title": "",
-                    "url": "https://alkoholleitlinie.de/",
+                    "url": "https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf",
                     "audience": [
                       "Healthcare professionals"
                     ],
@@ -472,7 +468,7 @@
                   },
                   {
                     "title": "Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)",
-                    "url": "",
+                    "url": "https://broschuerenservice.sozialministerium.gv.at/Home/Download?publicationId=481",
                     "audience": [
                       "Laymen / citizens"
                     ],
@@ -495,7 +491,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "IQWIG. 2023a. Alkohol [Online]. Available: [URL] [Accessed 11.06.2026]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -513,7 +509,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -522,16 +518,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "IQWIG. 2023b. Wie wirkt Alkohol - und wie schnell wird er abgebaut? [Online]. Available: [URL] [Accessed 11.06.2026]."
-                  },
-                  {
-                    "title": "",
-                    "url": "https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html",
-                    "audience": [
-                      "Laymen / citizens"
-                    ],
-                    "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -540,7 +527,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   }
                 ],
                 "population": "",

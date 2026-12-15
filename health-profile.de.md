@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Metadaten
 
-_Version: 0.1.33-test | Generiert: 2026-12-14_
+_Version: 0.1.33-test | Generiert: 2026-12-15_
 
 ---
 
@@ -77,6 +77,7 @@ _Version: 0.1.33-test | Generiert: 2026-12-14_
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
 - [Literaturverzeichnis](#literaturverzeichnis)
+- [Bearbeitungshistorie](#bearbeitungshistorie)
 
 ---
 
@@ -102,18 +103,17 @@ Dieser Gesundheitsindikator zeigt auf, wie häufig die Personen in den vergangen
 „Gesundheitliche Vorteile hat Alkohol nicht. Je mehr Alkohol man trinkt, desto schädlicher ist er“ (IQWiG, 2023a). „Alkohol gelangt über die Blutbahn bis in die Organe und das Gewebe. Dort erhöht er das Risiko für verschiedene Erkrankungen. Dazu gehören unter anderem Krebserkrankungen, Herz-Kreislauf-Erkrankungen und Erkrankungen des Stoffwechsels und der Verdauung, wie zum Beispiel Gicht und Entzündungen der Magenschleimhaut, Bauchspeicheldrüse und Leber“ (IQWiG, 2023b).
 
 **Verifizierte Gesundheitsinformation:**
-- [S3-Leitlinie alkoholbezogene Störungen](https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf) _(Zielgruppe: Healthcare professionals)_
-- [Alkoholleitlinie](https://alkoholleitlinie.de/) _(Zielgruppe: Healthcare professionals)_
-- [Deutsche Hauptstelle für Suchtfragen](https://www.dhs.de/) _(Zielgruppe: Healthcare professionals)_
-- [Deutsche Gesellschaft für Suchtforschung](https://www.dg-sucht.de/) _(Zielgruppe: Healthcare professionals)_
-- [Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)]() _(Zielgruppe: Laymen / citizens)_
-- [Alkoholprävention (Gesundheitsfonds Steiermark)](https://gesundheitsfonds-steiermark.at/alkoholpraevention/) _(Zielgruppe: Laymen / citizens)_
-- [gesundheitsinformation.de: Alkohol](https://www.gesundheitsinformation.de/alkohol.html) _(Zielgruppe: Laymen / citizens)_
-- [gesundheitsinformation.de: Acht Fakten über Alkohol](https://www.gesundheitsinformation.de/acht-fakten-ueber-alkohol.html) _(Zielgruppe: Laymen / citizens)_
-- [gesundheitsinformation.de: Ab wann ist Alkohol schädlich?](https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html) _(Zielgruppe: Laymen / citizens)_
-- [gesundheitsinformation.de: Wie wirkt Alkohol?](https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html) _(Zielgruppe: Laymen / citizens)_
-- [Sozialministerium: Alkohol](https://www.sozialministerium.gv.at/Themen/Gesundheit/Drogen-und-Sucht/Alkohol.html) _(Zielgruppe: Laymen / citizens)_
-- [WHO Empfehlungen](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health) _(Zielgruppe: Healthcare professionals)_
+- [Alkoholleitlinie.de: Empfehlungen und Umsetzungstipps zu Screening, Diagnostik und Behandlung von alkoholbezogenen Störungen](https://alkoholleitlinie.de/) _(Zielgruppe: Healthcare professionals)_
+- [S3-Leitlinie: "Screening, Diagnose und Behandlung alkoholbezogener Störungen"](https://register.awmf.org/assets/guidelines/076-001l_S3-Screening-Diagnose-Behandlung-alkoholbezogene-Stoerungen_2025-01-verlaengert.pdf) _(Zielgruppe: Healthcare professionals)_
+- [Deutsche Hauptstelle für Suchtfragen e.V.](https://www.dhs.de/) _(Zielgruppe: Healthcare professionals)_
+- [Deutsche Gesellschaft für Suchtforschung und Suchttherapie e.V.](https://www.dg-sucht.de/) _(Zielgruppe: Healthcare professionals)_
+- [Handbuch: Alkoholkonsum und mögliche Folgen](https://broschuerenservice.sozialministerium.gv.at/Home/Download?publicationId=481) _(Zielgruppe: Laymen / citizens)_
+- [Steirischer Aktionsplan: Alkoholprävention (Gesundheitsfonds Steiermark)](https://gesundheitsfonds-steiermark.at/alkoholpraevention/) _(Zielgruppe: Laymen / citizens)_
+- [Alkohol (gesundheitsinformation.de)](https://www.gesundheitsinformation.de/alkohol.html) _(Zielgruppe: Laymen / citizens)_
+- [Acht Fakten über Alkohol (gesundheitsinformation.de)](https://www.gesundheitsinformation.de/acht-fakten-ueber-alkohol.html) _(Zielgruppe: Laymen / citizens)_
+- [Ab wann ist Alkohol schädlich? (gesundheitsinformation.de)](https://www.gesundheitsinformation.de/ab-wann-ist-alkohol-schaedlich.html) _(Zielgruppe: Laymen / citizens)_
+- [Wie wirkt Alkohol - und wie schnell wird er abgebaut? (gesundheitsinformation.de)](https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html) _(Zielgruppe: Laymen / citizens)_
+- [WHO Empfehlungen: "No level of alcohol consumption is safe for our health"](https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health) _(Zielgruppe: Healthcare professionals)_
 
 #### Messinstrumente
 
@@ -3324,10 +3324,6 @@ IQWIG. 2022a. Rauchen [Online]. Available: <https://www.gesundheitsinformation.d
 
 IQWIG. 2022b. Was sagt der Body-Mass-Index über die Gesundheit aus? [Online]. Available: <https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html> [Accessed 11.06.2026].
 
-IQWIG. 2023a. Alkohol [Online]. Available: <https://www.gesundheitsinformation.de/alkohol.html> [Accessed 11.06.2026].
-
-IQWIG. 2023b. Wie wirkt Alkohol - und wie schnell wird er abgebaut? [Online]. Available: <https://www.gesundheitsinformation.de/wie-wirkt-alkohol-und-wie-schnell-wird-er-abgebaut.html> [Accessed 11.06.2026].
-
 IQWIG. 2024. Was ist "normaler" Schlaf? [Online]. Available: <https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html> [Accessed 11.06.2026].
 
 ÖGK 2025. Wie geht es mir? Psychische Gesundheit. Wien: Österreichische Gesundheitskasse.
@@ -3349,3 +3345,11 @@ WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentar
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Bearbeitungshistorie
+
+_Änderungen seit Version v0.1.33-test:_
+
+| Datum | Bearbeiter |
+|---|---|
+| 2026-12-15 | M13na |
