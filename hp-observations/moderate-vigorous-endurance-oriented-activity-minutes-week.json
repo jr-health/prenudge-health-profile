@@ -20,13 +20,13 @@
         "reference": "FONDS GESUNDES ÖSTERREICH 2020. Österreichische Bewegungsempfehlungen (Wissensband 17). Wien: Fonds Gesundes Österreich."
       },
       {
-        "title": "Broschüre Bewegung",
+        "title": "Broschüre:  Bewegung. Gesundheit für alle",
         "url": "https://fgoe.org/sites/fgoe.org/files/2023-03/Broschuere_Bewegung_2023_bfrei_0.pdf",
         "audience": [
           "Laymen / citizens"
         ],
         "note": "",
-        "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+        "reference": ""
       },
       {
         "title": "WHO guidelines on physical activity and sedentary behaviour",
@@ -38,13 +38,20 @@
         "reference": "WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentary behaviour, Licence: CC BY-NC-SA 3.0 IGO. Geneva: World Health Organization."
       },
       {
-        "title": "Broschürenbestellung",
+        "title": "Broschürenbestellung Fonds Gesundes Österreich",
         "url": "https://fgoe.org/broschuerenbestellung",
         "audience": [
           "Laymen / citizens"
         ],
         "note": "",
-        "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+        "reference": ""
+      },
+      {
+        "title": "Körperliche Aktivität / Sport",
+        "url": "https://www.rki.de/DE/Themen/Nichtuebertragbare-Krankheiten/Lebensweise-und-Gesundheit/Aktivitaet/Koerperliche-Aktivitaet-Sport.html",
+        "audience": [],
+        "note": "",
+        "reference": "ROBERT KOCH-INSTITUT. 2025. Körperliche Aktivität / Sport [Online]. Available: https://www.rki.de/DE/Themen/Nichtuebertragbare-Krankheiten/Lebensweise-und-Gesundheit/Aktivitaet/Koerperliche-Aktivitaet-Sport.html [Accessed 11.06.2026]."
       }
     ],
     "population": "erwachsene Allgemeinbevölkerung",
@@ -58,6 +65,8 @@
       {
         "source-type": "Wearable device / sensor · automated",
         "device": "Wearable",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "Minuten moderate Intensität pro Woche (Intensive wird mal 2 gerechnet)",
         "data-format": "Minuten",
@@ -76,6 +85,11 @@
             "source-description": "Empfehlung von Fonds Gesundes Österreich, 2020 für Alltagsbewegung",
             "system": "https://fgoe.org/glossar/alltagsbewegung",
             "reference": "FONDS GESUNDES ÖSTERREICH. n.d.-a. Alltagsbewegung [Online]. Available: [URL] [Accessed 11.06.2026]."
+          },
+          {
+            "source-description": "Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union",
+            "system": "https://pubmed.ncbi.nlm.nih.gov/26634120/",
+            "reference": "FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59.10.1186/s13690-015-0110-z"
           }
         ],
         "terminology-codes": [
@@ -110,6 +124,8 @@
       {
         "source-type": "Questionnaire · manual (self-reported)",
         "device": "European Health Interview Survey – Physical Activity Questionnaire (EHIS-PAQ) (Finger et al., 2015)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "**EHIS-PAQ (Q4, Q5, Q6, Q7)** \n**Q4 (=PE4 ATHIS): An wie vielen Tagen in einer typischen Woche fahren Sie mindestens 10 Minuten ohne Unterbrechung mit dem Fahrrad, um von Ort zu Ort zu gelangen?**\n_Antwortmöglichkeit:_ Nie oder seltener als einmal pro Woche; 1 Tag pro Woche; 2 Tage pro Woche 3 Tage pro Woche; 4 Tage pro Woche; 5 Tage pro Woche; 6 Tage pro Woche; 7 Tage pro Woche\n**Q5(=PE5 ATHIS): Wie lange fahren Sie an einem typischen Tag mit dem Fahrrad, um von Ort zu Ort zu gelangen?**\n_Antwortmöglichkeit:_ 10 – 29 Minuten pro Tag; 30 – 59 Minuten pro Tag; 1 Stunde bis unter 2 Stunden pro Tag; 2 Stunden bis unter 3 Stunden pro Tag; 3 Stunden pro Tag oder mehr\n**Q6(=PE6 ATHIS): An wie vielen Tagen in einer typischen Woche üben Sie mindestens 10 Minuten ohne Unterbrechung Sport, Fitness oder körperliche Aktivität in der Freizeit aus? Zum Beispiel (Nordic-)Walking, Ballsport, Joggen, Fahrradfahren, Schwimmen, Aerobic, Rudern oder Badminton**\n_Antwortmöglichkeiten_: Nie oder seltener als einmal pro Woche; 1 Tag pro Woche; 2 Tage pro Woche; 3 Tage pro Woche; 4 Tage pro Woche; 5 Tage pro Woche; 6 Tage pro Woche; 7 Tage pro Woche\n**Q7(=PE7 ATHIS): Wie viel Zeit verbringen Sie insgesamt in einer typischen Woche mit Sport, Fitness oder körperlicher Aktivität in der Freizeit?** \n _Antwortmöglichkeit:_ \\_\\_\\_ Stunden und \\_\\_\\_ Minuten pro Woche",
         "unit": "kategorielle Variable: \nQ4 (Tage pro Woche), \nQ5 (Stunden pro Tag),\nQ6 (Tage pro Woche)\nQ7: Minuten pro Woche",
         "data-format": "Q4: Kategoriell (7 Antwortmöglichkeiten)\nQ5: Kategoriell (5 Antwortmöglichkeiten)\nQ6: Kategoriell (8 Antwortmöglichkeiten)\nQ7: Angabe in Stunden und Minuten",
@@ -186,7 +202,7 @@
           "Laymen / citizens"
         ],
         "note": "",
-        "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+        "reference": ""
       },
       {
         "title": "",
@@ -204,7 +220,14 @@
           "Laymen / citizens"
         ],
         "note": "",
-        "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+        "reference": ""
+      },
+      {
+        "title": "",
+        "url": "https://www.rki.de/DE/Themen/Nichtuebertragbare-Krankheiten/Lebensweise-und-Gesundheit/Aktivitaet/Koerperliche-Aktivitaet-Sport.html",
+        "audience": [],
+        "note": "",
+        "reference": "ROBERT KOCH-INSTITUT. 2025. Körperliche Aktivität / Sport [Online]. Available: https://www.rki.de/DE/Themen/Nichtuebertragbare-Krankheiten/Lebensweise-und-Gesundheit/Aktivitaet/Koerperliche-Aktivitaet-Sport.html [Accessed 11.06.2026]."
       }
     ],
     "population": "",
@@ -217,6 +240,8 @@
     "measurement-instrument": [
       {
         "source-type": "Wearable device / sensor · automated",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
@@ -230,6 +255,11 @@
             "source-description": "",
             "system": "https://fgoe.org/glossar/alltagsbewegung",
             "reference": "FONDS GESUNDES ÖSTERREICH. n.d.-a. Alltagsbewegung [Online]. Available: [URL] [Accessed 11.06.2026]."
+          },
+          {
+            "source-description": "",
+            "system": "https://pubmed.ncbi.nlm.nih.gov/26634120/",
+            "reference": "FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59.10.1186/s13690-015-0110-z"
           },
           {
             "source-description": "",
@@ -268,6 +298,8 @@
       },
       {
         "source-type": "Questionnaire · manual (self-reported)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
