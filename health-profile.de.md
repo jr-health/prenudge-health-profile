@@ -12,8 +12,6 @@ _Version: 0.1.35-test | Generiert: 2026-12-15_
   - [Body-Mass-Index (kg/m²)](#body-mass-index-kgm2)
   - [Taillen-/Bauchumfang (cm)](#taillen-bauchumfang-cm)
   - [Hüft-Taillen-Verhältnis](#huft-taillen-verhaltnis)
-- [Husten](#husten)
-  - [Husten](#husten)
 - [Ernährung](#ernahrung)
   - [Getreide/Erdäpfel (Portionen/Tag)](#getreideerdapfel-portionentag)
   - [Milchprodukte (Portionen/Tag)](#milchprodukte-portionentag)
@@ -73,6 +71,8 @@ _Version: 0.1.35-test | Generiert: 2026-12-15_
   - [Höchste abgeschlossene Schulbildung (ISCED-Level)](#hochste-abgeschlossene-schulbildung-isced-level)
   - [Berufliche Situation / Einkommen](#berufliche-situation-einkommen)
   - [Sexuelle Orientierung](#sexuelle-orientierung)
+- [Symptome](#symptome)
+  - [Husten](#husten)
 - [Arbeit](#arbeit)
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
@@ -327,27 +327,6 @@ Männer: ideal >0,90; moderates Risiko 0,90-0,99; erhöhtes Risiko >1,00
 | http://snomed.info/sct | 248367009 | Waist/hip ratio |
 | http://snomed.info/sct | 284472007 | Hip circumference |
 | http://snomed.info/sct | 1162535003 | Waist circumference at midpoint between lowest rib and iliac crest |
-
----
-
-## Husten
-
-### Husten
-
-**Population:** erwachsene Allgemeinbevölkerung
-
-**Krankheitsbild(er):** COPD
-
-**Verifizierte Gesundheitsinformation:**
-- [68154008](http://snomed.info/sct)
-
-#### Messinstrumente
-
-**Messinstrument 1** — Questionnaire · manual (self-reported)
-- **Einheit:** dichotom
-- **Datenformat:** Kategoriell
-- **FHIR IG Status:** draft
-- **Sunburst-Chart Status:** open
 
 ---
 
@@ -1955,8 +1934,8 @@ Selbstbericht über bedeutende Lebensereignisse (z. B. Trennung, Todesfall, Jo
 - **Lizenz erforderlich:** Ja — [Lizenz / Genehmigung anfordern](https://www.who.int/about/policies/publishing/permissions)
 - **Einheit:** Lebensqualität Score
 - **Datenformat:** Transformierter Scorewert (0-100)
-- **Wertebereich:** min: 4 (Transformiert 0)
-max: 20 (Transformiert 100)
+- **Datentyp:** numeric
+- **Wertebereich:** 0–100 für alle 7 Werte (Domänen intern 4–20)
 - **Erfassungsfrequenz:** alle 6 Monate
 - **Empfohlene Monitoringfrequenz:** 2x pro Jahr
 - **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WHOQOLBrefQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html
@@ -1964,20 +1943,25 @@ max: 20 (Transformiert 100)
 - **Sunburst-Chart Status:** draft
 
 **Spezifische Normen:**
-- Pro Domäne gibt es jeweils ein Ergebnis. Je höher diese Zahl, desto besser ist die subjektiv eingeschätzte Lebensqualität (WHO, 1996).
+- Ergebnis sind 7 Werte auf 0–100: die vier Domänen, Q1, Q2 und der allgemeine Wert (PreNUDGE-Erweiterung). Je höher der Wert, desto besser ist die subjektiv eingeschätzte Lebensqualität (WHO, 1996).
 
-**Scoring-Algorithmus:** Domänen (WHO-Auswertungsdokument siehe NextCloud):
-Physical health (6-Q3) + (6-Q4) + Q10 + Q15 +Q16 +Q17 + Q18 = raw score
-Psychological Q5 + Q6 + Q7 +Q11 +Q19 + (6-Q26) = raw score
-Social relationships Q20 + Q21 + Q22 = raw score
-Environment Q8 + Q9 + Q12 +Q13 +Q14 +Q23 + 24 +Q25 = raw score
-Umcodieren von F3, F4, F26 erforderlich
-It is possible to derive four domain scores. There are also two items that are examined separately: question 1 asks about an individual’s overall perception of quality of life and question 2 asks about an individual’s perception of quality of life in each particular domain. Domain scores are scaled in a positive direction (i.e. higher scores denote higher quality of life). The mean score of items within each domain is used to calculate the domain score. Mean scores are then multiplied by 4 in order to make domain scores comparable with the scores used in the WHOQOL-100.
-The first transformation method converts scores to range between 4-20, comparable with the WHOQOL-100.
-The second transformation method converts domain scores to a 0-100 scale.
+**Scoring-Algorithmus:** Rohwerte der Domänen (Q3, Q4 und Q26 umcodieren: 6 − Q):
+Physische Gesundheit: (6 − Q3) + (6 − Q4) + Q10 + Q15 + Q16 + Q17 + Q18
+Psychische Gesundheit: Q5 + Q6 + Q7 + Q11 + Q19 + (6 − Q26)
+Soziale Beziehungen: Q20 + Q21 + Q22
+Umwelt: Q8 + Q9 + Q12 + Q13 + Q14 + Q23 + Q24 + Q25
+Domänenwert 4–20 = Mittelwert der Items der Domäne × 4 (vergleichbar mit dem WHOQOL-100)
+Ein Domänenwert wird nur berechnet, wenn genug Items der Domäne beantwortet sind (WHO-Syntax mean.n): Physisch mindestens 6 von 7, Psychisch 5 von 6, Sozial 2 von 3, Umwelt 6 von 8; overall 2 von 2.
+Domänenwert 0–100 = (Domänenwert 4–20 − 4) × 100/16
+Q1 (Gesamteinschätzung der Lebensqualität) und Q2 (Gesamteinschätzung der Gesundheit) werden getrennt ausgewertet: Q1 bzw. Q2 auf 0–100 = (Q − 1) × 25 (WHO-Syntax f1b, f2b).
+Allgemeiner Wert (PreNUDGE-Erweiterung, nicht Teil der WHO-Ausgabe 0–100): WHO overall = Mittelwert(Q1, Q2) × 4, auf 0–100 transformiert = (overall − 4) × 100/16.
+Es gibt keinen Gesamtscore über alle Items (LOINC 98944-2 „Total score“ wird nicht verwendet).
+Fehlende Antworten: Laut WHO wird ein Fragebogen ausgewertet, wenn mindestens 21 der 26 Items beantwortet sind; in PräNUDGE sind alle 26 Items Pflicht.
+Quelle: WHO-Auswertungssyntax (WHOQOL-BREF.SPS), https://www.who.int/tools/whoqol/whoqol-bref
 
 **Quellen:**
 - [Subjektiv – WHOQOL-BREF](https://www.who.int/tools/whoqol/whoqol-bref)
+- [WHOQOL-BREF, Deutsche Version](https://www.who.int/tools/whoqol/whoqol-bref)
 
 **Terminologiecodes:**
 
@@ -1989,7 +1973,11 @@ The second transformation method converts domain scores to a 0-100 scale.
 | http://snomed.info/sct | 272151006 | Relationships |
 | http://snomed.info/sct | 276339004 | Environment |
 | http://snomed.info/sct | 60132005 | Generalized |
-| http://loinc.org | 98917-8 | WHOQOL-BREF panel |
+| http://loinc.org | 98917-8 | WHO Quality of life-BREF [WHOQOL_BREF] |
+| http://loinc.org | 98918-6 | Quality of life in last 2 weeks |
+| http://loinc.org | 98919-4 | Satisfaction with health in last 2 weeks |
+| https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score | q1-score | Q1 overall quality of life (0–100) |
+| https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score | q2-score | Q2 satisfaction with health (0–100) |
 
 ---
 
@@ -3229,6 +3217,27 @@ Nicht erforderlich
 
 ---
 
+## Symptome
+
+### Husten
+
+**Population:** erwachsene Allgemeinbevölkerung
+
+**Krankheitsbild(er):** COPD
+
+**Verifizierte Gesundheitsinformation:**
+- [68154008](http://snomed.info/sct)
+
+#### Messinstrumente
+
+**Messinstrument 1** — Questionnaire · manual (self-reported)
+- **Einheit:** dichotom
+- **Datenformat:** Kategoriell
+- **FHIR IG Status:** draft
+- **Sunburst-Chart Status:** open
+
+---
+
 ## Arbeit
 
 <img src="media/briefcase-business.png" alt="Arbeit" width="48" style="background-color: #C5DDC8; padding: 6px; border-radius: 6px;">
@@ -3359,6 +3368,10 @@ UNESCO INSTITUTE FOR STATISTICS 2012. International Standard Classification of E
 
 WHO 1996. WHOQOL-BREF: Introduction, administration, scoring and generic version of the assessment. Geneva: World Health Organization.
 
+WHOQOL-BREF, Deutsche Version. Die Übersetzung wurde nicht von der WHO erstellt; bei Abweichungen gilt die englische Originalversion.
+
+WHOQOL-BREF, German version. This translation was not created by WHO; in the event of any inconsistency the original English version is binding.
+
 WORLD HEALTH ORGANIZATION 1998. WHOQOL User Manual. Geneva: World Health Organization.
 
 WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentary behaviour, Licence: CC BY-NC-SA 3.0 IGO. Geneva: World Health Organization.
@@ -3375,4 +3388,6 @@ _Änderungen seit Version v0.1.35-test:_
 
 | Datum | Bearbeiter |
 |---|---|
+| 2026-12-15 | Thomas Truskaller |
+| 2026-12-15 | Philip Stampfer |
 | 2026-12-15 | M13na |

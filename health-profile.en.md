@@ -12,8 +12,6 @@ _Version: 0.1.35-test | Generated: 2026-12-15_
   - [Body-Mass-Index (kg/m²)](#body-mass-index-kgm2)
   - [Waist circumference (cm)](#waist-circumference-cm)
   - [Waist-to-hip ratio (WHR)](#waist-to-hip-ratio-whr)
-- [Chronic Cough](#chronic-cough)
-  - [Chronic Cough](#chronic-cough)
 - [Nutrition](#nutrition)
   - [Cereals, potatoes (portions/day)](#cereals-potatoes-portionsday)
   - [Dairy products (portions/day)](#dairy-products-portionsday)
@@ -73,6 +71,8 @@ _Version: 0.1.35-test | Generated: 2026-12-15_
   - [Highest completed education (ISCED level)](#highest-completed-education-isced-level)
   - [Employment status / Income](#employment-status-income)
   - [sexuelle-orientation](#sexuelle-orientation)
+- [Symptoms](#symptoms)
+  - [Chronic Cough](#chronic-cough)
 - [Workability](#workability)
   - [Impairment of employment](#impairment-of-employment)
   - [Work ability (Score)](#work-ability-score)
@@ -230,23 +230,6 @@ Optional: every 3 months
 | http://snomed.info/sct | 248367009 | Waist/hip ratio |
 | http://snomed.info/sct | 284472007 | Hip circumference |
 | http://snomed.info/sct | 1162535003 | Waist circumference at midpoint between lowest rib and iliac crest |
-
----
-
-## Chronic Cough
-
-### Chronic Cough
-
-**Disease Association:** COPD
-
-**Verified Health Information:**
-- [http://snomed.info/sct](http://snomed.info/sct)
-
-#### Measurement Instruments
-
-**Measurement Instrument 1** — Questionnaire · manual (self-reported)
-- **FHIR IG Status:** draft
-- **Sunburst Chart Status:** open
 
 ---
 
@@ -1085,8 +1068,8 @@ Maximalwert: 40 Punkte
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Licence Required:** Yes — [Request licence / permission](https://www.who.int/about/policies/publishing/permissions)
-- **Range of Values:** min: 4 (Transformiert 0)
-max: 20 (Transformiert 100)
+- **Data Type:** numeric
+- **Range of Values:** 0–100 for all 7 values (domains internally 4–20)
 - **Acquisition Frequency:** every 6 months
 - **Recommended Monitoring Frequency:** 2x per year
 - **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-WhoQolBrefQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-WHOQOLBrefQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-whoqol-bref-score-observation.html
@@ -1095,6 +1078,7 @@ max: 20 (Transformiert 100)
 
 **Sources:**
 - https://www.who.int/tools/whoqol/whoqol-bref
+- [WHOQOL-BREF, German version](https://www.who.int/tools/whoqol/whoqol-bref)
 
 **Terminology Codes:**
 
@@ -1107,6 +1091,10 @@ max: 20 (Transformiert 100)
 | http://snomed.info/sct | 276339004 |  |
 | http://snomed.info/sct | 60132005 |  |
 | http://loinc.org | 98917-8 |  |
+| http://loinc.org | 98918-6 |  |
+| http://loinc.org | 98919-4 |  |
+| https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score | q1-score |  |
+| https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score | q2-score |  |
 
 ---
 
@@ -1859,6 +1847,23 @@ max: 120
 
 ---
 
+## Symptoms
+
+### Chronic Cough
+
+**Disease Association:** COPD
+
+**Verified Health Information:**
+- [http://snomed.info/sct](http://snomed.info/sct)
+
+#### Measurement Instruments
+
+**Measurement Instrument 1** — Questionnaire · manual (self-reported)
+- **FHIR IG Status:** draft
+- **Sunburst Chart Status:** open
+
+---
+
 ## Workability
 
 <img src="media/briefcase-business.png" alt="Workability" width="48" style="background-color: #C5DDC8; padding: 6px; border-radius: 6px;">
@@ -1961,6 +1966,10 @@ UNESCO INSTITUTE FOR STATISTICS 2012. International Standard Classification of E
 
 WHO 1996. WHOQOL-BREF: Introduction, administration, scoring and generic version of the assessment. Geneva: World Health Organization.
 
+WHOQOL-BREF, Deutsche Version. Die Übersetzung wurde nicht von der WHO erstellt; bei Abweichungen gilt die englische Originalversion.
+
+WHOQOL-BREF, German version. This translation was not created by WHO; in the event of any inconsistency the original English version is binding.
+
 WORLD HEALTH ORGANIZATION 1998. WHOQOL User Manual. Geneva: World Health Organization.
 
 WORLD HEALTH ORGANIZATION 2020. WHO guidelines on physical activity and sedentary behaviour, Licence: CC BY-NC-SA 3.0 IGO. Geneva: World Health Organization.
@@ -1977,4 +1986,6 @@ _Changes since version v0.1.35-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-15 | Thomas Truskaller |
+| 2026-12-15 | Philip Stampfer |
 | 2026-12-15 | M13na |
