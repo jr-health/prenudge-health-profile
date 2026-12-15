@@ -1,8 +1,8 @@
 {
   "version": "0.1.33-test",
-  "generated": "2026-12-15T09:29:26.555336+00:00",
+  "generated": "2026-12-15T09:38:21.713138+00:00",
   "scope": "combined",
-  "commit": "30a9c25eee8c63137fe50117b9e461d2dcdae403",
+  "commit": "c685ee773d72889f1d7dec1cbdd35e3518af7f56",
   "activity": {
     "since": "v0.1.33-test",
     "entries": [
@@ -195,7 +195,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "S3-Leitlinie: \"Screening, Diagnose und Behandlung alkoholbezogener Störungen\"",
@@ -204,7 +204,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "Deutsche Hauptstelle für Suchtfragen e.V.",
@@ -213,7 +213,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "Deutsche Gesellschaft für Suchtforschung und Suchttherapie e.V.",
@@ -222,7 +222,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "Handbuch: Alkoholkonsum und mögliche Folgen",
@@ -231,7 +231,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "Steirischer Aktionsplan: Alkoholprävention (Gesundheitsfonds Steiermark)",
@@ -240,7 +240,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "Alkohol (gesundheitsinformation.de)",
@@ -258,7 +258,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "Ab wann ist Alkohol schädlich? (gesundheitsinformation.de)",
@@ -465,7 +465,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -474,7 +474,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -483,7 +483,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -492,7 +492,7 @@
                       "Healthcare professionals"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "Handbuch: Alkoholkonsum und mögliche Folgen (Bundesministerium Soziales, Gesundheit, Pflege und Konsumentenschutz)",
@@ -501,7 +501,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -510,7 +510,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
@@ -528,7 +528,7 @@
                       "Laymen / citizens"
                     ],
                     "note": "",
-                    "reference": "[Author]. [Year]. [Title] [Online]. Available: [URL] [Accessed DD.MM.YYYY].\n[Author] [Year]. [Title]. [Place]: [Publisher]."
+                    "reference": ""
                   },
                   {
                     "title": "",
