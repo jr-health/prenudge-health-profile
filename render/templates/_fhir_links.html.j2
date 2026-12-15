@@ -10,6 +10,17 @@
   'de': {'Questionnaire': 'Fragebogen (Questionnaire)', 'StructureMap': 'Map: wandelt die Antworten in Observations um (StructureMap)', 'StructureDefinition': 'Profil der gemappten Observation (StructureDefinition)'},
   'en': {'Questionnaire': 'Questionnaire', 'StructureMap': 'Map: turns the answers into observations (StructureMap)', 'StructureDefinition': 'Profile of the mapped observation (StructureDefinition)'},
 } %}
+{# Questionnaires also get a link that renders the form in the NLM LHC Questionnaire Viewer
+   (q = Questionnaire JSON, p = IG package for value sets; #28). #}
+{% set FORM_VIEWER = 'https://lhncbc.github.io/questionnaire-viewer/' %}
+{% set FORM_VIEW_LABELS = {'de': 'Formular ansehen', 'en': 'View form'} %}
+{% set FORM_VIEW_TITLES = {
+  'de': 'Fragebogen im LHC Questionnaire Viewer der NLM darstellen (neuer Tab, nur Ansicht)',
+  'en': 'Render the questionnaire in the NLM LHC Questionnaire Viewer (new tab, view only)',
+} %}
+{% macro form_view_url(url) -%}
+{{ FORM_VIEWER }}?q={{ (url | replace('.html', '.json')) | urlencode }}&amp;p={{ (url.rsplit('/', 1)[0] ~ '/package.tgz') | urlencode }}&amp;lfv=latest
+{%- endmacro %}
 {% macro fhir_links(links, locale='de') -%}
-{% for url in links %}{% set file = url.split('/')[-1] | replace('.html', '') %}{% set kind = file.split('-')[0] %}{% set known = kind in FHIR_KIND_LABELS[locale] %}<div>{% if known %}<span class="fhir-kind" title="{{ FHIR_KIND_TITLES[locale][kind] }}">{{ FHIR_KIND_LABELS[locale][kind] }}</span>{% endif %}<a href="{{ url }}" target="_blank" rel="noopener">{{ file[kind | length + 1:] if known else file }}</a></div>{% endfor %}
+{% for url in links %}{% set file = url.split('/')[-1] | replace('.html', '') %}{% set kind = file.split('-')[0] %}{% set known = kind in FHIR_KIND_LABELS[locale] %}<div>{% if known %}<span class="fhir-kind" title="{{ FHIR_KIND_TITLES[locale][kind] }}">{{ FHIR_KIND_LABELS[locale][kind] }}</span>{% endif %}<a href="{{ url }}" target="_blank" rel="noopener">{{ file[kind | length + 1:] if known else file }}</a>{% if kind == 'Questionnaire' %} <a class="fhir-view" href="{{ form_view_url(url) }}" target="_blank" rel="noopener" title="{{ FORM_VIEW_TITLES[locale] }}">{{ FORM_VIEW_LABELS[locale] }}</a>{% endif %}</div>{% endfor %}
 {%- endmacro %}
