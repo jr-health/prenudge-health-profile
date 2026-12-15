@@ -600,6 +600,7 @@ Regular evidence-based physical activity, such as brisk walking or cycling, stre
 - [https://fgoe.org/sites/fgoe.org/files/2023-03/Broschuere_Bewegung_2023_bfrei_0.pdf](https://fgoe.org/sites/fgoe.org/files/2023-03/Broschuere_Bewegung_2023_bfrei_0.pdf) _(Audience: Laymen / citizens)_
 - [https://iris.who.int/server/api/core/bitstreams/faa83413-d89e-4be9-bb01-b24671aef7ca/content](https://iris.who.int/server/api/core/bitstreams/faa83413-d89e-4be9-bb01-b24671aef7ca/content) _(Audience: Healthcare professionals)_
 - [https://fgoe.org/broschuerenbestellung](https://fgoe.org/broschuerenbestellung) _(Audience: Laymen / citizens)_
+- [https://www.rki.de/DE/Themen/Nichtuebertragbare-Krankheiten/Lebensweise-und-Gesundheit/Aktivitaet/Koerperliche-Aktivitaet-Sport.html](https://www.rki.de/DE/Themen/Nichtuebertragbare-Krankheiten/Lebensweise-und-Gesundheit/Aktivitaet/Koerperliche-Aktivitaet-Sport.html)
 
 #### Measurement Instruments
 
@@ -618,6 +619,7 @@ A valid day requires at least 8 hours of wear time per day
 
 **Sources:**
 - https://fgoe.org/glossar/alltagsbewegung
+- https://pubmed.ncbi.nlm.nih.gov/26634120/
 - https://fgoe.org/glossar/alltagsbewegung
 
 **Terminology Codes:**
@@ -1923,6 +1925,8 @@ BÄK & KBV & AWMF 2022. Nationale VersorgungsLeitlinie Unipolare Depression - La
 
 BMASGPK. 2026b. Österreichische Ernährungsempfehlungen [Online]. Available: <https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html> [Accessed 11.06.2026].
 
+FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59.10.1186/s13690-015-0110-z
+
 FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59. 10.1186/s13690-015-0110-z
 
 FONDS GESUNDES ÖSTERREICH 2020. Österreichische Bewegungsempfehlungen (Wissensband 17). Wien: Fonds Gesundes Österreich.
@@ -1946,6 +1950,8 @@ IQWIG. n.d. Body-Mass-Index [Online]. Available: <https://www.gesundheitsinforma
 PURNELL, J. Q. 2000. Definitions, Classification, and Epidemiology of Obesity. In: FEINGOLD, K. R., ADLER, R. A., AHMED, S. F., ANAWALT, B., BLACKMAN, M. R., CHROUSOS, G., CORPAS, E., DE HERDER, W. W., DHATARIYA, K., DUNGAN, K., HAMILTON, E., HOFLAND, J., JAN DE BEUR, S., KALRA, S., KALTSAS, G., KAPOOR, N., KIM, M., KOCH, C., KOPP, P., KORBONITS, M., KOVACS, C. S., KUOHUNG, W., LAFERRÈRE, B., LEVY, M., MCGEE, E. A., MCLACHLAN, R., MUZUMDAR, R., PURNELL, J., REY, R., SAHAY, R., SHAH, A. S., SPERLING, M. A., STRATAKIS, C. A., TRENCE, D. L. & WILSON, D. P. (eds.) Endotext. South Dartmouth (MA): MDText.com, Inc.
 
 RKI 2009. Gesundheitsfragebogen 19 bis 64 Jahre, Studie zur Gesundheit Erwachsener in Deutschland (DEGS). Berlin: Robert Koch Institut.
+
+ROBERT KOCH-INSTITUT. 2025. Körperliche Aktivität / Sport [Online]. Available: <https://www.rki.de/DE/Themen/Nichtuebertragbare-Krankheiten/Lebensweise-und-Gesundheit/Aktivitaet/Koerperliche-Aktivitaet-Sport.html> [Accessed 11.06.2026].
 
 Scholten, S., Lavallee, K., Velten, J., Zhang, X.-C., & Margraf, J. (2020). The brief daily stressors screening tool: An introduction and evaluation. Stress and Health. <https://doi.org/10.1002/smi.2965>
 
