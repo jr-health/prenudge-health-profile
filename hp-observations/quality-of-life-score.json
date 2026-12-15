@@ -30,24 +30,29 @@
         "device": "WHOQOL-BREF (WHO, 1996)",
         "licence-required": true,
         "licence-link": "https://www.who.int/about/policies/publishing/permissions",
-        "specific-questions": "**1 (G1) Wie würden Sie Ihre Lebensqualität beurteilen?**\n_Antwortmöglichkeit:_ 1 = Sehr schlecht; 2 = Schlecht; 3 = Mittelmäßig; 4 = Gut; 5 = Sehr gut\n**2 (G4) Wie zufrieden sind Sie mit Ihrer Gesundheit?**\n_Antwortmöglichkeit:_ 1 = Sehr schlecht; 2 = Schlecht; 3 = Mittelmäßig; 4 = Gut; 5 = Sehr gut\nIn den folgenden Fragen geht es darum, wie stark Sie während der vergangenen zwei Wochen bestimmte Dinge erlebt haben.\n**3 (F1.4) Wie stark werden Sie durch Schmerzen daran gehindert, notwendige Dinge zu tun?** (Physische Gesundheit)\n**4 (F11.3) Wie sehr sind Sie auf medizinische Behandlung angewiesen, um das tägliche Leben zu meistern?** (Physische Gesundheit)\n**5 (F4.1) Wie gut können Sie Ihr Leben genießen?** (Physische Gesundheit)\n**6 (F24.2) Betrachten Sie Ihr Leben als sinnvoll?** (Physische Gesundheit)\n**7 (F5.3) Wie gut können Sie sich konzentrieren?** (Physische Gesundheit)\n**8 (F16.1) Wie sicher fühlen Sie sich in Ihrem täglichen Leben?** (Umwelt)\n**9 (F22.1)** **Wie gesund sind die Umweltbedingungen in Ihrem Wohngebiet?** (Umwelt)\n\n\nIn den folgenden Fragen geht es darum, im welchem Umfang Sie während der vergangenen zwei Wochen bestimmte Dinge erlebt haben oder in der Lage waren, bestimmte Dinge zu tun\n**10 (F2.1) Haben Sie genug Energie für das tägliche Leben?** (Physische Gesundheit)\n**11 (F7.1) Können Sie Ihr Aussehen akzeptieren?** (Physische Gesundheit)\n**12 (F18.1) Haben Sie genug Geld, um Ihre Bedürfnisse erfüllen zu können?** (Umwelt)\n**13 (F20.1) Haben Sie Zugang zu den Informationen, die Sie für das tägliche Leben brauchen?** (Umwelt)\n**14 (F21.1) Haben Sie ausreichend Möglichkeiten zu Freizeitaktivitäten?** (Umwelt)\n**15 (F9.1) Wie gut können Sie sich fortbewegen?** (Umwelt)\n**16 (F3.3) Wie zufrieden sind Sie mit Ihrem Schlaf?** (Psychische Gesundheit) --> bei Schlafqualität abgedeckt\n**17 (F10.3) Wie zufrieden sind Sie mit Ihrer Fähigkeit, alltägliche Dinge erledigen zu können?** (Psychische Gesundheit)\n**18 (F12.4) Wie zufrieden sind Sie mit Ihrer Arbeitsfähigkeit?** (Psychische Gesundheit)\n**19 (F6.3) Wie zufrieden sind Sie mit sich selbst?** (Psychische Gesundheit)\n**20 (F13.3) Wie zufrieden sind Sie mit Ihren persönlichen Beziehungen?** (Soziale Beziehungen)\n**21 (F15.3) Wie zufrieden sind Sie mit Ihrem Sexualleben?** (Soziale Beziehungen)\n**22 (F14.4) Wie zufrieden sind Sie mit der Unterstützung durch Ihre Freunde?** (Soziale Beziehungen)\n**23 (F17.3) Wie zufrieden sind Sie mit Ihren Wohnbedingungen?** (Umwelt)\n**24 (F19.3) Wie zufrieden sind Sie mit Ihren Möglichkeiten, Gesundheitsdienste in Anspruch nehmen zu können?** (Umwelt)\n**25 (F23.3) Wie zufrieden sind Sie mit den Beförderungsmitteln, die Ihnen zur Verfügung stehen?** (Umwelt)\n\n\nIn der folgenden Frage geht es darum, wie oft sich während der vergangenen zwei Wochen bei Ihnen negative Gefühle eingestellt haben, wie zum Beispiel Angst oder Traurigkeit.\n**26 (F8.1.) Wie häufig haben Sie negative Gefühle wie Traurigkeit, Verzweiflung, Angst oder Depression?** (Physische Gesundheit)",
+        "specific-questions": "Bitte lesen Sie jede Frage, überlegen Sie, wie Sie sich in den vergangenen zwei Wochen gefühlt haben, und kreuzen Sie die Zahl auf der Skala an, die für Sie am ehesten zutrifft.\n**1 (G1) Wie würden Sie Ihre Lebensqualität beurteilen?**\n_Antwortmöglichkeit:_ 1 = Sehr schlecht; 2 = Schlecht; 3 = Mittelmäßig; 4 = Gut; 5 = Sehr gut\n**2 (G4) Wie zufrieden sind Sie mit Ihrer Gesundheit?**\n_Antwortmöglichkeit:_ 1 = Sehr unzufrieden; 2 = Unzufrieden; 3 = Weder zufrieden noch unzufrieden; 4 = Zufrieden; 5 = Sehr zufrieden\nIn den folgenden Fragen geht es darum, wie stark Sie während der vergangenen zwei Wochen bestimmte Dinge erlebt haben.\n_Antwortmöglichkeit:_ 1 = Überhaupt nicht; 2 = Ein wenig; 3 = Mittelmäßig; 4 = Ziemlich; 5 = Äußerst\n**3 (F1.4) Wie stark werden Sie durch Schmerzen daran gehindert, notwendige Dinge zu tun?** (Physische Gesundheit)\n**4 (F11.3) Wie sehr sind Sie auf medizinische Behandlung angewiesen, um das tägliche Leben zu meistern?** (Physische Gesundheit)\n**5 (F4.1) Wie gut können Sie Ihr Leben genießen?** (Psychische Gesundheit)\n**6 (F24.2) Betrachten Sie Ihr Leben als sinnvoll?** (Psychische Gesundheit)\n**7 (F5.3) Wie gut können Sie sich konzentrieren?** (Psychische Gesundheit)\n**8 (F16.1) Wie sicher fühlen Sie sich in Ihrem täglichen Leben?** (Umwelt)\n**9 (F22.1) Wie gesund sind die Umweltbedingungen in Ihrem Wohngebiet?** (Umwelt)\n\n\nIn den folgenden Fragen geht es darum, im welchem Umfang Sie während der vergangenen zwei Wochen bestimmte Dinge erlebt haben oder in der Lage waren, bestimmte Dinge zu tun\n_Antwortmöglichkeit:_ 1 = Überhaupt nicht; 2 = Eher nicht; 3 = Halbwegs; 4 = Überwiegend; 5 = Völlig\n**10 (F2.1) Haben Sie genug Energie für das tägliche Leben?** (Physische Gesundheit)\n**11 (F7.1) Können Sie Ihr Aussehen akzeptieren?** (Psychische Gesundheit)\n**12 (F18.1) Haben Sie genug Geld, um Ihre Bedürfnisse erfüllen zu können?** (Umwelt)\n**13 (F20.1) Haben Sie Zugang zu den Informationen, die Sie für das tägliche Leben brauchen?** (Umwelt)\n**14 (F21.1) Haben Sie ausreichend Möglichkeiten zu Freizeitaktivitäten?** (Umwelt)\n**15 (F9.1) Wie gut können Sie sich fortbewegen?** (Physische Gesundheit)\n_Antwortmöglichkeit:_ 1 = Sehr schlecht; 2 = Schlecht; 3 = Mittelmäßig; 4 = Gut; 5 = Sehr gut\nIn den folgenden Fragen geht es darum, wie zufrieden, glücklich oder gut Sie sich während der vergangenen zwei Wochen hinsichtlich verschiedener Aspekte Ihres Lebens gefühlt haben.\n_Antwortmöglichkeit:_ 1 = Sehr unzufrieden; 2 = Unzufrieden; 3 = Weder zufrieden noch unzufrieden; 4 = Zufrieden; 5 = Sehr zufrieden\n**16 (F3.3) Wie zufrieden sind Sie mit Ihrem Schlaf?** (Physische Gesundheit); zählt zum WHOQOL-Score und wird zusätzlich als Schlafqualität (Zufriedenheit mit dem Schlaf) ausgewertet\n**17 (F10.3) Wie zufrieden sind Sie mit Ihrer Fähigkeit, alltägliche Dinge erledigen zu können?** (Physische Gesundheit)\n**18 (F12.4) Wie zufrieden sind Sie mit Ihrer Arbeitsfähigkeit?** (Physische Gesundheit)\n**19 (F6.3) Wie zufrieden sind Sie mit sich selbst?** (Psychische Gesundheit)\n**20 (F13.3) Wie zufrieden sind Sie mit Ihren persönlichen Beziehungen?** (Soziale Beziehungen)\n**21 (F15.3) Wie zufrieden sind Sie mit Ihrem Sexualleben?** (Soziale Beziehungen)\n**22 (F14.4) Wie zufrieden sind Sie mit der Unterstützung durch Ihre Freunde?** (Soziale Beziehungen)\n**23 (F17.3) Wie zufrieden sind Sie mit Ihren Wohnbedingungen?** (Umwelt)\n**24 (F19.3) Wie zufrieden sind Sie mit Ihren Möglichkeiten, Gesundheitsdienste in Anspruch nehmen zu können?** (Umwelt)\n**25 (F23.3) Wie zufrieden sind Sie mit den Beförderungsmitteln, die Ihnen zur Verfügung stehen?** (Umwelt)\n\n\nIn der folgenden Frage geht es darum, wie oft sich während der vergangenen zwei Wochen bei Ihnen negative Gefühle eingestellt haben, wie zum Beispiel Angst oder Traurigkeit.\n_Antwortmöglichkeit:_ 1 = Niemals; 2 = Nicht oft; 3 = Zeitweilig; 4 = Oftmals; 5 = Immer\n**26 (F8.1) Wie häufig haben Sie negative Gefühle wie Traurigkeit, Verzweiflung, Angst oder Depression?** (Psychische Gesundheit)",
         "unit": "Lebensqualität Score",
         "data-format": "Transformierter Scorewert (0-100)",
-        "data-type": "",
-        "range-of-vales": "min: 4 (Transformiert 0)\nmax: 20 (Transformiert 100)",
+        "data-type": "numeric",
+        "range-of-vales": "0–100 für alle 7 Werte (Domänen intern 4–20)",
         "acquisition-frequency": "alle 6 Monate",
         "recommended-monitoring-frequency": "2x pro Jahr",
         "norms": [
           {
-            "specific-norm": "Pro Domäne gibt es jeweils ein Ergebnis. Je höher diese Zahl, desto besser ist die subjektiv eingeschätzte Lebensqualität (WHO, 1996)."
+            "specific-norm": "Ergebnis sind 7 Werte auf 0–100: die vier Domänen, Q1, Q2 und der allgemeine Wert (PreNUDGE-Erweiterung). Je höher der Wert, desto besser ist die subjektiv eingeschätzte Lebensqualität (WHO, 1996)."
           }
         ],
-        "scoring-algorithm": "Domänen (WHO-Auswertungsdokument siehe NextCloud):\nPhysical health (6-Q3) + (6-Q4) + Q10 + Q15 +Q16 +Q17 + Q18 = raw score\nPsychological Q5 + Q6 + Q7 +Q11 +Q19 + (6-Q26) = raw score\nSocial relationships Q20 + Q21 + Q22 = raw score\nEnvironment Q8 + Q9 + Q12 +Q13 +Q14 +Q23 + 24 +Q25 = raw score\nUmcodieren von F3, F4, F26 erforderlich\nIt is possible to derive four domain scores. There are also two items that are examined separately: question 1 asks about an individual’s overall perception of quality of life and question 2 asks about an individual’s perception of quality of life in each particular domain. Domain scores are scaled in a positive direction (i.e. higher scores denote higher quality of life). The mean score of items within each domain is used to calculate the domain score. Mean scores are then multiplied by 4 in order to make domain scores comparable with the scores used in the WHOQOL-100.\nThe first transformation method converts scores to range between 4-20, comparable with the WHOQOL-100.\nThe second transformation method converts domain scores to a 0-100 scale.",
+        "scoring-algorithm": "Rohwerte der Domänen (Q3, Q4 und Q26 umcodieren: 6 − Q):\nPhysische Gesundheit: (6 − Q3) + (6 − Q4) + Q10 + Q15 + Q16 + Q17 + Q18\nPsychische Gesundheit: Q5 + Q6 + Q7 + Q11 + Q19 + (6 − Q26)\nSoziale Beziehungen: Q20 + Q21 + Q22\nUmwelt: Q8 + Q9 + Q12 + Q13 + Q14 + Q23 + Q24 + Q25\nDomänenwert 4–20 = Mittelwert der Items der Domäne × 4 (vergleichbar mit dem WHOQOL-100)\nEin Domänenwert wird nur berechnet, wenn genug Items der Domäne beantwortet sind (WHO-Syntax mean.n): Physisch mindestens 6 von 7, Psychisch 5 von 6, Sozial 2 von 3, Umwelt 6 von 8; overall 2 von 2.\nDomänenwert 0–100 = (Domänenwert 4–20 − 4) × 100/16\nQ1 (Gesamteinschätzung der Lebensqualität) und Q2 (Gesamteinschätzung der Gesundheit) werden getrennt ausgewertet: Q1 bzw. Q2 auf 0–100 = (Q − 1) × 25 (WHO-Syntax f1b, f2b).\nAllgemeiner Wert (PreNUDGE-Erweiterung, nicht Teil der WHO-Ausgabe 0–100): WHO overall = Mittelwert(Q1, Q2) × 4, auf 0–100 transformiert = (overall − 4) × 100/16.\nEs gibt keinen Gesamtscore über alle Items (LOINC 98944-2 „Total score“ wird nicht verwendet).\nFehlende Antworten: Laut WHO wird ein Fragebogen ausgewertet, wenn mindestens 21 der 26 Items beantwortet sind; in PräNUDGE sind alle 26 Items Pflicht.\nQuelle: WHO-Auswertungssyntax (WHOQOL-BREF.SPS), https://www.who.int/tools/whoqol/whoqol-bref",
         "sources": [
           {
             "source-description": "Subjektiv – WHOQOL-BREF",
             "system": "https://www.who.int/tools/whoqol/whoqol-bref",
             "reference": "WHO 1996. WHOQOL-BREF: Introduction, administration, scoring and generic version of the assessment. Geneva: World Health Organization."
+          },
+          {
+            "source-description": "WHOQOL-BREF, Deutsche Version",
+            "system": "https://www.who.int/tools/whoqol/whoqol-bref",
+            "reference": "WHOQOL-BREF, Deutsche Version. Die Übersetzung wurde nicht von der WHO erstellt; bei Abweichungen gilt die englische Originalversion."
           }
         ],
         "terminology-codes": [
@@ -84,7 +89,27 @@
           {
             "system": "http://loinc.org",
             "code": "98917-8",
-            "display": "WHOQOL-BREF panel"
+            "display": "WHO Quality of life-BREF [WHOQOL_BREF]"
+          },
+          {
+            "system": "http://loinc.org",
+            "code": "98918-6",
+            "display": "Quality of life in last 2 weeks"
+          },
+          {
+            "system": "http://loinc.org",
+            "code": "98919-4",
+            "display": "Satisfaction with health in last 2 weeks"
+          },
+          {
+            "system": "https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score",
+            "code": "q1-score",
+            "display": "Q1 overall quality of life (0–100)"
+          },
+          {
+            "system": "https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score",
+            "code": "q2-score",
+            "display": "Q2 satisfaction with health (0–100)"
           }
         ],
         "pn-fhir-ig-links": [
@@ -137,8 +162,8 @@
         "specific-questions": "",
         "unit": "",
         "data-format": "",
-        "data-type": "",
-        "range-of-vales": "min: 4 (Transformiert 0)\nmax: 20 (Transformiert 100)",
+        "data-type": "numeric",
+        "range-of-vales": "0–100 for all 7 values (domains internally 4–20)",
         "acquisition-frequency": "every 6 months",
         "recommended-monitoring-frequency": "2x per year",
         "norms": [],
@@ -147,6 +172,11 @@
             "source-description": "",
             "system": "https://www.who.int/tools/whoqol/whoqol-bref",
             "reference": "WHO 1996. WHOQOL-BREF: Introduction, administration, scoring and generic version of the assessment. Geneva: World Health Organization."
+          },
+          {
+            "source-description": "WHOQOL-BREF, German version",
+            "system": "https://www.who.int/tools/whoqol/whoqol-bref",
+            "reference": "WHOQOL-BREF, German version. This translation was not created by WHO; in the event of any inconsistency the original English version is binding."
           }
         ],
         "terminology-codes": [
@@ -183,6 +213,26 @@
           {
             "system": "http://loinc.org",
             "code": "98917-8",
+            "display": ""
+          },
+          {
+            "system": "http://loinc.org",
+            "code": "98918-6",
+            "display": ""
+          },
+          {
+            "system": "http://loinc.org",
+            "code": "98919-4",
+            "display": ""
+          },
+          {
+            "system": "https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score",
+            "code": "q1-score",
+            "display": ""
+          },
+          {
+            "system": "https://fhir.hl7.at/prenudge/appdata/r4/CodeSystem/whoqol-bref-score",
+            "code": "q2-score",
             "display": ""
           }
         ],
