@@ -1,6 +1,6 @@
 # PreNUDGE Health Profile — Metadata
 
-_Version: 0.1.35-test | Generated: 2026-12-15_
+_Version: 0.1.35-test | Generated: 2026-12-16_
 
 ---
 
@@ -365,7 +365,7 @@ Homepage geht grad nicht soll von dem kopiert werden.
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** DH1: kategoriell (5 Auswahlmöglichkeiten)
-DH2: 1-99 (bei halben Portionen aufrunden)
+DH2: 0-99 (bei halben Portionen aufrunden)
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionFruitPortionsQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-fruitportions-observation.html
@@ -547,7 +547,7 @@ DH2: 1-99 (bei halben Portionen aufrunden)
 
 **Measurement Instrument 1** — Questionnaire · manual (self-reported)
 - **Range of Values:** DH3: kategoriell (5 Auswahlmöglichkeiten)
-DH4: 1-99 (bei halben Portionen aufrunden)
+DH4: 0-99 (bei halben Portionen aufrunden)
 - **Acquisition Frequency:** 1x per year
 - **Recommended Monitoring Frequency:** Optimum: every 3 months
 - **FHIR IG Links:** https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/Questionnaire-NutritionFruitVegetableQuestionnaire.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureMap-NutritionVegetablePortionsQuestionnaireResponseToObservation.html, https://fhir.hl7.at/r4-JoanneumResearch-PreNUDGE-AppData-main/StructureDefinition-at-prenudge-nutrition-vegetableportions-observation.html
@@ -1936,9 +1936,9 @@ BÄK & KBV & AWMF 2022. Nationale VersorgungsLeitlinie Unipolare Depression - La
 
 BMASGPK. 2026b. Österreichische Ernährungsempfehlungen [Online]. Available: <https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html> [Accessed 11.06.2026].
 
-FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59.10.1186/s13690-015-0110-z
-
 FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59. 10.1186/s13690-015-0110-z
+
+FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59.10.1186/s13690-015-0110-z
 
 FONDS GESUNDES ÖSTERREICH 2020. Österreichische Bewegungsempfehlungen (Wissensband 17). Wien: Fonds Gesundes Österreich.
 
@@ -1992,6 +1992,7 @@ _Changes since version v0.1.35-test:_
 
 | Date | Author |
 |---|---|
+| 2026-12-16 | Philip Stampfer |
 | 2026-12-15 | Philip Stampfer |
 | 2026-12-15 | Thomas Truskaller |
 | 2026-12-15 | M13na |
