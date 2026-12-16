@@ -1,11 +1,15 @@
 {
   "version": "0.1.35-test",
-  "generated": "2026-12-15T15:29:27.334663+00:00",
+  "generated": "2026-12-16T08:47:47.157287+00:00",
   "scope": "combined",
-  "commit": "e3b8b4cc94fef1f8ecbd14c5591a4c3e528e2b44",
+  "commit": "36b4a49e723438138f5b917d1c9103d720701711",
   "activity": {
     "since": "v0.1.35-test",
     "entries": [
+      {
+        "date": "2026-12-16",
+        "author": "Philip Stampfer"
+      },
       {
         "date": "2026-12-15",
         "author": "Philip Stampfer"
@@ -2045,7 +2049,7 @@
                     "unit": "",
                     "data-format": "DH1: Kategoriell\nDH2: Angabe Protionen (ganze Zahl)",
                     "data-type": "",
-                    "range-of-vales": "DH1: kategoriell (5 Auswahlmöglichkeiten)\nDH2: 1-99 (bei halben Portionen aufrunden)",
+                    "range-of-vales": "DH1: kategoriell (5 Auswahlmöglichkeiten)\nDH2: 0-99 (bei halben Portionen aufrunden)",
                     "acquisition-frequency": "1x pro Jahr",
                     "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
                     "norms": [
@@ -2130,7 +2134,7 @@
                     "unit": "",
                     "data-format": "",
                     "data-type": "",
-                    "range-of-vales": "DH1: kategoriell (5 Auswahlmöglichkeiten)\nDH2: 1-99 (bei halben Portionen aufrunden)",
+                    "range-of-vales": "DH1: kategoriell (5 Auswahlmöglichkeiten)\nDH2: 0-99 (bei halben Portionen aufrunden)",
                     "acquisition-frequency": "1x per year",
                     "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
@@ -3154,7 +3158,7 @@
                     "unit": "Portionen Gemüse pro Tag",
                     "data-format": "DH1 und DH3: Kategoriell\nDH2 und DH4: Angabe Protionen (ganze Zahl)",
                     "data-type": "",
-                    "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 1-99 (bei halben Portionen aufrunden)",
+                    "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 0-99 (bei halben Portionen aufrunden)",
                     "acquisition-frequency": "1x pro Jahr",
                     "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
                     "norms": [
@@ -3288,7 +3292,7 @@
                     "unit": "",
                     "data-format": "",
                     "data-type": "",
-                    "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 1-99 (bei halben Portionen aufrunden)",
+                    "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 0-99 (bei halben Portionen aufrunden)",
                     "acquisition-frequency": "1x per year",
                     "recommended-monitoring-frequency": "Optimum: every 3 months",
                     "norms": [],
