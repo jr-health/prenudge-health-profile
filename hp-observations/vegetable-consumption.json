@@ -80,7 +80,7 @@
         "unit": "Portionen Gemüse pro Tag",
         "data-format": "DH1 und DH3: Kategoriell\nDH2 und DH4: Angabe Protionen (ganze Zahl)",
         "data-type": "",
-        "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 1-99 (bei halben Portionen aufrunden)",
+        "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 0-99 (bei halben Portionen aufrunden)",
         "acquisition-frequency": "1x pro Jahr",
         "recommended-monitoring-frequency": "Optimum: alle 3 Monate",
         "norms": [
@@ -214,7 +214,7 @@
         "unit": "",
         "data-format": "",
         "data-type": "",
-        "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 1-99 (bei halben Portionen aufrunden)",
+        "range-of-vales": "DH3: kategoriell (5 Auswahlmöglichkeiten)\nDH4: 0-99 (bei halben Portionen aufrunden)",
         "acquisition-frequency": "1x per year",
         "recommended-monitoring-frequency": "Optimum: every 3 months",
         "norms": [],
