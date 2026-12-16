@@ -1,28 +1,11 @@
 {
   "version": "0.1.36-test",
-  "generated": "2026-12-16T08:56:57.631149+00:00",
+  "generated": "2026-12-16T08:57:28.369741+00:00",
   "scope": "combined",
-  "commit": "2be19e32ee81066114df34745ddd40a399cc47b7",
+  "commit": "30842bb2c88e5656e7e3a2f17dfdb9f3b008a218",
   "activity": {
-    "since": "v0.1.35-test",
-    "entries": [
-      {
-        "date": "2026-12-16",
-        "author": "Philip Stampfer"
-      },
-      {
-        "date": "2026-12-15",
-        "author": "Philip Stampfer"
-      },
-      {
-        "date": "2026-12-15",
-        "author": "Thomas Truskaller"
-      },
-      {
-        "date": "2026-12-15",
-        "author": "M13na"
-      }
-    ]
+    "since": "v0.1.36-test",
+    "entries": []
   },
   "categories": [
     {
