@@ -2,9 +2,8 @@
 Replaces the auto-generated Title/Date paragraphs that pandoc puts at the top of a
 health-profile .docx with the real corporate cover page from the reference template
 (render/templates/PräNUDGE Berichtsvorlage.docx), substituting in the real title,
-version and generation date - and fills in the matching version/date placeholders in
-both footers (the title-page-only footer and the default footer used on every other
-page).
+version and generation date. The cover and both footers also carry a localized
+draft label.
 
 Runs after the asciidoctor -> docbook -> pandoc conversion (see release.yml, Phase 4
 in doc/github-actions-plan.md). The reference .docx's cover page is a single paragraph
@@ -40,6 +39,8 @@ VERSION_LINE = {
     "en": "Version {version} · Generated: {generated}",
 }
 
+DRAFT_LABEL = {"de": "ENTWURF", "en": "DRAFT"}
+
 CONSORTIUM_LABEL = {
     "de": "© 2026+ PräNUDGE Konsortium",
     "en": "© 2026+ PreNUDGE Consortium",
@@ -64,13 +65,17 @@ def alias_of(sdt):
     return alias.get(qn("w:val")) if alias is not None else None
 
 
-def set_sdt_text(sdt, text):
-    """Collapse every <w:t> run inside the content control down to a single run."""
-    runs = sdt.findall(".//" + qn("w:t"))
-    if not runs:
+def set_sdt_title(sdt, title, draft):
+    """Put the draft label on its own line above the cover title."""
+    texts = sdt.findall(".//" + qn("w:t"))
+    if not texts:
         return
-    runs[0].text = text
-    for extra in runs[1:]:
+    title_run = texts[0].getparent()
+    draft_run = make_text_run(draft, title_run.find(qn("w:rPr")))
+    draft_run.append(OxmlElement("w:br"))
+    title_run.addprevious(draft_run)
+    texts[0].text = title
+    for extra in texts[1:]:
         extra.text = ""
 
 
@@ -178,13 +183,14 @@ def update_footers(out_doc, version, generated, lang):
     (always "today"), and the default footer (footer1, all other pages) has no version
     at all and just a literal "TT-MMM-JJJJ" placeholder someone left unfilled."""
     version_line = VERSION_LINE[lang].format(version=version, generated=generated)
+    draft = DRAFT_LABEL[lang]
     sec = out_doc.sections[0]
 
     for p in sec.footer.paragraphs:
-        replace_run_text(p._p, "TT-MMM-JJJJ", version_line, drop_highlight=True)
+        replace_run_text(p._p, "TT-MMM-JJJJ", f"{draft} — {version_line}", drop_highlight=True)
 
     for p in sec.first_page_footer.paragraphs:
-        replace_run_text(p._p, "Version [", f"Version {version}")
+        replace_run_text(p._p, "Version [", f"{draft} — Version {version}")
         replace_run_text(p._p, "x.y", "")
         replace_run_text(p._p, "]", "")
         replace_field_with_text(p._p, generated)
@@ -216,7 +222,7 @@ def inject_cover_page(docx_path, reference_path, title, version, generated, lang
     for sdt in cover_para.findall(".//" + qn("w:sdt")):
         alias = alias_of(sdt)
         if alias == "Titel":
-            set_sdt_text(sdt, title)
+            set_sdt_title(sdt, title, DRAFT_LABEL[lang])
             unwrap_sdt(sdt)
         elif alias == "Autor":
             set_sdt_two_lines(sdt, version_line, CONSORTIUM_LABEL[lang], consortium_rid)
