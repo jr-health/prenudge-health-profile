@@ -6,7 +6,7 @@
     "title": "Alter (Jahre)",
     "category": "sociodemographic-data",
     "dimension": "age",
-    "description": "**Definition:** Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).",
+    "description": "Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).",
     "citizen-info": "Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).",
     "verified-health-links": [],
     "population": "erwachsene Allgemeinbevölkerung",
@@ -18,6 +18,8 @@
       {
         "source-type": "Questionnaire · manual (self-reported)",
         "device": "Selbst definierte Frage",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "Frage: Wann wurden Sie geboren?",
         "unit": "Jahre",
         "data-format": "Datum (JJJJ-MM-TT)",
@@ -73,6 +75,8 @@
     "measurement-instrument": [
       {
         "source-type": "Questionnaire · manual (self-reported)",
+        "licence-required": false,
+        "licence-link": "",
         "specific-questions": "",
         "unit": "",
         "data-format": "",
