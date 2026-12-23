@@ -1,11 +1,16 @@
 {
   "version": "0.1.36-test",
-  "generated": "2026-12-16T08:57:28.369741+00:00",
+  "generated": "2026-12-23T10:28:09.836344+00:00",
   "scope": "combined",
-  "commit": "30842bb2c88e5656e7e3a2f17dfdb9f3b008a218",
+  "commit": "a7fb9a98fd972cb331ab7328b5a9001f7d0f9076",
   "activity": {
     "since": "v0.1.36-test",
-    "entries": []
+    "entries": [
+      {
+        "date": "2026-12-23",
+        "author": "M13na"
+      }
+    ]
   },
   "categories": [
     {
@@ -10693,7 +10698,7 @@
                 "title": "Alter (Jahre)",
                 "category": "sociodemographic-data",
                 "dimension": "age",
-                "description": "**Definition:** Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).",
+                "description": "Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).",
                 "citizen-info": "Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).",
                 "verified-health-links": [],
                 "population": "erwachsene Allgemeinbevölkerung",
@@ -10705,6 +10710,8 @@
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
                     "device": "Selbst definierte Frage",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "Frage: Wann wurden Sie geboren?",
                     "unit": "Jahre",
                     "data-format": "Datum (JJJJ-MM-TT)",
@@ -10760,6 +10767,8 @@
                 "measurement-instrument": [
                   {
                     "source-type": "Questionnaire · manual (self-reported)",
+                    "licence-required": false,
+                    "licence-link": "",
                     "specific-questions": "",
                     "unit": "",
                     "data-format": "",

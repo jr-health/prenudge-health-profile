@@ -1,6 +1,6 @@
 # PreNUDGE Gesundheitsprofil — Metadaten
 
-_Version: 0.1.36-test | Generiert: 2026-12-16_
+_Version: 0.1.36-test | Generiert: 2026-12-23_
 
 ---
 
@@ -77,6 +77,7 @@ _Version: 0.1.36-test | Generiert: 2026-12-16_
   - [Erwerbstätigkeit (In Ausbildung; Erwerbstätig; In Pension / Ruhestand; Dauerhaft erwerbsunfähig; Arbeitslos; Haushaltsführend)](#erwerbstatigkeit-in-ausbildung-erwerbstatig-in-pension-ruhestand-dauerhaft-erwerbsunfahig-arbeitslos-haushaltsfuhrend)
   - [Arbeitsfähigkeit (Score)](#arbeitsfahigkeit-score)
 - [Literaturverzeichnis](#literaturverzeichnis)
+- [Bearbeitungshistorie](#bearbeitungshistorie)
 
 ---
 
@@ -2945,7 +2946,7 @@ Pack-Years = (Zigaretten pro Tag ÷ 20) × Anzahl der Raucherjahre
 
 **Beschreibung für Fachpersonal:**
 
-**Definition:** Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).
+Der Gesundheitsindikator „Alter“ wird in der Gesundheitsplattform in Jahren erfasst (chronologisches Alter).
 
 **Population:** erwachsene Allgemeinbevölkerung
 
@@ -3335,9 +3336,9 @@ BÄK & KBV & AWMF 2022. Nationale VersorgungsLeitlinie Unipolare Depression - La
 
 BMASGPK. 2026b. Österreichische Ernährungsempfehlungen [Online]. Available: <https://www.sozialministerium.gv.at/Themen/Gesundheit/Ern%C3%A4hrung/%C3%96sterreichische-Ern%C3%A4hrungsempfehlungen-NEU.html> [Accessed 11.06.2026].
 
-FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59. 10.1186/s13690-015-0110-z
-
 FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59.10.1186/s13690-015-0110-z
+
+FINGER, J. D., TAFFOREAU, J., GISLE, L., OJA, L., ZIESE, T., THELEN, J., MENSINK, G. B. & LANGE, C. 2015. Development of the European Health Interview Survey - Physical Activity Questionnaire (EHIS-PAQ) to monitor physical activity in the European Union. Arch Public Health, 73, 59. 10.1186/s13690-015-0110-z
 
 FONDS GESUNDES ÖSTERREICH 2020. Österreichische Bewegungsempfehlungen (Wissensband 17). Wien: Fonds Gesundes Österreich.
 
@@ -3384,3 +3385,11 @@ WORLD HEALTH ORGANIZATION. 2023. No level of alcohol consumption is safe for our
 WORLD HEALTH ORGANIZATION. 2025. Tobacco [Online]. Available: <https://www.who.int/news-room/fact-sheets/detail/tobacco> [Accessed 11.06.2026].
 
 ---
+
+## Bearbeitungshistorie
+
+_Änderungen seit Version v0.1.36-test:_
+
+| Datum | Bearbeiter |
+|---|---|
+| 2026-12-23 | M13na |
